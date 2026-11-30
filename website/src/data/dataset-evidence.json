@@ -13770,7 +13770,7 @@
         "interactionEvents": 22500,
         "scope": "Manually verified events reported in the paper; downloadable release scale not verified."
       },
-      "access": "Not verified",
+      "access": "Interactive examples; bulk download not verified",
       "observations": "Egocentric video with pre-contact frames.",
       "labels": "Manually verified semantic intents and pixel-precise contact locations.",
       "bodyCoverage": "Hands",
@@ -13786,12 +13786,25 @@
         {
           "label": "Project",
           "url": "https://egocontact.github.io/"
+        },
+        {
+          "label": "Official dataset examples",
+          "url": "https://egocontact.github.io/#dataset"
         }
       ],
-      "verified": "2026-11-05",
+      "verified": "2026-11-30",
       "recordedSignals": [
         "Vision"
-      ]
+      ],
+      "releaseScope": "The official site provides interactive examples. A downloadable corpus and its terms were not verified.",
+      "fieldSources": {
+        "access": [
+          "https://egocontact.github.io/#dataset"
+        ],
+        "releaseScope": [
+          "https://egocontact.github.io/#dataset"
+        ]
+      }
     },
     "robocap-10k": {
       "name": "RoboCap-10k",
@@ -18363,6 +18376,505 @@
         }
       ],
       "verified": "2026-11-28"
+    },
+    "dexhlm": {
+      "summary": "Records whole-body human manipulation with egocentric RGB-D and measured glove pressure.",
+      "recordedSignals": [
+        "Vision",
+        "Depth",
+        "Tactile",
+        "State"
+      ],
+      "reportedScale": {
+        "hours": 20.1,
+        "objects": 52,
+        "environments": 6,
+        "scope": "Paper-reported captured dataset"
+      },
+      "observations": "Synchronized first-person RGB-D, wearable hand pressure and reference body, hand and object tracking.",
+      "recordedStreams": "Synchronized first-person RGB-D, wearable hand pressure and reference body, hand and object tracking.",
+      "labels": "Hand, object and body trajectories plus tactile-guided refinements. A separate model predicts touch at recovery time.",
+      "access": "Paper-reported, release not verified",
+      "limitations": "Reported humanoid imitation and reinforcement-learning rollouts are in simulation.",
+      "bodyCoverage": "Whole body",
+      "dataRole": "egocentric",
+      "annotationType": "mixed",
+      "scaleType": "hours",
+      "tasks": [
+        "Human-object reconstruction",
+        "Humanoid loco-manipulation",
+        "Tactile prediction"
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2611.35954v1"
+        ],
+        "recordedSignals": [
+          "https://arxiv.org/html/2611.35954v1"
+        ],
+        "reportedScale": [
+          "https://arxiv.org/html/2611.35954v1"
+        ],
+        "observations": [
+          "https://arxiv.org/html/2611.35954v1"
+        ],
+        "recordedStreams": [
+          "https://arxiv.org/html/2611.35954v1"
+        ],
+        "labels": [
+          "https://arxiv.org/html/2611.35954v1"
+        ],
+        "access": [
+          "https://arxiv.org/html/2611.35954v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2611.35954v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.35954v1"
+        ],
+        "dataRole": [
+          "https://arxiv.org/html/2611.35954v1"
+        ],
+        "annotationType": [
+          "https://arxiv.org/html/2611.35954v1"
+        ],
+        "scaleType": [
+          "https://arxiv.org/html/2611.35954v1"
+        ],
+        "tasks": [
+          "https://arxiv.org/html/2611.35954v1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.35954v1"
+        }
+      ],
+      "verified": "2026-11-30"
+    },
+    "zego": {
+      "summary": "Curates egocentric manipulation videos using hand motion, viewpoint and semantic quality filters.",
+      "recordedSignals": [
+        "Vision"
+      ],
+      "reportedScale": {
+        "hours": 39400.16,
+        "clips": 5117314,
+        "scope": "Reported full corpus"
+      },
+      "observations": "Web-sourced RGB video filtered to identify first-person human manipulation.",
+      "recordedStreams": "Web-sourced RGB video filtered to identify first-person human manipulation.",
+      "labels": "Automatically extracted 2D hand joints plus action, object, tool and caption labels.",
+      "access": "Paper-reported, release not verified",
+      "limitations": "Scale is reported by the authors. No accessible corpus or dataset terms were verified.",
+      "bodyCoverage": "Hands and scene",
+      "dataRole": "egocentric",
+      "annotationType": "estimated",
+      "scaleType": "hours",
+      "tasks": [
+        "Video pretraining",
+        "Manipulation understanding"
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/pdf/2611.37282"
+        ],
+        "recordedSignals": [
+          "https://arxiv.org/pdf/2611.37282"
+        ],
+        "reportedScale": [
+          "https://arxiv.org/pdf/2611.37282"
+        ],
+        "observations": [
+          "https://arxiv.org/pdf/2611.37282"
+        ],
+        "recordedStreams": [
+          "https://arxiv.org/pdf/2611.37282"
+        ],
+        "labels": [
+          "https://arxiv.org/pdf/2611.37282"
+        ],
+        "access": [
+          "https://arxiv.org/pdf/2611.37282"
+        ],
+        "limitations": [
+          "https://arxiv.org/pdf/2611.37282"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/pdf/2611.37282"
+        ],
+        "dataRole": [
+          "https://arxiv.org/pdf/2611.37282"
+        ],
+        "annotationType": [
+          "https://arxiv.org/pdf/2611.37282"
+        ],
+        "scaleType": [
+          "https://arxiv.org/pdf/2611.37282"
+        ],
+        "tasks": [
+          "https://arxiv.org/pdf/2611.37282"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/pdf/2611.37282"
+        }
+      ],
+      "verified": "2026-11-30"
+    },
+    "lapse-vpr": {
+      "summary": "Benchmarks indoor egocentric place recognition with matched light and dark traversals.",
+      "recordedSignals": [
+        "Vision"
+      ],
+      "reportedScale": {
+        "environments": 5,
+        "scope": "Five sites; four recorded with paired illumination conditions"
+      },
+      "observations": "Forward-facing images collected by a mobile quadruped in five indoor sites.",
+      "recordedStreams": "Forward-facing images collected by a mobile quadruped in five indoor sites.",
+      "labels": "Pose references obtained by relocalizing traversals to prior LiDAR maps; independent AprilTag validation in one area.",
+      "access": "Paper-reported, release not verified",
+      "limitations": "Robot-camera reference for capture processing; humans and demonstrations were outside the collection protocol.",
+      "bodyCoverage": "Scene / camera",
+      "dataRole": "reference",
+      "annotationType": "mixed",
+      "tasks": [
+        "Visual place recognition",
+        "Cross-condition retrieval"
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2611.35750v1"
+        ],
+        "recordedSignals": [
+          "https://arxiv.org/html/2611.35750v1"
+        ],
+        "reportedScale": [
+          "https://arxiv.org/html/2611.35750v1"
+        ],
+        "observations": [
+          "https://arxiv.org/html/2611.35750v1"
+        ],
+        "recordedStreams": [
+          "https://arxiv.org/html/2611.35750v1"
+        ],
+        "labels": [
+          "https://arxiv.org/html/2611.35750v1"
+        ],
+        "access": [
+          "https://arxiv.org/html/2611.35750v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2611.35750v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.35750v1"
+        ],
+        "dataRole": [
+          "https://arxiv.org/html/2611.35750v1"
+        ],
+        "annotationType": [
+          "https://arxiv.org/html/2611.35750v1"
+        ],
+        "tasks": [
+          "https://arxiv.org/html/2611.35750v1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.35750v1"
+        }
+      ],
+      "verified": "2026-11-30"
+    },
+    "wake-egocentric-100h": {
+      "summary": "Releases 100.31 hours of head-mounted video with time-aligned phone IMU in LeRobot v3.0.",
+      "recordedSignals": [
+        "Vision",
+        "IMU"
+      ],
+      "reportedScale": {
+        "hours": 100.31,
+        "episodes": 926,
+        "tasks": 160,
+        "participants": 448,
+        "scope": "Official public export"
+      },
+      "observations": "Head-mounted phone RGB and aligned linear acceleration, angular velocity and orientation quaternion.",
+      "recordedStreams": "Head-mounted phone RGB and aligned linear acceleration, angular velocity and orientation quaternion.",
+      "labels": "Episode task metadata and aligned inertia. Some frames lack IMU readings.",
+      "access": "Public download",
+      "limitations": "Human tasks captured through a phone. No measured robot actions.",
+      "dataRole": "egocentric",
+      "bodyCoverage": "Hands and scene",
+      "annotationType": "measured",
+      "scaleType": "hours",
+      "formats": [
+        "LeRobot v3.0",
+        "MP4",
+        "Parquet"
+      ],
+      "publicScale": {
+        "hours": 100.31,
+        "episodes": 926,
+        "scope": "Public export from authors"
+      },
+      "dataLicense": "Apache-2.0",
+      "datasetUrl": "https://huggingface.co/datasets/wake-inc/egocentric-100h",
+      "fieldSources": {
+        "summary": [
+          "https://huggingface.co/datasets/wake-inc/egocentric-100h"
+        ],
+        "recordedSignals": [
+          "https://huggingface.co/datasets/wake-inc/egocentric-100h"
+        ],
+        "reportedScale": [
+          "https://huggingface.co/datasets/wake-inc/egocentric-100h"
+        ],
+        "observations": [
+          "https://huggingface.co/datasets/wake-inc/egocentric-100h"
+        ],
+        "recordedStreams": [
+          "https://huggingface.co/datasets/wake-inc/egocentric-100h"
+        ],
+        "labels": [
+          "https://huggingface.co/datasets/wake-inc/egocentric-100h"
+        ],
+        "access": [
+          "https://huggingface.co/datasets/wake-inc/egocentric-100h"
+        ],
+        "limitations": [
+          "https://huggingface.co/datasets/wake-inc/egocentric-100h"
+        ],
+        "dataRole": [
+          "https://huggingface.co/datasets/wake-inc/egocentric-100h"
+        ],
+        "bodyCoverage": [
+          "https://huggingface.co/datasets/wake-inc/egocentric-100h"
+        ],
+        "annotationType": [
+          "https://huggingface.co/datasets/wake-inc/egocentric-100h"
+        ],
+        "scaleType": [
+          "https://huggingface.co/datasets/wake-inc/egocentric-100h"
+        ],
+        "formats": [
+          "https://huggingface.co/datasets/wake-inc/egocentric-100h"
+        ],
+        "publicScale": [
+          "https://huggingface.co/datasets/wake-inc/egocentric-100h"
+        ],
+        "dataLicense": [
+          "https://huggingface.co/datasets/wake-inc/egocentric-100h"
+        ],
+        "datasetUrl": [
+          "https://huggingface.co/datasets/wake-inc/egocentric-100h"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Official dataset",
+          "url": "https://huggingface.co/datasets/wake-inc/egocentric-100h"
+        },
+        {
+          "label": "Project and samples",
+          "url": "https://wake.inc/datasets/"
+        }
+      ],
+      "verified": "2026-11-30"
+    },
+    "hiphi-hand": {
+      "summary": "Pairs first-person stereo video with calibrated marker-based hand pose and model-derived landmarks.",
+      "recordedSignals": [
+        "Vision"
+      ],
+      "reportedScale": {
+        "hours": 11,
+        "scope": "Announced release coverage; gated download not independently summed"
+      },
+      "observations": "Synchronized left and right fisheye RGB; camera extrinsics referenced to the headset IMU.",
+      "recordedStreams": "Synchronized left and right fisheye RGB; camera extrinsics referenced to the headset IMU.",
+      "labels": "Vicon 25-point marker-derived reference and separate MediaPipe 21-point annotations, with stereo overlays.",
+      "access": "Gated download",
+      "limitations": "File listing and schema are public. Video download requires accepting Noitom data terms. The cover depicts a related Sol capture example.",
+      "bodyCoverage": "Hands",
+      "dataRole": "egocentric",
+      "annotationType": "mixed",
+      "formats": [
+        "MP4",
+        "CSV",
+        "JSON"
+      ],
+      "datasetUrl": "https://huggingface.co/datasets/noitomrobotics/HiPHI-Hand",
+      "scaleType": "hours",
+      "fieldSources": {
+        "summary": [
+          "https://huggingface.co/datasets/noitomrobotics/HiPHI-Hand"
+        ],
+        "recordedSignals": [
+          "https://huggingface.co/datasets/noitomrobotics/HiPHI-Hand"
+        ],
+        "reportedScale": [
+          "https://huggingface.co/datasets/noitomrobotics/HiPHI-Hand"
+        ],
+        "observations": [
+          "https://huggingface.co/datasets/noitomrobotics/HiPHI-Hand"
+        ],
+        "recordedStreams": [
+          "https://huggingface.co/datasets/noitomrobotics/HiPHI-Hand"
+        ],
+        "labels": [
+          "https://huggingface.co/datasets/noitomrobotics/HiPHI-Hand"
+        ],
+        "access": [
+          "https://huggingface.co/datasets/noitomrobotics/HiPHI-Hand"
+        ],
+        "limitations": [
+          "https://huggingface.co/datasets/noitomrobotics/HiPHI-Hand",
+          "https://www.globenewswire.com/news-release/2026/11/09/3398459/0/en/noitom-robotics-releases-hiphi-hand-precision-hand-capture-data-used-to-train-nvidia-egohand-and-demonstrates-real-time-hand-reconstruction-at-corl-2026.html"
+        ],
+        "bodyCoverage": [
+          "https://huggingface.co/datasets/noitomrobotics/HiPHI-Hand"
+        ],
+        "dataRole": [
+          "https://huggingface.co/datasets/noitomrobotics/HiPHI-Hand"
+        ],
+        "annotationType": [
+          "https://huggingface.co/datasets/noitomrobotics/HiPHI-Hand"
+        ],
+        "formats": [
+          "https://huggingface.co/datasets/noitomrobotics/HiPHI-Hand"
+        ],
+        "datasetUrl": [
+          "https://huggingface.co/datasets/noitomrobotics/HiPHI-Hand"
+        ],
+        "scaleType": [
+          "https://huggingface.co/datasets/noitomrobotics/HiPHI-Hand"
+        ],
+        "dataLicense": [
+          "https://huggingface.co/datasets/noitomrobotics/HiPHI-Hand",
+          "https://www.globenewswire.com/news-release/2026/11/09/3398459/0/en/noitom-robotics-releases-hiphi-hand-precision-hand-capture-data-used-to-train-nvidia-egohand-and-demonstrates-real-time-hand-reconstruction-at-corl-2026.html"
+        ],
+        "coordinateFrame": [
+          "https://huggingface.co/datasets/noitomrobotics/HiPHI-Hand",
+          "https://www.globenewswire.com/news-release/2026/11/09/3398459/0/en/noitom-robotics-releases-hiphi-hand-precision-hand-capture-data-used-to-train-nvidia-egohand-and-demonstrates-real-time-hand-reconstruction-at-corl-2026.html"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Official dataset",
+          "url": "https://huggingface.co/datasets/noitomrobotics/HiPHI-Hand"
+        },
+        {
+          "label": "Official release announcement",
+          "url": "https://www.globenewswire.com/news-release/2026/11/09/3398459/0/en/noitom-robotics-releases-hiphi-hand-precision-hand-capture-data-used-to-train-nvidia-egohand-and-demonstrates-real-time-hand-reconstruction-at-corl-2026.html"
+        }
+      ],
+      "verified": "2026-11-30",
+      "dataLicense": "ModalityNet Open Research License v1.0, as named by the official data card and release announcement.",
+      "coordinateFrame": "The two annotation sets share the headset IMU frame."
+    },
+    "perceptron-egohome": {
+      "summary": "Provides 137 egocentric household clips with human-labeled hands, subtasks, hand actions and captions.",
+      "recordedSignals": [
+        "Vision"
+      ],
+      "reportedScale": {
+        "hours": 1.99,
+        "clips": 137,
+        "scope": "Author public test set; clips sampled from 46 videos"
+      },
+      "observations": "1080p, 30 fps RGB clips of everyday household chores from head-mounted cameras.",
+      "recordedStreams": "1080p, 30 fps RGB clips of everyday household chores from head-mounted cameras.",
+      "labels": "Human-annotated hand boxes, temporal subtasks, hand-action labels and hand captions.",
+      "access": "Public download",
+      "limitations": "An offline human-video evaluation resource. Check data card for benchmark metrics and permitted evaluation use.",
+      "bodyCoverage": "Hands",
+      "dataRole": "egocentric",
+      "annotationType": "human",
+      "scaleType": "hours",
+      "formats": [
+        "MP4",
+        "JSONL"
+      ],
+      "publicScale": {
+        "hours": 1.99,
+        "clips": 137,
+        "scope": "Public EgoHome-2h release"
+      },
+      "dataLicense": "CC BY-NC 4.0 with a commercial evaluation permission described in the data card.",
+      "datasetUrl": "https://huggingface.co/datasets/PerceptronAI/EgoHome",
+      "fieldSources": {
+        "summary": [
+          "https://huggingface.co/datasets/PerceptronAI/EgoHome"
+        ],
+        "recordedSignals": [
+          "https://huggingface.co/datasets/PerceptronAI/EgoHome"
+        ],
+        "reportedScale": [
+          "https://huggingface.co/datasets/PerceptronAI/EgoHome"
+        ],
+        "observations": [
+          "https://huggingface.co/datasets/PerceptronAI/EgoHome"
+        ],
+        "recordedStreams": [
+          "https://huggingface.co/datasets/PerceptronAI/EgoHome"
+        ],
+        "labels": [
+          "https://huggingface.co/datasets/PerceptronAI/EgoHome"
+        ],
+        "access": [
+          "https://huggingface.co/datasets/PerceptronAI/EgoHome"
+        ],
+        "limitations": [
+          "https://huggingface.co/datasets/PerceptronAI/EgoHome"
+        ],
+        "bodyCoverage": [
+          "https://huggingface.co/datasets/PerceptronAI/EgoHome"
+        ],
+        "dataRole": [
+          "https://huggingface.co/datasets/PerceptronAI/EgoHome"
+        ],
+        "annotationType": [
+          "https://huggingface.co/datasets/PerceptronAI/EgoHome"
+        ],
+        "scaleType": [
+          "https://huggingface.co/datasets/PerceptronAI/EgoHome"
+        ],
+        "formats": [
+          "https://huggingface.co/datasets/PerceptronAI/EgoHome"
+        ],
+        "publicScale": [
+          "https://huggingface.co/datasets/PerceptronAI/EgoHome"
+        ],
+        "dataLicense": [
+          "https://huggingface.co/datasets/PerceptronAI/EgoHome"
+        ],
+        "datasetUrl": [
+          "https://huggingface.co/datasets/PerceptronAI/EgoHome"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Official dataset",
+          "url": "https://huggingface.co/datasets/PerceptronAI/EgoHome"
+        },
+        {
+          "label": "Code (evaluation)",
+          "url": "https://github.com/perceptron-ai-inc/egohome_public_release"
+        },
+        {
+          "label": "Project and benchmark write-up",
+          "url": "https://www.perceptron.inc/blog/egohome"
+        }
+      ],
+      "verified": "2026-11-30"
     }
   }
 }

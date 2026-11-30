@@ -16778,5 +16778,318 @@
     "imagePage": "https://arxiv.org/html/2611.30787v1#S4.F4",
     "imageAlt": "Depth maps for challenging DTU views comparing BridgeMVS against other estimators and ground truth",
     "imageType": "Published author figure"
+  },
+  {
+    "id": "argus",
+    "name": "Argus",
+    "summary": "Body-worn camera and IMU modules estimate limb orientation and drive OpenSim inverse kinematics.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-11-30",
+    "image": "images/catalog/argus-cover-20261130.webp",
+    "credit": "Stanford Project Argus; third-party rights retained",
+    "imageSource": "https://argus-wearable.github.io/assets/figures/module.jpg",
+    "imagePage": "https://argus-wearable.github.io/#hardware",
+    "imageAlt": "A limb-mounted Argus module with its outward-facing camera and flexible arm cuff",
+    "imageType": "Official project photograph",
+    "hardwareImage": "images/catalog/argus-cover-20261130.webp",
+    "hardwareImageSource": "https://argus-wearable.github.io/assets/figures/module.jpg",
+    "hardwareImagePage": "https://argus-wearable.github.io/#hardware",
+    "hardwareImageAlt": "A limb-mounted Argus module with its outward-facing camera and flexible arm cuff",
+    "hardwareImageType": "Official project photograph"
+  },
+  {
+    "id": "stereohand",
+    "name": "StereoHand",
+    "summary": "Jointly recovers hand motion and camera trajectories from calibrated egocentric stereo.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-11-30",
+    "image": "images/catalog/stereohand-cover-20261130.webp",
+    "credit": "StereoHand authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.36203v1/world_qualitative_selected4.png",
+    "imagePage": "https://arxiv.org/html/2611.36203v1#S4.F4",
+    "imageAlt": "Comparative world-space hand trajectories overlaid on the reconstructed environment",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "handquery",
+    "name": "HandQuery",
+    "summary": "Uses 778 MANO vertex queries to reconstruct temporally coherent hands from synchronized cameras.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-11-30",
+    "image": "images/catalog/handquery-cover-20261130.webp",
+    "credit": "HandQuery authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.36369v1/assets/qual_hqeval_error.jpg",
+    "imagePage": "https://arxiv.org/html/2611.36369v1",
+    "imageAlt": "Synchronized camera views showing HandQuery mesh overlays and reconstruction error",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "touchatlas",
+    "name": "TouchAtlas",
+    "summary": "Registers wearable glove pressure in the scene by jointly estimating hands and touched surfaces.",
+    "signals": [
+      "Vision",
+      "Depth",
+      "Tactile",
+      "IMU"
+    ],
+    "reviewed": "2026-11-30",
+    "image": "images/catalog/touchatlas-cover-20261130.webp",
+    "credit": "TouchAtlas authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.37083v1/results_grid.png",
+    "imagePage": "https://arxiv.org/html/2611.37083v1#S4.F4",
+    "imageAlt": "Author examples showing a tactile glove interacting with real objects and reconstructed pressure overlaid on object surfaces",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "egomirror",
+    "name": "EgoMirror",
+    "summary": "Translates human egocentric demonstrations into aligned robot head views, wrist views and actions.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-11-30",
+    "image": "images/catalog/egomirror-cover-20261130.webp",
+    "credit": "EgoMirror authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.35934v1/fig5_v4.png",
+    "imagePage": "https://arxiv.org/html/2611.35934v1#S4.F5",
+    "imageAlt": "First-person human recordings and generated multiview robot demonstrations for real manipulation tasks",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "prep-egovideo",
+    "name": "PREP",
+    "summary": "Organizes incoming first-person video into an adaptive hierarchy of events and routines for later retrieval.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-11-30",
+    "image": "images/catalog/prep-egovideo-cover-20261130.webp",
+    "credit": "PREP authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.37686v1/img/diagram.png",
+    "imagePage": "https://arxiv.org/html/2611.37686v1#S2.F2",
+    "imageAlt": "PREP author diagram showing the predictive and polymorphic memory branches",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "dexhlm",
+    "name": "DexHLM",
+    "summary": "Records whole-body human manipulation with egocentric RGB-D and measured glove pressure.",
+    "signals": [
+      "Vision",
+      "Depth",
+      "Tactile",
+      "State"
+    ],
+    "reviewed": "2026-11-30",
+    "image": "images/catalog/dexhlm-cover-20261130.webp",
+    "credit": "DexHLM authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.35954v1/demo1.png",
+    "imagePage": "https://arxiv.org/html/2611.35954v1#A1.F7",
+    "imageAlt": "Recorded whole-body object interactions alongside tactile-refined hand and object geometry",
+    "imageType": "Published author figure",
+    "datasetImage": "images/catalog/dexhlm-cover-20261130.webp",
+    "datasetImageAlt": "Recorded whole-body object interactions alongside tactile-refined hand and object geometry",
+    "datasetImageSource": "https://arxiv.org/html/2611.35954v1/demo1.png",
+    "datasetImagePage": "https://arxiv.org/html/2611.35954v1#A1.F7",
+    "datasetImageType": "Published author figure"
+  },
+  {
+    "id": "zego",
+    "name": "ZEGO",
+    "summary": "Curates egocentric manipulation videos using hand motion, viewpoint and semantic quality filters.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-11-30",
+    "image": "images/catalog/zego-cover-20261130.webp",
+    "credit": "ZEGO authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/pdf/2611.37282#page=4",
+    "imagePage": "https://arxiv.org/pdf/2611.37282#page=4",
+    "imageAlt": "Author overview of the staged curation pipeline and corpus-size funnel",
+    "imageType": "Published author overview",
+    "datasetImage": "images/catalog/zego-cover-20261130.webp",
+    "datasetImageAlt": "Author overview of the staged curation pipeline and corpus-size funnel",
+    "datasetImageSource": "https://arxiv.org/pdf/2611.37282#page=4",
+    "datasetImagePage": "https://arxiv.org/pdf/2611.37282#page=4",
+    "datasetImageType": "Published author overview"
+  },
+  {
+    "id": "lapse-vpr",
+    "name": "LAPSE",
+    "summary": "Benchmarks indoor egocentric place recognition with matched light and dark traversals.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-11-30",
+    "image": "images/catalog/lapse-vpr-cover-20261130.webp",
+    "credit": "LAPSE authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.35750v1/Fig_1.png",
+    "imagePage": "https://arxiv.org/html/2611.35750v1#S1.F1",
+    "imageAlt": "LAPSE environments, quadruped viewpoints and localization trajectories across five indoor sites",
+    "imageType": "Published author overview",
+    "datasetImage": "images/catalog/lapse-vpr-cover-20261130.webp",
+    "datasetImageAlt": "LAPSE environments, quadruped viewpoints and localization trajectories across five indoor sites",
+    "datasetImageSource": "https://arxiv.org/html/2611.35750v1/Fig_1.png",
+    "datasetImagePage": "https://arxiv.org/html/2611.35750v1#S1.F1",
+    "datasetImageType": "Published author overview"
+  },
+  {
+    "id": "icml-imu",
+    "name": "ICML inertial odometry",
+    "summary": "Learns complementary inertial motion estimates from two body-worn IMUs and supports single-stream inference.",
+    "signals": [
+      "IMU"
+    ],
+    "reviewed": "2026-11-30",
+    "image": "images/catalog/icml-imu-cover-20261130.webp",
+    "credit": "ICML inertial odometry authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.35719v1/Figure1_Teaser_Academic_r17.png",
+    "imagePage": "https://arxiv.org/html/2611.35719v1",
+    "imageAlt": "Author comparison showing motion and trajectories from IMUs mounted at different body locations",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "s3-slam",
+    "name": "S³-SLAM",
+    "summary": "Combines predicted metric depth and scale-free geometry for training-free monocular Gaussian mapping.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-11-30",
+    "image": "images/catalog/s3-slam-cover-20261130.webp",
+    "credit": "S³-SLAM authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.35174v1/depth_fusion_teaser.png",
+    "imagePage": "https://arxiv.org/html/2611.35174v1",
+    "imageAlt": "Author comparison of complementary depth predictions and fused output for a real indoor RGB observation",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "keyframe-gs-slam",
+    "name": "Geometry-Aware Keyframe Selection",
+    "summary": "Uses matched geometry and view-graph co-visibility to place keyframes in collaborative Gaussian SLAM.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-11-30",
+    "image": "images/catalog/keyframe-gs-slam-cover-20261130.webp",
+    "credit": "Geometry-Aware Keyframe Selection authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.37444v1/Figures/RIVF_Aug30.png",
+    "imagePage": "https://arxiv.org/html/2611.37444v1",
+    "imageAlt": "Author figure showing co-visible views and matched geometry used for keyframe selection",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "lingbot-map2",
+    "name": "LingBot-Map 2.0",
+    "summary": "Streams camera poses and 3D geometry, with geometric context reconsolidation studied in the paper.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-11-30",
+    "image": "images/catalog/lingbot-map2-cover-20261130.webp",
+    "credit": "Robbyant; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.36099v1/teaser-reconsolidation.png",
+    "imagePage": "https://arxiv.org/html/2611.36099v1#S1.F2",
+    "imageAlt": "Author reconstruction examples comparing geometry before and after reconsolidation",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "entity3r",
+    "name": "Entity3R",
+    "summary": "Jointly predicts scene geometry and view-consistent entity masks from RGB image sets or video.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-11-30",
+    "image": "images/catalog/entity3r-cover-20261130.webp",
+    "credit": "Entity3R authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.35909v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2611.35909v1",
+    "imageAlt": "Author examples of indoor reconstructed geometry with colored 3D entity masks and corresponding input views",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "scale4d",
+    "name": "SCALE4D",
+    "summary": "Predicts metric depth and 3D point trajectories from RGB images or video with optional calibration inputs.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-11-30",
+    "image": "images/catalog/scale4d-cover-20261130.webp",
+    "credit": "Meta Reality Labs Research; third-party rights retained",
+    "imageSource": "https://huggingface.co/facebook/SCALE4D/resolve/main/assets/teaser.jpg",
+    "imagePage": "https://facebookresearch.github.io/rlr_scale4d/",
+    "imageAlt": "Metric depth and 3D tracking predictions for real capture sequences from the SCALE4D project",
+    "imageType": "Official project preview"
+  },
+  {
+    "id": "wake-egocentric-100h",
+    "name": "Wake Egocentric 100h",
+    "summary": "Releases 100.31 hours of head-mounted video with time-aligned phone IMU in LeRobot v3.0.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-11-30",
+    "image": "images/catalog/wake-egocentric-100h-cover-20261130.webp",
+    "credit": "Wake; third-party rights retained",
+    "imageSource": "https://media.wake.inc/samples/72c22cf6-16e1-4135-8e01-b20124ae3324.webp",
+    "imagePage": "https://wake.inc/datasets/",
+    "imageAlt": "First-person domestic manipulation frame in Wake’s public dataset showcase",
+    "imageType": "Official dataset sample",
+    "datasetImage": "images/catalog/wake-egocentric-100h-cover-20261130.webp",
+    "datasetImageAlt": "First-person domestic manipulation frame in Wake’s public dataset showcase",
+    "datasetImageSource": "https://media.wake.inc/samples/72c22cf6-16e1-4135-8e01-b20124ae3324.webp",
+    "datasetImagePage": "https://wake.inc/datasets/",
+    "datasetImageType": "Official dataset sample"
+  },
+  {
+    "id": "hiphi-hand",
+    "name": "HiPHI-Hand",
+    "summary": "Pairs first-person stereo video with calibrated marker-based hand pose and model-derived landmarks.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-11-30",
+    "image": "images/catalog/hiphi-hand-cover-20261130.webp",
+    "credit": "Noitom Robotics; third-party rights retained",
+    "imageSource": "https://ml.globenewswire.com/Resource/Download/388f3774-730e-49a9-a36a-cc90353fab9d/20261103-165452.png",
+    "imagePage": "https://www.globenewswire.com/news-release/2026/11/05/3396456/0/en/noitom-robotics-introduces-itw-ego-plus-at-corl-2026-in-the-wild-egocentric-data-with-full-body-motion.html",
+    "imageAlt": "Noitom Sol headset example showing first-person hand skeleton overlays from the related ITW-Ego capture system",
+    "imageType": "Related Sol capture example",
+    "datasetImage": "images/catalog/hiphi-hand-cover-20261130.webp",
+    "datasetImageAlt": "Noitom Sol headset example showing first-person hand skeleton overlays from the related ITW-Ego capture system",
+    "datasetImageSource": "https://ml.globenewswire.com/Resource/Download/388f3774-730e-49a9-a36a-cc90353fab9d/20261103-165452.png",
+    "datasetImagePage": "https://www.globenewswire.com/news-release/2026/11/05/3396456/0/en/noitom-robotics-introduces-itw-ego-plus-at-corl-2026-in-the-wild-egocentric-data-with-full-body-motion.html",
+    "datasetImageType": "Related Sol capture example"
+  },
+  {
+    "id": "perceptron-egohome",
+    "name": "Perceptron EgoHome",
+    "summary": "Provides 137 egocentric household clips with human-labeled hands, subtasks, hand actions and captions.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-11-30",
+    "image": "images/catalog/perceptron-egohome-cover-20261130.webp",
+    "credit": "Perceptron; third-party rights retained",
+    "imageSource": "https://huggingface.co/datasets/PerceptronAI/EgoHome/resolve/main/assets/egohome_header_2x2.gif",
+    "imagePage": "https://huggingface.co/datasets/PerceptronAI/EgoHome",
+    "imageAlt": "Four frames from household tasks with hand annotations in the authors’ EgoHome media",
+    "imageType": "Official dataset sample",
+    "datasetImage": "images/catalog/perceptron-egohome-cover-20261130.webp",
+    "datasetImageAlt": "Four frames from household tasks with hand annotations in the authors’ EgoHome media",
+    "datasetImageSource": "https://huggingface.co/datasets/PerceptronAI/EgoHome/resolve/main/assets/egohome_header_2x2.gif",
+    "datasetImagePage": "https://huggingface.co/datasets/PerceptronAI/EgoHome",
+    "datasetImageType": "Official dataset sample"
   }
 ]

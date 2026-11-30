@@ -5352,6 +5352,97 @@
         }
       ],
       "verified": "2026-11-28"
+    },
+    "argus": {
+      "interface": "Argus",
+      "interfaceForms": [
+        "Hybrid"
+      ],
+      "bodyCoverage": "Limbs",
+      "captureComponents": "Raspberry Pi Zero 2 W, OV9281 global-shutter camera, BMI270 IMU, battery, 3D-printed mount and optional timing add-on.",
+      "observationSignals": [
+        "Vision",
+        "IMU"
+      ],
+      "vision": "One global-shutter monochrome camera per module.",
+      "measuredSignals": "Monochrome images and inertial readings per module.",
+      "poseTracking": "Per-module visual-inertial pose with intermittent orientation correction via reference feature matching.",
+      "outputs": "Segment pose estimates and OpenSim-derived biological joint angles at 50 Hz.",
+      "configuration": "The paper validates single-module tracking and separate upper- and lower-limb experiments.",
+      "hardwareRelease": "Official design downloads include STL and add-on PCB files. License not verified.",
+      "softwareRelease": "Public ROS 2 host source. License not verified.",
+      "tactile": {
+        "status": "unknown",
+        "detail": "Tactile sensing is outside the documented capture setup."
+      },
+      "forceTorque": {
+        "status": "unknown",
+        "detail": "Force/torque sensing is outside the documented capture setup."
+      },
+      "fieldSources": {
+        "interface": [
+          "https://arxiv.org/html/2611.35124v1"
+        ],
+        "interfaceForms": [
+          "https://arxiv.org/html/2611.35124v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.35124v1"
+        ],
+        "captureComponents": [
+          "https://arxiv.org/html/2611.35124v1"
+        ],
+        "observationSignals": [
+          "https://arxiv.org/html/2611.35124v1"
+        ],
+        "vision": [
+          "https://arxiv.org/html/2611.35124v1"
+        ],
+        "measuredSignals": [
+          "https://arxiv.org/html/2611.35124v1"
+        ],
+        "poseTracking": [
+          "https://arxiv.org/html/2611.35124v1"
+        ],
+        "outputs": [
+          "https://arxiv.org/html/2611.35124v1"
+        ],
+        "configuration": [
+          "https://arxiv.org/html/2611.35124v1"
+        ],
+        "hardwareRelease": [
+          "https://arxiv.org/html/2611.35124v1",
+          "https://argus-wearable.github.io/#files"
+        ],
+        "softwareRelease": [
+          "https://arxiv.org/html/2611.35124v1"
+        ],
+        "tactile": [
+          "https://arxiv.org/html/2611.35124v1"
+        ],
+        "forceTorque": [
+          "https://arxiv.org/html/2611.35124v1"
+        ]
+      },
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.35124v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://argus-wearable.github.io/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/armlabstanford/ProjectArgus"
+        },
+        {
+          "label": "Hardware design files",
+          "url": "https://argus-wearable.github.io/#files"
+        }
+      ],
+      "verified": "2026-11-30"
     }
   }
 }

@@ -18577,8 +18577,8 @@
     "hive-bench": {
       "status": "partial",
       "availability": "Research method / tool",
-      "softwareStatus": "MIT analysis, policy and evaluation source.",
-      "verified": "2026-11-24",
+      "softwareStatus": "MIT analysis, training and rollout source.",
+      "verified": "2026-11-30",
       "evidence": [
         {
           "label": "Code (MIT)",
@@ -18591,10 +18591,18 @@
         {
           "label": "Models (author link)",
           "url": "https://huggingface.co/zhengtu666/HIVE-Bench"
+        },
+        {
+          "label": "Live dataset file manifest",
+          "url": "https://huggingface.co/api/datasets/zhengtu666/HIVE-Bench-Data"
+        },
+        {
+          "label": "Live model file manifest",
+          "url": "https://huggingface.co/api/models/zhengtu666/HIVE-Bench"
         }
       ],
-      "modelStatus": "Author links an official checkpoint collection.",
-      "dataStatus": "Author links the benchmark data separately."
+      "modelStatus": "Public MIT model repository with downloadable checkpoints and configurations.",
+      "dataStatus": "The public MIT dataset repository lists task-level trajectories and video/annotation files. Public scope is the listed files."
     },
     "robolivemem": {
       "status": "open",
@@ -19322,6 +19330,284 @@
       "hardwareStatus": "Glove, robot fingertip adapters and assembly guides are in the official repository.",
       "softwareStatus": "Public preprocessing, retargeting and training/export source. Repository-wide license not verified.",
       "dataStatus": "A small preprocessed demonstration is included. No full study dataset or final policy checkpoints were verified."
+    },
+    "argus": {
+      "status": "partial",
+      "availability": "Research prototype",
+      "verified": "2026-11-30",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.35124v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://argus-wearable.github.io/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/armlabstanford/ProjectArgus"
+        },
+        {
+          "label": "Hardware design files",
+          "url": "https://argus-wearable.github.io/#files"
+        }
+      ],
+      "softwareStatus": "Public ROS 2 host software and example configuration. Repository license not verified.",
+      "hardwareStatus": "Project publishes the core enclosure, chest mount and cuff STL files, plus add-on PCB design files. File license not verified."
+    },
+    "stereohand": {
+      "status": "unknown",
+      "availability": "Research method",
+      "verified": "2026-11-30",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.36203v1"
+        }
+      ]
+    },
+    "handquery": {
+      "status": "unknown",
+      "availability": "Research method",
+      "verified": "2026-11-30",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.36369v1"
+        }
+      ]
+    },
+    "touchatlas": {
+      "status": "unknown",
+      "availability": "Research method",
+      "verified": "2026-11-30",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.37083v1"
+        }
+      ]
+    },
+    "egomirror": {
+      "status": "unknown",
+      "availability": "Research method",
+      "verified": "2026-11-30",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.35934v1"
+        }
+      ]
+    },
+    "prep-egovideo": {
+      "status": "unknown",
+      "availability": "Research method",
+      "verified": "2026-11-30",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.37686v1"
+        }
+      ]
+    },
+    "dexhlm": {
+      "status": "unknown",
+      "availability": "Research dataset",
+      "verified": "2026-11-30",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.35954v1"
+        }
+      ]
+    },
+    "zego": {
+      "status": "unknown",
+      "availability": "Research dataset",
+      "verified": "2026-11-30",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/pdf/2611.37282"
+        }
+      ]
+    },
+    "lapse-vpr": {
+      "status": "unknown",
+      "availability": "Research dataset",
+      "verified": "2026-11-30",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.35750v1"
+        }
+      ]
+    },
+    "icml-imu": {
+      "status": "unknown",
+      "availability": "Research method",
+      "verified": "2026-11-30",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.35719v1"
+        },
+        {
+          "label": "Repository (documentation)",
+          "url": "https://github.com/Ly041021/ICML"
+        }
+      ],
+      "softwareStatus": "Author GitHub provides figures and a release plan. Code, checkpoints and license are marked as pending."
+    },
+    "s3-slam": {
+      "status": "unknown",
+      "availability": "Research method",
+      "verified": "2026-11-30",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.35174v1"
+        }
+      ]
+    },
+    "keyframe-gs-slam": {
+      "status": "unknown",
+      "availability": "Research method",
+      "verified": "2026-11-30",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.37444v1"
+        }
+      ]
+    },
+    "lingbot-map2": {
+      "status": "partial",
+      "availability": "Research method",
+      "verified": "2026-11-30",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.36099v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://technology.robbyant.com/lingbot-map-v2"
+        },
+        {
+          "label": "Code (causal base)",
+          "url": "https://github.com/Robbyant/lingbot-map-v2"
+        },
+        {
+          "label": "Weights (causal base)",
+          "url": "https://huggingface.co/collections/robbyant/lingbot-map-v2"
+        },
+        {
+          "label": "License",
+          "url": "https://github.com/Robbyant/lingbot-map-v2/blob/main/LICENSE.txt"
+        }
+      ],
+      "softwareStatus": "Causal streaming inference code is available under CC BY-NC 4.0. Geometric context reconsolidation (GCR) is described in the paper.",
+      "modelStatus": "The causal base checkpoint is available under CC BY-NC 4.0; GCR artifacts were not verified."
+    },
+    "entity3r": {
+      "status": "unknown",
+      "availability": "Research method",
+      "verified": "2026-11-30",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.35909v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://liujf1226.github.io/Entity3R/"
+        },
+        {
+          "label": "Interactive viewer",
+          "url": "https://liujf1226.github.io/Entity3R/#interactive-viewer"
+        },
+        {
+          "label": "Repository (documentation)",
+          "url": "https://github.com/LiuJF1226/Entity3R"
+        }
+      ],
+      "softwareStatus": "Author repository has documentation and demos. Code and EntityWorld data are listed as pending."
+    },
+    "scale4d": {
+      "status": "partial",
+      "availability": "Research method",
+      "verified": "2026-11-30",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/pdf/2611.35119"
+        },
+        {
+          "label": "Project",
+          "url": "https://facebookresearch.github.io/rlr_scale4d/"
+        },
+        {
+          "label": "Example assets",
+          "url": "https://huggingface.co/facebook/SCALE4D"
+        },
+        {
+          "label": "Repository (documentation)",
+          "url": "https://github.com/facebookresearch/rlr_scale4d"
+        }
+      ],
+      "softwareStatus": "Official public repository documents the planned implementation; code is under legal review.",
+      "modelStatus": "Public CC BY-NC 4.0 example assets. Trained weights are pending legal review."
+    },
+    "wake-egocentric-100h": {
+      "status": "partial",
+      "availability": "Research dataset",
+      "verified": "2026-11-30",
+      "evidence": [
+        {
+          "label": "Official dataset",
+          "url": "https://huggingface.co/datasets/wake-inc/egocentric-100h"
+        },
+        {
+          "label": "Project and samples",
+          "url": "https://wake.inc/datasets/"
+        }
+      ],
+      "dataStatus": "Public ungated LeRobot v3.0 media and motion files under Apache-2.0."
+    },
+    "hiphi-hand": {
+      "status": "partial",
+      "availability": "Research dataset",
+      "verified": "2026-11-30",
+      "evidence": [
+        {
+          "label": "Official dataset",
+          "url": "https://huggingface.co/datasets/noitomrobotics/HiPHI-Hand"
+        },
+        {
+          "label": "Official release announcement",
+          "url": "https://www.globenewswire.com/news-release/2026/11/09/3398459/0/en/noitom-robotics-releases-hiphi-hand-precision-hand-capture-data-used-to-train-nvidia-egohand-and-demonstrates-real-time-hand-reconstruction-at-corl-2026.html"
+        }
+      ],
+      "dataStatus": "Hugging Face file index is public; data download requires gated access."
+    },
+    "perceptron-egohome": {
+      "status": "partial",
+      "availability": "Research dataset",
+      "verified": "2026-11-30",
+      "evidence": [
+        {
+          "label": "Official dataset",
+          "url": "https://huggingface.co/datasets/PerceptronAI/EgoHome"
+        },
+        {
+          "label": "Code (evaluation)",
+          "url": "https://github.com/perceptron-ai-inc/egohome_public_release"
+        }
+      ],
+      "dataStatus": "Public dataset under CC BY-NC 4.0 with additional commercial evaluation permission described in the authors’ license note.",
+      "softwareStatus": "Official public evaluation metrics and prompts for the dataset."
     }
   }
 }
