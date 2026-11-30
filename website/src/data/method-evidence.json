@@ -5785,9 +5785,13 @@
         {
           "label": "Official visualization examples",
           "url": "https://facebookresearch.github.io/projectaria_tools/docs/data_utilities/visualization/visualization_python"
+        },
+        {
+          "label": "Gen 2 integrations",
+          "url": "https://facebookresearch.github.io/projectaria_tools/gen2/research-tools/integrations"
         }
       ],
-      "verified": "2026-10-16",
+      "verified": "2026-12-01",
       "summary": "Supplies readers, calibration, synchronization, visualization, and interfaces for processing Aria recordings.",
       "inputSignals": [
         "Vision",
@@ -5806,7 +5810,7 @@
       "outputSpace": "mixed",
       "evidenceLevel": "tool",
       "trainingType": "model-based",
-      "implementation": "Service returns trajectory CSV, semidense points/observations, online calibration and quality summaries; SDK provides readers and viewers.",
+      "implementation": "Official Gen 2 integrations cover FoundationStereo depth export and visual relocalization with HLOC. Separate model and reference implementation terms apply.",
       "fieldSources": {
         "input": [
           "https://github.com/facebookresearch/projectaria_tools"
@@ -5857,7 +5861,8 @@
           "https://github.com/facebookresearch/projectaria_tools",
           "https://facebookresearch.github.io/projectaria_tools/docs/ARK/mps",
           "https://facebookresearch.github.io/projectaria_tools/gen2/technical-specs/mps/data_formats/slam/mps_trajectory",
-          "https://facebookresearch.github.io/projectaria_tools/gen2/research-tools/dataset/pilot/tutorials/mps_loading"
+          "https://facebookresearch.github.io/projectaria_tools/gen2/research-tools/dataset/pilot/tutorials/mps_loading",
+          "https://facebookresearch.github.io/projectaria_tools/gen2/research-tools/integrations"
         ],
         "stage": [
           "https://github.com/facebookresearch/projectaria_tools"
@@ -17273,7 +17278,7 @@
       "evaluation": "Oxford Spires, KITTI, Sintel, ETH3D, 7-Scenes, Neural RGB-D and Tanks and Temples",
       "policyInput": "Not a policy-learning method",
       "implementation": "Official streaming / windowed demos, benchmark scripts and released checkpoints",
-      "limitations": "No explicit loop-closure detection or pose-graph backend. Windowed VO mode resets state and aligns overlaps; direct-output mode and windowed mode have different drift behavior. See the successor for v2 causal inference and separately studied reconsolidation.",
+      "limitations": "The released base model streams geometry. Map2SLAM is a documented, separate wrapper that adds loop-based online trajectory correction and end-of-sequence dense optimization; its code is forthcoming.",
       "outputSpace": "world",
       "evidenceLevel": "reconstruction",
       "trainingType": "supervised",
@@ -17293,9 +17298,13 @@
         {
           "label": "Successor",
           "url": "https://technology.robbyant.com/lingbot-map-v2"
+        },
+        {
+          "label": "SLAM backend (forthcoming code)",
+          "url": "https://arxiv.org/abs/2611.11169"
         }
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "slam": {
         "family": "streaming",
         "role": "online",
@@ -17360,7 +17369,8 @@
         ],
         "limitations": [
           "https://arxiv.org/html/2604.14141v3",
-          "https://technology.robbyant.com/lingbot-map-v2"
+          "https://technology.robbyant.com/lingbot-map-v2",
+          "https://arxiv.org/abs/2611.11169"
         ],
         "outputSpace": [
           "https://arxiv.org/html/2604.14141v3"
@@ -26192,7 +26202,7 @@
       "coordinateFrame": "Survey coordinate system after similarity alignment; dense pseudo-GT is a separate optimized estimate",
       "scale": "Surveyed metric points constrain evaluation; sparse CP accuracy and dense pseudo-GT accuracy differ",
       "temporal": "Offline annotation, evaluation and optional VI optimization; benchmark is not itself an online estimator",
-      "evaluation": "Paper: over 22 h / 70 km, 63 main recordings plus controlled captures; night, moving platforms and time-varying calibration. Dense pseudo-GT has roughly 20 cm aggregate validation accuracy, not the centimeter CP precision.",
+      "evaluation": "Official training control points are public. The live leaderboard provides separate test categories and variant-specific metrics.",
       "robotPlatform": "Capture / reconstruction reference; no robot policy claim",
       "policyInput": "Not a robot policy",
       "implementation": "Sparse CP triangulation/alignment, dense visual-inertial optimization, sequence-format converters and evaluation server",
@@ -26216,9 +26226,13 @@
         {
           "label": "Dataset",
           "url": "https://cvg-data.inf.ethz.ch/lamaria/"
+        },
+        {
+          "label": "Live leaderboard",
+          "url": "https://lamaria.ethz.ch/leaderboard"
         }
       ],
-      "verified": "2026-10-16",
+      "verified": "2026-12-01",
       "slam": {
         "family": "evaluation",
         "role": "offline",
@@ -26292,7 +26306,8 @@
           "https://arxiv.org/abs/2509.26639",
           "https://github.com/cvg/lamaria",
           "https://lamaria.ethz.ch/",
-          "https://cvg-data.inf.ethz.ch/lamaria/"
+          "https://cvg-data.inf.ethz.ch/lamaria/",
+          "https://lamaria.ethz.ch/leaderboard"
         ],
         "implementation": [
           "https://arxiv.org/abs/2509.26639",
@@ -67106,8 +67121,8 @@
       "bodyCoverage": "Scene",
       "supervision": "See primary method and training protocol.",
       "evaluation": "Visual-inertial benchmark evaluation",
-      "implementation": "Actual reference implementation verified; GPL-3.0.",
-      "verified": "2026-10-21",
+      "implementation": "Public GPL-3.0 implementation provides a reproducible BigRoom3 Aria example, additional Aria Office sequences and documented ScaRF-SLAM input. Model terms are independent.",
+      "verified": "2026-12-01",
       "sources": [
         {
           "label": "Primary v1 method, affiliations and evaluation",
@@ -67116,6 +67131,14 @@
         {
           "label": "Code",
           "url": "https://github.com/ori-drs/FoundationVIO"
+        },
+        {
+          "label": "Aria walkthrough",
+          "url": "https://github.com/ori-drs/FoundationVIO#project-aria"
+        },
+        {
+          "label": "Aria Office samples",
+          "url": "https://drive.google.com/drive/folders/1bxeWuI7iZ_19IX0bpkuoyeWR1ZS0f-a0"
         }
       ],
       "fieldSources": {
@@ -67165,7 +67188,9 @@
           "https://arxiv.org/html/2610.14951v1",
           "https://github.com/ori-drs/FoundationVIO/tree/main",
           "https://github.com/ori-drs/FoundationVIO/blob/main/foundation_vio/app.py",
-          "https://github.com/ori-drs/FoundationVIO/blob/main/LICENSE"
+          "https://github.com/ori-drs/FoundationVIO/blob/main/LICENSE",
+          "https://github.com/ori-drs/FoundationVIO#project-aria",
+          "https://drive.google.com/drive/folders/1bxeWuI7iZ_19IX0bpkuoyeWR1ZS0f-a0"
         ],
         "slam": [
           "https://arxiv.org/html/2610.14951v1"
@@ -82462,7 +82487,7 @@
       "trainingType": "model-based",
       "scale": "Metric scale from a geometry prior or optional calibrated IMU.",
       "coordinateFrame": "World-space trajectory with metric scale variables.",
-      "verified": "2026-11-28",
+      "verified": "2026-12-01",
       "sources": [
         {
           "label": "Primary paper",
@@ -82475,6 +82500,10 @@
         {
           "label": "Code (Apache-2.0)",
           "url": "https://github.com/ErnestoLozano/Xtream"
+        },
+        {
+          "label": "VBR IMU calibration (CC BY-SA 4.0)",
+          "url": "https://huggingface.co/datasets/ernestolozano/vbr-imu-calib"
         }
       ],
       "fieldSources": {
@@ -82528,6 +82557,9 @@
         "slam": [
           "https://arxiv.org/html/2611.31757v1",
           "https://ernestolozano.github.io/xtream/"
+        ],
+        "implementation": [
+          "https://huggingface.co/datasets/ernestolozano/vbr-imu-calib"
         ]
       },
       "slam": {
@@ -82539,7 +82571,8 @@
         "metricScale": "Estimated metric visual priors or calibrated inertial measurements.",
         "calibration": "Monocular RGB; visual–inertial mode expects synchronized calibrated IMU.",
         "captureRelevance": "Reference for long-video metric camera trajectories and geometry."
-      }
+      },
+      "implementation": "Apache-2.0 implementation includes monocular and monocular–inertial runners, camera-pose and dense-map export, trajectory evaluation, and linked VBR calibration files."
     },
     "finedex": {
       "summary": "Turns finger-specific language instructions into generated interactions and validates their execution on a humanoid.",
@@ -84491,6 +84524,2444 @@
         }
       ],
       "verified": "2026-11-30"
+    },
+    "accord": {
+      "summary": "Anchors predicted dense submaps at metric scale with OpenVINS and revisits.",
+      "input": "A single camera and IMU feed OpenVINS. Depth Anything 3 predicts depth for windows of image keyframes.",
+      "output": "Corrected body trajectory and colored metric point-cloud submaps.",
+      "outputRepresentation": "Corrected body trajectory and colored metric point-cloud submaps.",
+      "inputSignals": [
+        "Vision",
+        "IMU"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "evaluation": "Reports indoor, handheld and outdoor evaluation on TUM-VI, ORI, Hilti-Oxford, Oxford Spires and a phone rig.",
+      "robotEvidence": "Reports indoor, handheld and outdoor evaluation on TUM-VI, ORI, Hilti-Oxford, Oxford Spires and a phone rig.",
+      "limitations": "Loop closure corrects pose graph; full overlap correction is done at export by default and optional live refinement is separately scored.",
+      "evidenceLevel": "reconstruction",
+      "outputSpace": "world",
+      "slam": {
+        "family": "visual-inertial",
+        "systemType": "Dense visual-inertial SLAM",
+        "role": "online",
+        "sensors": [
+          "One calibrated camera",
+          "Synchronized IMU"
+        ],
+        "loopClosure": "yes",
+        "relocalization": "unknown",
+        "metricScale": "OpenVINS sparse 3D points anchor predicted depth in metric scale.",
+        "calibration": "Camera intrinsics, camera–IMU extrinsics and synchronized timestamps.",
+        "captureRelevance": "Evaluated on handheld sequences and a two-phone rig."
+      },
+      "scale": "OpenVINS sparse 3D points anchor predicted depth in metric scale.",
+      "coordinateFrame": "Map, body and camera frames in ROS 2",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2611.25279v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2611.25279v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2611.25279v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2611.25279v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2611.25279v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.25279v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2611.25279v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2611.25279v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2611.25279v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2611.25279v1",
+          "https://github.com/be2rlab/ACCORD",
+          "https://huggingface.co/datasets/BE2R/accord-phone-rig"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2611.25279v1"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/html/2611.25279v1"
+        ],
+        "slam": [
+          "https://arxiv.org/html/2611.25279v1"
+        ],
+        "scale": [
+          "https://arxiv.org/html/2611.25279v1"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/html/2611.25279v1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.25279v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://be2rlab.github.io/accord-website/"
+        },
+        {
+          "label": "Code (GPL-3.0)",
+          "url": "https://github.com/be2rlab/ACCORD"
+        },
+        {
+          "label": "Data (CC BY 4.0 phone rig)",
+          "url": "https://huggingface.co/datasets/BE2R/accord-phone-rig"
+        }
+      ],
+      "verified": "2026-12-01"
+    },
+    "map2slam": {
+      "summary": "Wraps a frozen streaming model with a revisable trajectory and dense back end.",
+      "input": "Sequential RGB frames with frozen LingBot-Map and two inference directions.",
+      "output": "Online trajectory correction and a full-sequence refined dense map from keyframe depths.",
+      "outputRepresentation": "Online trajectory correction and a full-sequence refined dense map from keyframe depths.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "evaluation": "Compares dense reconstruction and trajectories on indoor and outdoor datasets.",
+      "robotEvidence": "Compares dense reconstruction and trajectories on indoor and outdoor datasets.",
+      "limitations": "Tracking and trajectory correction run online. Dense joint pose/depth refinement is after the sequence and implementation is pending.",
+      "evidenceLevel": "reconstruction",
+      "outputSpace": "world",
+      "slam": {
+        "family": "learned",
+        "systemType": "Monocular dense SLAM",
+        "role": "online",
+        "sensors": [
+          "Monocular RGB stream"
+        ],
+        "loopClosure": "yes",
+        "relocalization": "unknown",
+        "metricScale": "Foundation-model scale with geometric constraints; no inertial or stereo scale observations in the evaluated pipeline.",
+        "calibration": "Online causal tracking reuses cached features; bidirectional inference on keyframes supplies backend measurements.",
+        "captureRelevance": "A general RGB capture reference for map correction on revisits."
+      },
+      "scale": "Foundation-model scale with geometric constraints; no inertial or stereo scale observations in the evaluated pipeline.",
+      "coordinateFrame": "Persistent map-frame trajectory and keyframe depth",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2611.11169v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2611.11169v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2611.11169v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2611.11169v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2611.11169v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.11169v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2611.11169v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2611.11169v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2611.11169v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2611.11169v1",
+          "https://github.com/robbyant-research/Map2SLAM"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2611.11169v1"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/html/2611.11169v1"
+        ],
+        "slam": [
+          "https://arxiv.org/html/2611.11169v1"
+        ],
+        "scale": [
+          "https://arxiv.org/html/2611.11169v1"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/html/2611.11169v1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.11169v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://robbyant-research.github.io/Map2SLAM/"
+        },
+        {
+          "label": "Code (forthcoming)",
+          "url": "https://github.com/robbyant-research/Map2SLAM"
+        }
+      ],
+      "verified": "2026-12-01"
+    },
+    "slam-dunk": {
+      "summary": "Models camera drift and gyroscope intrinsics while refining long wearable trajectories.",
+      "input": "LaMAria stereo-inertial VRS with separate Aria calibration JSON.",
+      "output": "Refined 6-DoF wearable trajectory (`trajectory.txt`).",
+      "outputRepresentation": "Refined 6-DoF wearable trajectory (`trajectory.txt`).",
+      "inputSignals": [
+        "Vision",
+        "IMU"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "evaluation": "Author report evaluates LaMAria, including low-light and moving-platform categories, and UZH-FPV.",
+      "robotEvidence": "Author report evaluates LaMAria, including low-light and moving-platform categories, and UZH-FPV.",
+      "limitations": "Offline whole-recording refinement; leaderboard standings change and do not imply live tracking.",
+      "evidenceLevel": "reconstruction",
+      "outputSpace": "world",
+      "slam": {
+        "family": "capture",
+        "systemType": "Offline ego SLAM",
+        "role": "offline",
+        "sensors": [
+          "Aria stereo frames",
+          "Synchronized IMU"
+        ],
+        "loopClosure": "yes",
+        "relocalization": "unknown",
+        "metricScale": "Metric visual-inertial estimation from calibrated stereo-inertial recordings.",
+        "calibration": "Jointly refines time-varying camera calibration and gyroscope intrinsics during offline bundle adjustment.",
+        "captureRelevance": "Directly evaluated on long head-worn LaMAria recordings."
+      },
+      "scale": "Metric visual-inertial estimation from calibrated stereo-inertial recordings.",
+      "coordinateFrame": "Local metric trajectory",
+      "fieldSources": {
+        "summary": [
+          "https://www.alphaxiv.org/abs/2611.slam-dunk.pdf"
+        ],
+        "input": [
+          "https://www.alphaxiv.org/abs/2611.slam-dunk.pdf"
+        ],
+        "output": [
+          "https://www.alphaxiv.org/abs/2611.slam-dunk.pdf"
+        ],
+        "outputRepresentation": [
+          "https://www.alphaxiv.org/abs/2611.slam-dunk.pdf"
+        ],
+        "inputSignals": [
+          "https://www.alphaxiv.org/abs/2611.slam-dunk.pdf"
+        ],
+        "bodyCoverage": [
+          "https://www.alphaxiv.org/abs/2611.slam-dunk.pdf"
+        ],
+        "stage": [
+          "https://www.alphaxiv.org/abs/2611.slam-dunk.pdf"
+        ],
+        "evaluation": [
+          "https://www.alphaxiv.org/abs/2611.slam-dunk.pdf"
+        ],
+        "robotEvidence": [
+          "https://www.alphaxiv.org/abs/2611.slam-dunk.pdf"
+        ],
+        "limitations": [
+          "https://www.alphaxiv.org/abs/2611.slam-dunk.pdf",
+          "https://github.com/jacobvm04/slam-dunk"
+        ],
+        "evidenceLevel": [
+          "https://www.alphaxiv.org/abs/2611.slam-dunk.pdf"
+        ],
+        "outputSpace": [
+          "https://www.alphaxiv.org/abs/2611.slam-dunk.pdf"
+        ],
+        "slam": [
+          "https://www.alphaxiv.org/abs/2611.slam-dunk.pdf"
+        ],
+        "scale": [
+          "https://www.alphaxiv.org/abs/2611.slam-dunk.pdf"
+        ],
+        "coordinateFrame": [
+          "https://www.alphaxiv.org/abs/2611.slam-dunk.pdf"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://www.alphaxiv.org/abs/2611.slam-dunk.pdf"
+        },
+        {
+          "label": "Code (AGPL-3.0-only)",
+          "url": "https://github.com/jacobvm04/slam-dunk"
+        },
+        {
+          "label": "Exact benchmark submission",
+          "url": "https://lamaria.ethz.ch/method_info.php?id=49"
+        }
+      ],
+      "verified": "2026-12-01"
+    },
+    "aria-hloc": {
+      "summary": "Builds a sparse map from Aria recordings and anchors live or recorded VIO with visual fixes.",
+      "input": "Previously recorded calibrated Aria data and MPS, followed by new camera queries or live video.",
+      "output": "Sparse metric map and 6-DoF visual fixes in the map frame; optional alignment of live VIO to that map.",
+      "outputRepresentation": "Sparse metric map and 6-DoF visual fixes in the map frame; optional alignment of live VIO to that map.",
+      "inputSignals": [
+        "Vision",
+        "IMU"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "evaluation": "Author examples cover map building and recorded/live relocalization.",
+      "robotEvidence": "Author examples cover map building and recorded/live relocalization.",
+      "limitations": "Requires a map. Global retrieval, local matching and pose solving form a relocalization stage, rather than a full online mapping back end.",
+      "evidenceLevel": "reconstruction",
+      "outputSpace": "world",
+      "slam": {
+        "family": "capture",
+        "systemType": "Map-based relocalization",
+        "role": "online",
+        "sensors": [
+          "Aria Gen 2 RGB or SLAM cameras",
+          "Existing MPS poses for mapping"
+        ],
+        "loopClosure": "no",
+        "relocalization": "yes",
+        "metricScale": "Aria MPS camera poses seed metric triangulation.",
+        "calibration": "VRS time and device calibration; queries can use RGB or the calibrated SLAM camera rig.",
+        "captureRelevance": "Direct Aria capture workflow for localization against a reusable map."
+      },
+      "scale": "Aria MPS camera poses seed metric triangulation.",
+      "coordinateFrame": "Existing Aria MPS map coordinate frame",
+      "fieldSources": {
+        "summary": [
+          "https://facebookresearch.github.io/projectaria_tools/gen2/research-tools/integrations#visual-relocalization-with-hloc---github-repository"
+        ],
+        "input": [
+          "https://facebookresearch.github.io/projectaria_tools/gen2/research-tools/integrations#visual-relocalization-with-hloc---github-repository"
+        ],
+        "output": [
+          "https://facebookresearch.github.io/projectaria_tools/gen2/research-tools/integrations#visual-relocalization-with-hloc---github-repository"
+        ],
+        "outputRepresentation": [
+          "https://facebookresearch.github.io/projectaria_tools/gen2/research-tools/integrations#visual-relocalization-with-hloc---github-repository"
+        ],
+        "inputSignals": [
+          "https://facebookresearch.github.io/projectaria_tools/gen2/research-tools/integrations#visual-relocalization-with-hloc---github-repository"
+        ],
+        "bodyCoverage": [
+          "https://facebookresearch.github.io/projectaria_tools/gen2/research-tools/integrations#visual-relocalization-with-hloc---github-repository"
+        ],
+        "stage": [
+          "https://facebookresearch.github.io/projectaria_tools/gen2/research-tools/integrations#visual-relocalization-with-hloc---github-repository"
+        ],
+        "evaluation": [
+          "https://facebookresearch.github.io/projectaria_tools/gen2/research-tools/integrations#visual-relocalization-with-hloc---github-repository"
+        ],
+        "robotEvidence": [
+          "https://facebookresearch.github.io/projectaria_tools/gen2/research-tools/integrations#visual-relocalization-with-hloc---github-repository"
+        ],
+        "limitations": [
+          "https://facebookresearch.github.io/projectaria_tools/gen2/research-tools/integrations#visual-relocalization-with-hloc---github-repository",
+          "https://github.com/facebookresearch/projectaria_hloc_example"
+        ],
+        "evidenceLevel": [
+          "https://facebookresearch.github.io/projectaria_tools/gen2/research-tools/integrations#visual-relocalization-with-hloc---github-repository"
+        ],
+        "outputSpace": [
+          "https://facebookresearch.github.io/projectaria_tools/gen2/research-tools/integrations#visual-relocalization-with-hloc---github-repository"
+        ],
+        "slam": [
+          "https://facebookresearch.github.io/projectaria_tools/gen2/research-tools/integrations#visual-relocalization-with-hloc---github-repository"
+        ],
+        "scale": [
+          "https://facebookresearch.github.io/projectaria_tools/gen2/research-tools/integrations#visual-relocalization-with-hloc---github-repository"
+        ],
+        "coordinateFrame": [
+          "https://facebookresearch.github.io/projectaria_tools/gen2/research-tools/integrations#visual-relocalization-with-hloc---github-repository"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Official resource",
+          "url": "https://facebookresearch.github.io/projectaria_tools/gen2/research-tools/integrations#visual-relocalization-with-hloc---github-repository"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/facebookresearch/projectaria_hloc_example"
+        },
+        {
+          "label": "Documentation",
+          "url": "https://facebookresearch.github.io/projectaria_tools/gen2/research-tools/integrations"
+        }
+      ],
+      "verified": "2026-12-01"
+    },
+    "aria-viba": {
+      "summary": "Refines recorded Aria motion, map observations and camera/IMU calibration with full sensor modeling.",
+      "input": "Aria Gen 1 or Gen 2 recordings, SLAM observations and IMU preintegration; image measurements can include rolling shutter.",
+      "output": "Refined device trajectory and visual map, camera and IMU intrinsics/extrinsics, and optional time-varying states.",
+      "outputRepresentation": "Refined device trajectory and visual map, camera and IMU intrinsics/extrinsics, and optional time-varying states.",
+      "inputSignals": [
+        "Vision",
+        "IMU"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "evaluation": "Project describes Aria VRS ingestion and derived LaMAria tooling.",
+      "robotEvidence": "Project describes Aria VRS ingestion and derived LaMAria tooling.",
+      "limitations": "Offline post-processing. Requires pre-existing trajectories and observations.",
+      "evidenceLevel": "reconstruction",
+      "toolTopics": [
+        "calibration"
+      ],
+      "coordinateFrame": "Aria metric trajectory and map frame",
+      "fieldSources": {
+        "summary": [
+          "https://github.com/facebookresearch/visual_inertial_bundle_adjustment"
+        ],
+        "input": [
+          "https://github.com/facebookresearch/visual_inertial_bundle_adjustment"
+        ],
+        "output": [
+          "https://github.com/facebookresearch/visual_inertial_bundle_adjustment"
+        ],
+        "outputRepresentation": [
+          "https://github.com/facebookresearch/visual_inertial_bundle_adjustment"
+        ],
+        "inputSignals": [
+          "https://github.com/facebookresearch/visual_inertial_bundle_adjustment"
+        ],
+        "bodyCoverage": [
+          "https://github.com/facebookresearch/visual_inertial_bundle_adjustment"
+        ],
+        "stage": [
+          "https://github.com/facebookresearch/visual_inertial_bundle_adjustment"
+        ],
+        "evaluation": [
+          "https://github.com/facebookresearch/visual_inertial_bundle_adjustment"
+        ],
+        "robotEvidence": [
+          "https://github.com/facebookresearch/visual_inertial_bundle_adjustment"
+        ],
+        "limitations": [
+          "https://github.com/facebookresearch/visual_inertial_bundle_adjustment"
+        ],
+        "evidenceLevel": [
+          "https://github.com/facebookresearch/visual_inertial_bundle_adjustment"
+        ],
+        "toolTopics": [
+          "https://github.com/facebookresearch/visual_inertial_bundle_adjustment"
+        ],
+        "coordinateFrame": [
+          "https://github.com/facebookresearch/visual_inertial_bundle_adjustment"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Official resource",
+          "url": "https://github.com/facebookresearch/visual_inertial_bundle_adjustment"
+        },
+        {
+          "label": "Documentation",
+          "url": "https://github.com/facebookresearch/visual_inertial_bundle_adjustment#readme"
+        }
+      ],
+      "verified": "2026-12-01"
+    },
+    "anyvio": {
+      "summary": "Fuses streaming visual and inertial motion estimates in one forward pass.",
+      "input": "Causal visual geometry model, inertial foundation model and a learned reliability head.",
+      "output": "Metric odometry trajectory and online geometric reconstruction.",
+      "outputRepresentation": "Metric odometry trajectory and online geometric reconstruction.",
+      "inputSignals": [
+        "Vision",
+        "IMU"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "evaluation": "Includes head-worn, handheld, robot and vehicle evaluations; real onboard deployments are in vehicles.",
+      "robotEvidence": "Includes head-worn, handheld, robot and vehicle evaluations; real onboard deployments are in vehicles.",
+      "limitations": "The tested design publishes streaming odometry. A loop-corrected mapping back end is not reported.",
+      "evidenceLevel": "reconstruction",
+      "outputSpace": "world",
+      "slam": {
+        "family": "visual-inertial",
+        "systemType": "Learned visual-inertial odometry",
+        "role": "online",
+        "sensors": [
+          "Monocular RGB",
+          "Synchronized IMU"
+        ],
+        "loopClosure": "no",
+        "relocalization": "unknown",
+        "metricScale": "Learned fusion of metric visual and inertial motion estimates.",
+        "calibration": "Time-aligned image and IMU windows in defined sensor frames.",
+        "captureRelevance": "Evaluated on head-mounted and handheld sequences among nine datasets."
+      },
+      "scale": "Learned fusion of metric visual and inertial motion estimates.",
+      "coordinateFrame": "Integrated metric trajectory frame",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2611.26625v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2611.26625v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2611.26625v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2611.26625v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2611.26625v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.26625v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2611.26625v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2611.26625v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2611.26625v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2611.26625v1"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2611.26625v1"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/html/2611.26625v1"
+        ],
+        "slam": [
+          "https://arxiv.org/html/2611.26625v1"
+        ],
+        "scale": [
+          "https://arxiv.org/html/2611.26625v1"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/html/2611.26625v1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.26625v1"
+        }
+      ],
+      "verified": "2026-12-01"
+    },
+    "splattether": {
+      "summary": "Ties visual-inertial localization to renderings of an existing Gaussian-splatting map.",
+      "input": "Camera images and IMU with a prebuilt 3DGS map; render-to-image matching predicts uncertainty.",
+      "output": "Map-frame pose estimates over mapped and temporarily unmapped parts of a trajectory.",
+      "outputRepresentation": "Map-frame pose estimates over mapped and temporarily unmapped parts of a trajectory.",
+      "inputSignals": [
+        "Vision",
+        "IMU"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "evaluation": "Reports evaluations using an in-house RGB-D benchmark rig and ScanNet-derived experiments.",
+      "robotEvidence": "Reports evaluations using an in-house RGB-D benchmark rig and ScanNet-derived experiments.",
+      "limitations": "Requires a prebuilt map; the evaluated method localizes and does not construct new 3DGS map geometry.",
+      "evidenceLevel": "reconstruction",
+      "outputSpace": "world",
+      "slam": {
+        "family": "visual-inertial",
+        "systemType": "Map-based localization",
+        "role": "online",
+        "sensors": [
+          "Monocular camera",
+          "IMU",
+          "Prebuilt 3D Gaussian Splatting map"
+        ],
+        "loopClosure": "no",
+        "relocalization": "unknown",
+        "metricScale": "The prebuilt map defines the frame and metric scale for anchored localization.",
+        "calibration": "Matches live images to map renderings and fuses covariance-weighted observations with IMU factors.",
+        "captureRelevance": "Reference for localizing a capture rig in a previously mapped area."
+      },
+      "scale": "The prebuilt map defines the frame and metric scale for anchored localization.",
+      "coordinateFrame": "Prebuilt 3DGS map frame",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2611.35452v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2611.35452v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2611.35452v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2611.35452v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2611.35452v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.35452v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2611.35452v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2611.35452v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2611.35452v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2611.35452v1"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2611.35452v1"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/html/2611.35452v1"
+        ],
+        "slam": [
+          "https://arxiv.org/html/2611.35452v1"
+        ],
+        "scale": [
+          "https://arxiv.org/html/2611.35452v1"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/html/2611.35452v1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.35452v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://smrg-students.github.io/splattether-site/"
+        }
+      ],
+      "verified": "2026-12-01"
+    },
+    "promano": {
+      "summary": "Upgrades feed-forward 3D geometry using projective correction constrained by metric VIO anchors.",
+      "input": "Image windows and sparse VIO-derived metric depths.",
+      "output": "Dense world-space point clouds and trajectories after depth-dependent metric upgrade.",
+      "outputRepresentation": "Dense world-space point clouds and trajectories after depth-dependent metric upgrade.",
+      "inputSignals": [
+        "Vision",
+        "IMU"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "evaluation": "Evaluated on EuRoC and CID-SIMS, including controlled depth-distortion comparisons.",
+      "robotEvidence": "Evaluated on EuRoC and CID-SIMS, including controlled depth-distortion comparisons.",
+      "limitations": "A scale and geometry correction module; author code is pending.",
+      "evidenceLevel": "reconstruction",
+      "outputSpace": "world",
+      "slam": {
+        "family": "visual-inertial",
+        "systemType": "Metric reconstruction alignment",
+        "role": "hybrid",
+        "sensors": [
+          "Monocular RGB",
+          "Visual-inertial odometry anchors"
+        ],
+        "loopClosure": "unknown",
+        "relocalization": "unknown",
+        "metricScale": "Metric depth/scale is constrained by sparse visual–inertial anchors through a projective correction.",
+        "calibration": "Monocular cameras and synchronized IMU supply a visual-inertial trajectory and metric landmarks.",
+        "captureRelevance": "General metric upgrade for camera–IMU capture, demonstrated on standard and synthetic sequences."
+      },
+      "scale": "Metric depth/scale is constrained by sparse visual–inertial anchors through a projective correction.",
+      "coordinateFrame": "VIO-anchored reconstruction frame",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2611.34480v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2611.34480v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2611.34480v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2611.34480v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2611.34480v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.34480v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2611.34480v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2611.34480v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2611.34480v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2611.34480v1",
+          "https://github.com/h0xg/ProManO-code"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2611.34480v1"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/html/2611.34480v1"
+        ],
+        "slam": [
+          "https://arxiv.org/html/2611.34480v1"
+        ],
+        "scale": [
+          "https://arxiv.org/html/2611.34480v1"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/html/2611.34480v1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.34480v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://h0xg.github.io/ProManO/"
+        },
+        {
+          "label": "Code (forthcoming)",
+          "url": "https://github.com/h0xg/ProManO-code"
+        }
+      ],
+      "verified": "2026-12-01"
+    },
+    "facet-slam": {
+      "summary": "Builds triangle-splat maps from RGB-D and exports a connected mesh directly.",
+      "input": "RGB-D observations with a camera tracker and a concurrent GPU triangle-splat mapper.",
+      "output": "Metric camera trajectory, renderable triangular scene representation and directly exportable connected surface.",
+      "outputRepresentation": "Metric camera trajectory, renderable triangular scene representation and directly exportable connected surface.",
+      "inputSignals": [
+        "Vision",
+        "Depth"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "evaluation": "Paper reports indoor RGB-D benchmark comparisons; the repo also documents live RealSense D435 support.",
+      "robotEvidence": "Paper reports indoor RGB-D benchmark comparisons; the repo also documents live RealSense D435 support.",
+      "limitations": "Requires measured RGB-D. Mesh export and image rendering are separate parts of evaluation.",
+      "evidenceLevel": "reconstruction",
+      "outputSpace": "world",
+      "slam": {
+        "family": "rgbd",
+        "systemType": "Triangle-splatting SLAM",
+        "role": "online",
+        "sensors": [
+          "Calibrated RGB-D camera"
+        ],
+        "loopClosure": "unknown",
+        "relocalization": "unknown",
+        "metricScale": "Measured depth supplies metric scale.",
+        "calibration": "Assumes aligned calibrated RGB-D observations and camera intrinsics.",
+        "captureRelevance": "General indoor RGB-D capture and mesh-processing reference."
+      },
+      "scale": "Measured depth supplies metric scale.",
+      "coordinateFrame": "Metric SLAM map frame",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2611.23935v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2611.23935v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2611.23935v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2611.23935v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2611.23935v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.23935v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2611.23935v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2611.23935v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2611.23935v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2611.23935v1",
+          "https://github.com/edward62740/Facet-SLAM"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2611.23935v1"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/html/2611.23935v1"
+        ],
+        "slam": [
+          "https://arxiv.org/html/2611.23935v1"
+        ],
+        "scale": [
+          "https://arxiv.org/html/2611.23935v1"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/html/2611.23935v1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.23935v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://edward62740.github.io/facetslam/"
+        },
+        {
+          "label": "Code (research use)",
+          "url": "https://github.com/edward62740/Facet-SLAM"
+        }
+      ],
+      "verified": "2026-12-01"
+    },
+    "gold-slam": {
+      "summary": "Uses panoramic features in LiDAR blind zones and measured range for Gaussian mapping.",
+      "input": "Panoramic images, LiDAR and inertial measurements.",
+      "output": "Sensor trajectory and a 3D Gaussian map beyond the unfilled LiDAR coverage.",
+      "outputRepresentation": "Sensor trajectory and a 3D Gaussian map beyond the unfilled LiDAR coverage.",
+      "inputSignals": [
+        "Vision",
+        "LiDAR",
+        "IMU"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "evaluation": "Paper evaluates WHOLE, Hilti-Oxford and Oxford Spires.",
+      "robotEvidence": "Paper evaluates WHOLE, Hilti-Oxford and Oxford Spires.",
+      "limitations": "The sensor rig includes LiDAR. A panorama alone is insufficient to reproduce the demonstrated setup.",
+      "evidenceLevel": "reconstruction",
+      "outputSpace": "world",
+      "slam": {
+        "family": "lidar-visual-inertial",
+        "systemType": "Panoramic LiDAR–visual–inertial mapping",
+        "role": "online",
+        "sensors": [
+          "Panoramic RGB",
+          "LiDAR scans",
+          "IMU"
+        ],
+        "loopClosure": "unknown",
+        "relocalization": "unknown",
+        "metricScale": "Measured LiDAR range and inertial fusion constrain metric scale.",
+        "calibration": "Calibrated omnidirectional imaging, LiDAR-to-camera transform and synchronized IMU.",
+        "captureRelevance": "Demonstrated with separately labeled handheld and aerial scene captures."
+      },
+      "scale": "Measured LiDAR range and inertial fusion constrain metric scale.",
+      "coordinateFrame": "LiDAR–inertial odometry frame and spherical camera projections",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2611.32335v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2611.32335v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2611.32335v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2611.32335v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2611.32335v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.32335v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2611.32335v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2611.32335v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2611.32335v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2611.32335v1",
+          "https://huggingface.co/datasets/InSAI-Lab/WHOLE"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2611.32335v1"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/html/2611.32335v1"
+        ],
+        "slam": [
+          "https://arxiv.org/html/2611.32335v1"
+        ],
+        "scale": [
+          "https://arxiv.org/html/2611.32335v1"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/html/2611.32335v1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.32335v1"
+        },
+        {
+          "label": "Project repository (demos)",
+          "url": "https://github.com/InSAI-Lab/GOLD-SLAM"
+        },
+        {
+          "label": "Data (WHOLE)",
+          "url": "https://huggingface.co/datasets/InSAI-Lab/WHOLE"
+        }
+      ],
+      "verified": "2026-12-01"
+    },
+    "cosphere-slam": {
+      "summary": "Registers panoramas with large heading differences into a shared multi-agent Gaussian map.",
+      "input": "Multiple agents send panoramic visual observations and pose information to a mapping server.",
+      "output": "Joint map, globally adjusted camera poses and Gaussian rendering.",
+      "outputRepresentation": "Joint map, globally adjusted camera poses and Gaussian rendering.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "evaluation": "Evaluates multi-agent panoramic trajectories and renderings across development and held-out scenes.",
+      "robotEvidence": "Evaluates multi-agent panoramic trajectories and renderings across development and held-out scenes.",
+      "limitations": "Generally framed as collaborative 360° mapping; implementation release was not verified.",
+      "evidenceLevel": "reconstruction",
+      "outputSpace": "world",
+      "slam": {
+        "family": "learned",
+        "systemType": "Collaborative panoramic dense SLAM",
+        "role": "online",
+        "sensors": [
+          "Equirectangular panorama sequences"
+        ],
+        "loopClosure": "yes",
+        "relocalization": "unknown",
+        "metricScale": "Uses local geometry and global Sim(3) consensus across agents; no fixed metric baseline is assumed.",
+        "calibration": "Each panoramic frame is resampled into six cubemap faces with spherical transformations.",
+        "captureRelevance": "Capture-processing reference for multi-camera 360° camera rigs."
+      },
+      "scale": "Uses local geometry and global Sim(3) consensus across agents; no fixed metric baseline is assumed.",
+      "coordinateFrame": "Shared multi-agent scene frame with Sim(3) alignment",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2611.22235v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2611.22235v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2611.22235v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2611.22235v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2611.22235v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.22235v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2611.22235v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2611.22235v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2611.22235v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2611.22235v1"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2611.22235v1"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/html/2611.22235v1"
+        ],
+        "slam": [
+          "https://arxiv.org/html/2611.22235v1"
+        ],
+        "scale": [
+          "https://arxiv.org/html/2611.22235v1"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/html/2611.22235v1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.22235v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://cosphere-slam.github.io/"
+        }
+      ],
+      "verified": "2026-12-01"
+    },
+    "pi4": {
+      "summary": "Reconstructs geometry and motion tracks in a joint forward pass from RGB views.",
+      "input": "One RGB frame, unordered multi-view RGB images, or an RGB video clip.",
+      "output": "Dense camera poses, depth and metric geometry, plus 2D/3D point tracks and motion masks on multi-view inputs.",
+      "outputRepresentation": "Dense camera poses, depth and metric geometry, plus 2D/3D point tracks and motion masks on multi-view inputs.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "evaluation": "Reported benchmarks include depth, trajectory, reconstruction, dynamics segmentation and tracking.",
+      "robotEvidence": "Reported benchmarks include depth, trajectory, reconstruction, dynamics segmentation and tracking.",
+      "limitations": "A joint batch model. Long demos are processed in one pass and do not establish causal tracking.",
+      "evidenceLevel": "reconstruction",
+      "outputSpace": "world",
+      "slam": {
+        "family": "foundation",
+        "systemType": "Geometry foundation",
+        "role": "offline",
+        "sensors": [
+          "Uncalibrated RGB image, views or video"
+        ],
+        "loopClosure": "no",
+        "relocalization": "no",
+        "metricScale": "Metric scale is predicted from visual priors and is not a physical measurement.",
+        "calibration": "Joint batch inference operates on uncalibrated input without supplied camera poses.",
+        "captureRelevance": "Reference for reconstructing dynamic scenes and estimating motion from casual recordings."
+      },
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "monocular",
+          "multiview",
+          "video"
+        ],
+        "inputSetup": [
+          "monocular",
+          "multiview",
+          "video"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "metric-predicted"
+        ],
+        "systemType": "Scene geometry and motion",
+        "outputType": "Monocular or multi-view depth, camera poses, 3D points and tracks.",
+        "scaleSource": "Learned metric calibration from visual priors.",
+        "temporal": "Joint batch inputs, with motion tracks for multiple images.",
+        "captureRelevance": "General egocentric recording reference; no wearables required."
+      },
+      "scale": "Metric scale is predicted from visual priors and is not a physical measurement.",
+      "coordinateFrame": "Recovered scene coordinates",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2611.23144v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2611.23144v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2611.23144v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2611.23144v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2611.23144v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.23144v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2611.23144v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2611.23144v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2611.23144v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2611.23144v1",
+          "https://github.com/yyfz/Pi4",
+          "https://huggingface.co/yyfz233/Pi4"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2611.23144v1"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/html/2611.23144v1"
+        ],
+        "slam": [
+          "https://arxiv.org/html/2611.23144v1"
+        ],
+        "toolTopics": [
+          "https://arxiv.org/html/2611.23144v1"
+        ],
+        "perception": [
+          "https://arxiv.org/html/2611.23144v1"
+        ],
+        "scale": [
+          "https://arxiv.org/html/2611.23144v1"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/html/2611.23144v1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.23144v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://yyfz.github.io/pi4/"
+        },
+        {
+          "label": "Code (CC BY-NC 4.0)",
+          "url": "https://github.com/yyfz/Pi4"
+        },
+        {
+          "label": "Weights (CC BY-NC 4.0)",
+          "url": "https://huggingface.co/yyfz233/Pi4"
+        },
+        {
+          "label": "Demo",
+          "url": "https://huggingface.co/spaces/yyfz233/Pi4"
+        }
+      ],
+      "verified": "2026-12-01"
+    },
+    "camera3r": {
+      "summary": "Adapts perspective-trained reconstruction backbones to mixed camera models.",
+      "input": "Images from unknown, potentially heterogeneous lens and projection models, including fisheye.",
+      "output": "Feed-forward multiview scene geometry and point clouds.",
+      "outputRepresentation": "Feed-forward multiview scene geometry and point clouds.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "evaluation": "Paper reports held-out performance on perspective and non-perspective cameras.",
+      "robotEvidence": "Paper reports held-out performance on perspective and non-perspective cameras.",
+      "limitations": "This is a model adaptation, separate from online tracking. The cited repository did not resolve publicly.",
+      "evidenceLevel": "reconstruction",
+      "outputSpace": "world",
+      "slam": {
+        "family": "foundation",
+        "systemType": "Geometry foundation",
+        "role": "offline",
+        "sensors": [
+          "Mixed camera model RGB images"
+        ],
+        "loopClosure": "no",
+        "relocalization": "no",
+        "metricScale": "No external scale anchor implied; depends on the adapted backbone and input geometry.",
+        "calibration": "LoRA and synthetic augmentation adapt multiple projection models while preserving perspective capability.",
+        "captureRelevance": "Relevant to wide-angle and heterogeneous egocentric camera configurations."
+      },
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "multiview",
+          "fisheye"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "pinhole",
+          "fisheye",
+          "general"
+        ],
+        "scaleType": [
+          "conditional"
+        ],
+        "systemType": "Heterogeneous camera reconstruction",
+        "outputType": "Dense per-view 3D geometry.",
+        "scaleSource": "Depends on underlying geometry model.",
+        "temporal": "Multiview batch inference.",
+        "captureRelevance": "Camera-model adaptation for wide-angle capture."
+      },
+      "scale": "No external scale anchor implied; depends on the adapted backbone and input geometry.",
+      "coordinateFrame": "Reconstruction model coordinate frame",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2611.13453v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2611.13453v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2611.13453v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2611.13453v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2611.13453v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.13453v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2611.13453v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2611.13453v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2611.13453v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2611.13453v1"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2611.13453v1"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/html/2611.13453v1"
+        ],
+        "slam": [
+          "https://arxiv.org/html/2611.13453v1"
+        ],
+        "toolTopics": [
+          "https://arxiv.org/html/2611.13453v1"
+        ],
+        "perception": [
+          "https://arxiv.org/html/2611.13453v1"
+        ],
+        "scale": [
+          "https://arxiv.org/html/2611.13453v1"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/html/2611.13453v1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.13453v1"
+        }
+      ],
+      "verified": "2026-12-01"
+    },
+    "moge-4d": {
+      "summary": "Queries world-space and camera-space geometry from a shared dense video representation.",
+      "input": "Unposed RGB video and selected spatial/temporal queries.",
+      "output": "Depth, ego or world point maps, camera estimates and point trajectories.",
+      "outputRepresentation": "Depth, ego or world point maps, camera estimates and point trajectories.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "evaluation": "Project demonstrates novel-view/rendering, interactive tracking and benchmark comparisons.",
+      "robotEvidence": "Project demonstrates novel-view/rendering, interactive tracking and benchmark comparisons.",
+      "limitations": "Joint input-context encoding and query decoding differ from causal SLAM.",
+      "evidenceLevel": "reconstruction",
+      "outputSpace": "world",
+      "slam": {
+        "family": "foundation",
+        "systemType": "Geometry foundation",
+        "role": "offline",
+        "sensors": [
+          "Unposed RGB videos"
+        ],
+        "loopClosure": "no",
+        "relocalization": "no",
+        "metricScale": "Reported scale is predicted or evaluated after dataset-specific alignment; raw RGB is the observation.",
+        "calibration": "Shared context encoder represents the video, and decoders query frame-time coordinate representations.",
+        "captureRelevance": "A motion-reconstruction reference for ego recordings and moving foregrounds."
+      },
+      "scale": "Reported scale is predicted or evaluated after dataset-specific alignment; raw RGB is the observation.",
+      "coordinateFrame": "Camera-space and shared world-space points",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2611.32198v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2611.32198v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2611.32198v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2611.32198v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2611.32198v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.32198v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2611.32198v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2611.32198v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2611.32198v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2611.32198v1"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2611.32198v1"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/html/2611.32198v1"
+        ],
+        "slam": [
+          "https://arxiv.org/html/2611.32198v1"
+        ],
+        "scale": [
+          "https://arxiv.org/html/2611.32198v1"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/html/2611.32198v1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.32198v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://microsoft.github.io/MoGe-4D/"
+        }
+      ],
+      "verified": "2026-12-01"
+    },
+    "recall4d": {
+      "summary": "Maintains persistent world state to retain background tracks and bridge occlusions.",
+      "input": "Long video processed in short overlapping windows with a feed-forward 4D reconstruction backbone.",
+      "output": "Persistent static geometry and long dynamic point trajectories.",
+      "outputRepresentation": "Persistent static geometry and long dynamic point trajectories.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "evaluation": "Compares tracking degradation and background loss on long videos and controlled inter-window alignment.",
+      "robotEvidence": "Compares tracking degradation and background loss on long videos and controlled inter-window alignment.",
+      "limitations": "Windowed persistent geometry. Authors identify forgetting independently of pose alignment and code is pending.",
+      "evidenceLevel": "reconstruction",
+      "outputSpace": "world",
+      "slam": {
+        "family": "streaming",
+        "systemType": "Windowed 4D reconstruction",
+        "role": "online",
+        "sensors": [
+          "Monocular RGB video"
+        ],
+        "loopClosure": "unknown",
+        "relocalization": "unknown",
+        "metricScale": "Uses dense depth and inter-window alignment rather than an external calibrated scale sensor.",
+        "calibration": "Maintains persistent landmarks and foreground tracks across overlapping video windows.",
+        "captureRelevance": "Long egocentric video reconstruction reference where recurring structures leave the view."
+      },
+      "scale": "Uses dense depth and inter-window alignment rather than an external calibrated scale sensor.",
+      "coordinateFrame": "Persistent reconstructed scene frame",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2611.33655v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2611.33655v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2611.33655v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2611.33655v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2611.33655v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.33655v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2611.33655v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2611.33655v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2611.33655v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2611.33655v1",
+          "https://github.com/Recall4D/Recall4D"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2611.33655v1"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/html/2611.33655v1"
+        ],
+        "slam": [
+          "https://arxiv.org/html/2611.33655v1"
+        ],
+        "scale": [
+          "https://arxiv.org/html/2611.33655v1"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/html/2611.33655v1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.33655v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://kincin.github.io/Recall4D/"
+        },
+        {
+          "label": "Code (forthcoming)",
+          "url": "https://github.com/Recall4D/Recall4D"
+        }
+      ],
+      "verified": "2026-12-01"
+    },
+    "headio": {
+      "summary": "Estimates headset motion from IMU using a representation that separates tilt and heading.",
+      "input": "Head-mounted IMU and gravity/tilt estimates; no camera input in the IMU-only setting.",
+      "output": "Headset displacement and dead-reckoned metric-scale trajectory.",
+      "outputRepresentation": "Headset displacement and dead-reckoned metric-scale trajectory.",
+      "inputSignals": [
+        "IMU"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "evaluation": "Authors compare Nymeria and three other wearable datasets.",
+      "robotEvidence": "Authors compare Nymeria and three other wearable datasets.",
+      "limitations": "Bidirectional backbone operates over windows. The method does not build a map.",
+      "evidenceLevel": "reconstruction",
+      "outputSpace": "world",
+      "slam": {
+        "family": "visual-inertial",
+        "systemType": "Head-mounted inertial odometry",
+        "role": "offline",
+        "sensors": [
+          "Head-mounted IMU"
+        ],
+        "loopClosure": "no",
+        "relocalization": "no",
+        "metricScale": "Learned displacement in physical units; orientation and heading errors can accumulate.",
+        "calibration": "Body-frame IMU decomposition uses tilt; IMU-only yaw propagation and optional sparse external yaw fixes are evaluated separately.",
+        "captureRelevance": "Directly evaluates head-worn Aria and other wearable data."
+      },
+      "scale": "Learned displacement in physical units; orientation and heading errors can accumulate.",
+      "coordinateFrame": "Gravity-aligned reconstruction with local heading",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2611.14895v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2611.14895v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2611.14895v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2611.14895v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2611.14895v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.14895v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2611.14895v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2611.14895v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2611.14895v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2611.14895v1"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2611.14895v1"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/html/2611.14895v1"
+        ],
+        "slam": [
+          "https://arxiv.org/html/2611.14895v1"
+        ],
+        "scale": [
+          "https://arxiv.org/html/2611.14895v1"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/html/2611.14895v1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.14895v1"
+        }
+      ],
+      "verified": "2026-12-01"
+    },
+    "defdvo": {
+      "summary": "Adapts deep patch odometry to full equirectangular image streams.",
+      "input": "Sequence of stitched equirectangular RGB frames.",
+      "output": "Relative camera poses and sparse geometry for spherical visual odometry.",
+      "outputRepresentation": "Relative camera poses and sparse geometry for spherical visual odometry.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "evaluation": "Reports synthetic TartanAirV2 and real 360DVO evaluation.",
+      "robotEvidence": "Reports synthetic TartanAirV2 and real 360DVO evaluation.",
+      "limitations": "No IMU or measured depth input. Odometry is distinct from a loop-closing map.",
+      "evidenceLevel": "reconstruction",
+      "outputSpace": "world",
+      "slam": {
+        "family": "learned",
+        "systemType": "Panoramic visual odometry",
+        "role": "online",
+        "sensors": [
+          "Monocular equirectangular RGB"
+        ],
+        "loopClosure": "no",
+        "relocalization": "unknown",
+        "metricScale": "Monocular triangulation does not independently fix metric scale.",
+        "calibration": "Spherical camera model and deformable feature sampling address equirectangular distortion and seams.",
+        "captureRelevance": "Useful when recording with an equirectangular 360° camera."
+      },
+      "scale": "Monocular triangulation does not independently fix metric scale.",
+      "coordinateFrame": "Relative monocular odometry frame",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2611.19095v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2611.19095v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2611.19095v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2611.19095v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2611.19095v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.19095v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2611.19095v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2611.19095v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2611.19095v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2611.19095v1",
+          "https://github.com/BurakSevsay/DEFDVO",
+          "https://huggingface.co/buraks1/DEFDVO"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2611.19095v1"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/html/2611.19095v1"
+        ],
+        "slam": [
+          "https://arxiv.org/html/2611.19095v1"
+        ],
+        "scale": [
+          "https://arxiv.org/html/2611.19095v1"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/html/2611.19095v1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.19095v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://buraksevsay.github.io/DEFDVO/"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/BurakSevsay/DEFDVO"
+        },
+        {
+          "label": "Weights",
+          "url": "https://huggingface.co/buraks1/DEFDVO"
+        }
+      ],
+      "verified": "2026-12-01"
+    },
+    "stac-plus": {
+      "summary": "Compresses and reuses spatial attention memory for extended streaming reconstruction.",
+      "input": "RGB frames and cached geometric features of a pretrained streaming backbone.",
+      "output": "Long-sequence camera and geometry estimates with adaptive cache utilization.",
+      "outputRepresentation": "Long-sequence camera and geometry estimates with adaptive cache utilization.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "evaluation": "Reports large-scene reconstruction on Oxford Spires and related comparisons.",
+      "robotEvidence": "Reports large-scene reconstruction on Oxford Spires and related comparisons.",
+      "limitations": "Training-free inference change for streaming 3D models. It does not establish a complete loop-closing SLAM system.",
+      "evidenceLevel": "reconstruction",
+      "outputSpace": "world",
+      "slam": {
+        "family": "streaming",
+        "systemType": "Streaming reconstruction",
+        "role": "online",
+        "sensors": [
+          "Monocular RGB video"
+        ],
+        "loopClosure": "unknown",
+        "relocalization": "unknown",
+        "metricScale": "Uses geometry-backbone scale; no physical depth observation is required.",
+        "calibration": "Backbone key-value caching and spatial partitions provide adaptive memory.",
+        "captureRelevance": "Long RGB capture-processing reference under a limited memory budget."
+      },
+      "scale": "Uses geometry-backbone scale; no physical depth observation is required.",
+      "coordinateFrame": "Streaming backbone reconstruction frame",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2611.28793v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2611.28793v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2611.28793v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2611.28793v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2611.28793v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.28793v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2611.28793v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2611.28793v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2611.28793v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2611.28793v1"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2611.28793v1"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/html/2611.28793v1"
+        ],
+        "slam": [
+          "https://arxiv.org/html/2611.28793v1"
+        ],
+        "scale": [
+          "https://arxiv.org/html/2611.28793v1"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/html/2611.28793v1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.28793v1"
+        }
+      ],
+      "verified": "2026-12-01"
+    },
+    "mobile-lio": {
+      "summary": "Evaluates inspectable depth–inertial mapping from measured phone LiDAR without ARKit poses.",
+      "input": "Recorded phone depth and IMU; ARKit pose is excluded from the estimator.",
+      "output": "Metric local room-scale trajectory and surface reconstruction.",
+      "outputRepresentation": "Metric local room-scale trajectory and surface reconstruction.",
+      "inputSignals": [
+        "Depth",
+        "IMU"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "evaluation": "Evaluated on seven held-out ScaRF-SLAM scenes; separate phone tests use sensor-rate replay on an iPhone 15 Pro Max.",
+      "robotEvidence": "Evaluated on seven held-out ScaRF-SLAM scenes; separate phone tests use sensor-rate replay on an iPhone 15 Pro Max.",
+      "limitations": "Single-scene local odometry without loop closure. Reported timings are recorded replay, not evidence of a full live scanning app.",
+      "evidenceLevel": "reconstruction",
+      "outputSpace": "world",
+      "slam": {
+        "family": "lidar-inertial",
+        "systemType": "Depth–inertial odometry and mapping",
+        "role": "online",
+        "sensors": [
+          "Measured iPhone depth",
+          "IMU"
+        ],
+        "loopClosure": "no",
+        "relocalization": "unknown",
+        "metricScale": "Depth measurements supply metric scale.",
+        "calibration": "Consumer-phone depth and inertial streams with calibrated geometry; on-device results replay prerecorded inputs.",
+        "captureRelevance": "Relevant to affordable indoor capture and to interpreting phone depth errors."
+      },
+      "scale": "Depth measurements supply metric scale.",
+      "coordinateFrame": "Local room-scale metric coordinates",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2611.30166v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2611.30166v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2611.30166v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2611.30166v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2611.30166v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.30166v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2611.30166v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2611.30166v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2611.30166v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2611.30166v1"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2611.30166v1"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/html/2611.30166v1"
+        ],
+        "slam": [
+          "https://arxiv.org/html/2611.30166v1"
+        ],
+        "scale": [
+          "https://arxiv.org/html/2611.30166v1"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/html/2611.30166v1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.30166v1"
+        }
+      ],
+      "verified": "2026-12-01"
+    },
+    "twilight-visual-slam": {
+      "summary": "Tests how learned pair geometry can pass internal checks while drifting on dark capture.",
+      "input": "Dark monocular sequences, controlled photon-starvation probes, and a dense learned SLAM baseline.",
+      "output": "Failure-rate and low-light drift diagnostics under different compute and initialization settings.",
+      "outputRepresentation": "Failure-rate and low-light drift diagnostics under different compute and initialization settings.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "evaluation": "Reports experiments on ETH3D dark sequences and edge-device operation.",
+      "robotEvidence": "Reports experiments on ETH3D dark sequences and edge-device operation.",
+      "limitations": "Demonstrates benchmarked failure modes of a particular learned SLAM configuration. A high internal score does not imply tracking accuracy.",
+      "evidenceLevel": "reconstruction",
+      "toolTopics": [
+        "evaluation"
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2611.30173v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2611.30173v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2611.30173v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2611.30173v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2611.30173v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.30173v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2611.30173v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2611.30173v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2611.30173v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2611.30173v1"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2611.30173v1"
+        ],
+        "toolTopics": [
+          "https://arxiv.org/html/2611.30173v1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.30173v1"
+        }
+      ],
+      "verified": "2026-12-01"
+    },
+    "windex": {
+      "summary": "Reconstructs metric hand motion from synchronized fisheye stereo and visual–inertial camera pose.",
+      "input": "Calibrated ego fisheye stereo, with synchronized IMU in the visual-inertial world-lifting pipeline.",
+      "output": "Metric reconstructed 3D hand trajectories in a common world frame, with separate offline and causal modes.",
+      "outputRepresentation": "Metric reconstructed 3D hand trajectories in a common world frame, with separate offline and causal modes.",
+      "inputSignals": [
+        "Vision",
+        "IMU"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L1",
+      "evaluation": "Reports held-out human 2D labels, optical motion-capture evaluation and robot teleoperation and policy applications.",
+      "robotEvidence": "Reports held-out human 2D labels, optical motion-capture evaluation and robot teleoperation and policy applications.",
+      "limitations": "Paper timings are mode- and hardware-specific. Reconstructed human motion is distinct from executable robot actions.",
+      "evidenceLevel": "reconstruction",
+      "outputSpace": "world",
+      "toolTopics": [
+        "slam"
+      ],
+      "slam": {
+        "family": "capture",
+        "systemType": "Stereo hand reconstruction and world lifting",
+        "role": "online",
+        "sensors": [
+          "Calibrated fisheye stereo",
+          "IMU"
+        ],
+        "loopClosure": "unknown",
+        "relocalization": "unknown",
+        "metricScale": "Stereo baseline and visual–inertial poses.",
+        "calibration": "Synchronized stereo calibration and camera–IMU extrinsics.",
+        "captureRelevance": "Direct egocentric capture, annotation and reconstruction."
+      },
+      "scale": "Calibrated stereo and visual–inertial trajectory.",
+      "coordinateFrame": "Capture-camera coordinates and world frame",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2611.21143v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2611.21143v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2611.21143v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2611.21143v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2611.21143v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.21143v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2611.21143v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2611.21143v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2611.21143v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2611.21143v1"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2611.21143v1"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/html/2611.21143v1"
+        ],
+        "toolTopics": [
+          "https://arxiv.org/html/2611.21143v1"
+        ],
+        "slam": [
+          "https://arxiv.org/html/2611.21143v1"
+        ],
+        "scale": [
+          "https://arxiv.org/html/2611.21143v1"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/html/2611.21143v1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.21143v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://fruitrabbit.github.io/WinDEX/"
+        }
+      ],
+      "verified": "2026-12-01"
+    },
+    "metrichand": {
+      "summary": "Recovers temporally coherent world-space MANO hand motion with geometry-guided flow matching.",
+      "input": "RGB video plus estimated depth, camera trajectories and local interaction geometry.",
+      "output": "World-space MANO translation, orientation, articulation and shape over time.",
+      "outputRepresentation": "World-space MANO translation, orientation, articulation and shape over time.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L1",
+      "evaluation": "Reports HOT3D and ARCTIC measurements, with world-space results also compared using ego camera pose priors.",
+      "robotEvidence": "Reports HOT3D and ARCTIC measurements, with world-space results also compared using ego camera pose priors.",
+      "limitations": "Depth is inferred as a prior; no measured depth sensor is assumed. Motion is reconstruction of human hands.",
+      "evidenceLevel": "reconstruction",
+      "outputSpace": "world",
+      "scale": "Learned metric geometry and camera pose estimates.",
+      "coordinateFrame": "Camera and world coordinates",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2611.21060v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2611.21060v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2611.21060v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2611.21060v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2611.21060v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.21060v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2611.21060v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2611.21060v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2611.21060v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2611.21060v1"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2611.21060v1"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/html/2611.21060v1"
+        ],
+        "scale": [
+          "https://arxiv.org/html/2611.21060v1"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/html/2611.21060v1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.21060v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://bieber1205.github.io/MetricHand/"
+        }
+      ],
+      "verified": "2026-12-01"
+    },
+    "wearandgo": {
+      "summary": "MOSAIC recovers where sensors are worn and their orientations from ordinary movement.",
+      "input": "Six unordered streams from IMUs worn at prescribed body sites, with unknown assignment and sensor-to-body rotations.",
+      "output": "Session-level sensor identity and mounting orientation, feeding a frozen inertial full-body pose estimator.",
+      "outputRepresentation": "Session-level sensor identity and mounting orientation, feeding a frozen inertial full-body pose estimator.",
+      "inputSignals": [
+        "IMU"
+      ],
+      "bodyCoverage": "Whole body",
+      "stage": "L2",
+      "evaluation": "Paper reports TotalCapture, DIP-IMU and live supplementary capture results.",
+      "robotEvidence": "Paper reports TotalCapture, DIP-IMU and live supplementary capture results.",
+      "limitations": "Eliminates a prescribed calibration pose but assumes supported wearable placements and a stable within-session setup.",
+      "evidenceLevel": "reconstruction",
+      "toolTopics": [
+        "calibration"
+      ],
+      "coordinateFrame": "Anatomical segment frames after orientation recovery",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2611.22894v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2611.22894v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2611.22894v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2611.22894v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2611.22894v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.22894v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2611.22894v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2611.22894v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2611.22894v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2611.22894v1"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2611.22894v1"
+        ],
+        "toolTopics": [
+          "https://arxiv.org/html/2611.22894v1"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/html/2611.22894v1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.22894v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://tanyuanshuo.github.io/wearandgo_page/"
+        }
+      ],
+      "verified": "2026-12-01"
+    },
+    "hari4d": {
+      "summary": "Reconstructs full-body and fine hand contacts with coarse-to-fine object interaction reasoning.",
+      "input": "Monocular RGB video with off-the-shelf initial body and hand estimates and object geometry.",
+      "output": "Joint 4D human, hand and object motion with refined contact and articulation.",
+      "outputRepresentation": "Joint 4D human, hand and object motion with refined contact and articulation.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Whole body and hands",
+      "stage": "L3",
+      "evaluation": "Compares ARCTIC and BEHAVE and illustrates in-the-wild third-person videos.",
+      "robotEvidence": "Compares ARCTIC and BEHAVE and illustrates in-the-wild third-person videos.",
+      "limitations": "Exocentric human-interaction reconstruction reference. Hand contact is represented geometrically, with no tactile sensor stream.",
+      "evidenceLevel": "reconstruction",
+      "outputSpace": "world",
+      "coordinateFrame": "Shared reconstructed human–object scene frame",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2611.32932v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2611.32932v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2611.32932v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2611.32932v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2611.32932v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.32932v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2611.32932v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2611.32932v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2611.32932v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2611.32932v1"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2611.32932v1"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/html/2611.32932v1"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/html/2611.32932v1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.32932v1"
+        }
+      ],
+      "verified": "2026-12-01"
+    },
+    "gravhmr": {
+      "summary": "Couples camera motion and human mesh recovery in a common gravity frame.",
+      "input": "Moving monocular camera video with initial SLAM and human mesh estimates.",
+      "output": "Gravity-aligned body mesh, global root trajectory and compatible camera orientation.",
+      "outputRepresentation": "Gravity-aligned body mesh, global root trajectory and compatible camera orientation.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Whole body",
+      "stage": "L2",
+      "evaluation": "Reports camera and motion reconstruction comparisons and body-orientation improvements.",
+      "robotEvidence": "Reports camera and motion reconstruction comparisons and body-orientation improvements.",
+      "limitations": "Known alignment is inferred from estimated camera and body orientation. Demonstrations are third-person, making this a reconstruction reference.",
+      "evidenceLevel": "reconstruction",
+      "outputSpace": "world",
+      "coordinateFrame": "Shared gravity-aligned world frame",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2611.29614v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2611.29614v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2611.29614v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2611.29614v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2611.29614v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.29614v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2611.29614v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2611.29614v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2611.29614v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2611.29614v1"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2611.29614v1"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/html/2611.29614v1"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/html/2611.29614v1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.29614v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://jhl25-pixel.github.io/gravhmr/"
+        }
+      ],
+      "verified": "2026-12-01"
+    },
+    "hoforce": {
+      "summary": "Infers fingertip and object contact forces while jointly refining hand and object motion.",
+      "input": "Single-view measured RGB-D and known object properties. Recorded sensor forces are held as reference signals for force evaluation.",
+      "output": "Hand and object motion, fingertip contact forces and, in two-object interactions, inter-object contact forces.",
+      "outputRepresentation": "Hand and object motion, fingertip contact forces and, in two-object interactions, inter-object contact forces.",
+      "inputSignals": [
+        "Vision",
+        "Depth"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L3",
+      "evaluation": "Evaluates DexYCB and TACO, a separately collected fingertip-force reference, and motion reproduction in physics engines.",
+      "robotEvidence": "Evaluates DexYCB and TACO, a separately collected fingertip-force reference, and motion reproduction in physics engines.",
+      "limitations": "The method infers contact forces from vision, geometry and dynamics. This is not direct tactile sensing or a robot policy.",
+      "evidenceLevel": "reconstruction",
+      "coordinateFrame": "Camera-space reconstruction and aligned interaction coordinates",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2611.23871v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2611.23871v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2611.23871v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2611.23871v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2611.23871v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.23871v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2611.23871v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2611.23871v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2611.23871v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2611.23871v1"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2611.23871v1"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/html/2611.23871v1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.23871v1"
+        },
+        {
+          "label": "Project demos",
+          "url": "https://huggingface.co/spaces/fnoi16wjhui/HOForce"
+        }
+      ],
+      "verified": "2026-12-01"
+    },
+    "ego2sim2humanoid": {
+      "summary": "Synthesizes sim-verified robot trajectories and trains a humanoid visuomotor policy from glasses recordings.",
+      "input": "Human egocentric RGB-D, tracked head motion and visible hands, used as demonstration input to the real-to-sim pipeline.",
+      "output": "Synthesized whole-body training trajectories and a visuomotor humanoid policy.",
+      "outputRepresentation": "Synthesized whole-body training trajectories and a visuomotor humanoid policy.",
+      "inputSignals": [
+        "Vision",
+        "Depth"
+      ],
+      "bodyCoverage": "Whole body and hands",
+      "stage": "L6",
+      "evaluation": "Reports autonomous physical Unitree G1 evaluation of bottle lift and hat wearing in addition to simulated reconstruction and motion checks.",
+      "robotEvidence": "Reports autonomous physical Unitree G1 evaluation of bottle lift and hat wearing in addition to simulated reconstruction and motion checks.",
+      "limitations": "The human trajectory is adapted by contact planning, stance optimization and simulation. It is not direct robot ground truth.",
+      "evidenceLevel": "real-robot",
+      "coordinateFrame": "Robot-base and simulator world coordinates",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2611.19196v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2611.19196v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2611.19196v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2611.19196v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2611.19196v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.19196v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2611.19196v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2611.19196v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2611.19196v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2611.19196v1"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2611.19196v1"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/html/2611.19196v1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.19196v1"
+        }
+      ],
+      "verified": "2026-12-01"
+    },
+    "h2rb": {
+      "summary": "Aligns human and robot action representations while decoding each embodiment separately.",
+      "input": "Human demonstration video and separately represented robot training observations, with geometry and action conventions supplied by the pipeline.",
+      "output": "Shared latent representation and separate human and robot reconstruction decoders, used for action adaptation of a VLA.",
+      "outputRepresentation": "Shared latent representation and separate human and robot reconstruction decoders, used for action adaptation of a VLA.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Hands and upper body",
+      "stage": "L6",
+      "evaluation": "Reports real robot task-transfer experiments and publishes qualitative human and physical robot videos.",
+      "robotEvidence": "Reports real robot task-transfer experiments and publishes qualitative human and physical robot videos.",
+      "limitations": "Released code requires user-supplied canonical episodes, calibrations, statistics and trained weights.",
+      "evidenceLevel": "real-robot",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2611.04391v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2611.04391v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2611.04391v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2611.04391v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2611.04391v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.04391v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2611.04391v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2611.04391v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2611.04391v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2611.04391v1",
+          "https://github.com/jun-brro/h2rb-code"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2611.04391v1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.04391v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://junhyeong-park.me/h2rb/"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/jun-brro/h2rb-code"
+        }
+      ],
+      "verified": "2026-12-01"
     }
   }
 }

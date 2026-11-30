@@ -2614,10 +2614,14 @@
         {
           "label": "Repository license file",
           "url": "https://github.com/facebookresearch/projectaria_tools/blob/main/LICENSE"
+        },
+        {
+          "label": "Gen 2 integrations",
+          "url": "https://facebookresearch.github.io/projectaria_tools/gen2/research-tools/integrations"
         }
       ],
       "availability": "Research resource",
-      "verified": "2026-10-19",
+      "verified": "2026-12-01",
       "softwareStatus": "Public source files verified; Apache-2.0. Separate artifacts and dependencies retain their own terms."
     },
     "egolocate": {
@@ -5375,12 +5379,16 @@
         {
           "label": "Verified model file manifest",
           "url": "https://huggingface.co/robbyant/lingbot-map/tree/main"
+        },
+        {
+          "label": "SLAM backend (forthcoming code)",
+          "url": "https://arxiv.org/abs/2611.11169"
         }
       ],
       "notes": [
         "Software and pretrained weights are checked separately. Apache-2.0 code; official model card repeats project terms without a separately scoped weight license"
       ],
-      "verified": "2026-10-19",
+      "verified": "2026-12-01",
       "modelStatus": "Model files verified; public file listing; terms not independently established."
     },
     "filt3r": {
@@ -6433,13 +6441,17 @@
         {
           "label": "Verified source file (2026-10-19)",
           "url": "https://github.com/cvg/lamaria/blob/main/format.sh"
+        },
+        {
+          "label": "Live leaderboard",
+          "url": "https://lamaria.ethz.ch/leaderboard"
         }
       ],
       "notes": [
         "Code MIT; dataset/documentation CC BY 4.0 under LICENSE-CC-BY. Test ground truth is withheld for server evaluation."
       ],
       "dataStatus": "open",
-      "verified": "2026-10-19"
+      "verified": "2026-12-01"
     },
     "lamar": {
       "status": "open",
@@ -15790,7 +15802,7 @@
       "status": "partial",
       "commercial": false,
       "availability": "Research resource",
-      "verified": "2026-10-21",
+      "verified": "2026-12-01",
       "evidence": [
         {
           "label": "Primary v1 paper",
@@ -15807,13 +15819,22 @@
         {
           "label": "Repository license",
           "url": "https://github.com/ori-drs/FoundationVIO/blob/main/LICENSE"
+        },
+        {
+          "label": "Aria walkthrough",
+          "url": "https://github.com/ori-drs/FoundationVIO#project-aria"
+        },
+        {
+          "label": "Aria Office samples",
+          "url": "https://drive.google.com/drive/folders/1bxeWuI7iZ_19IX0bpkuoyeWR1ZS0f-a0"
         }
       ],
       "softwareStatus": "Actual reference implementation verified; GPL-3.0.",
       "notes": [
         "Physical scale comes from IMU constraints, not a measured depth input. Code is GPL-3.0; default foundation-model weights have separate noncommercial terms."
       ],
-      "modelStatus": "Default DA3 Giant/Large weights CC BY-NC 4.0; VGGT-Omega FAIR noncommercial terms. Code licensing does not cover these weights."
+      "modelStatus": "Default DA3 Giant/Large weights CC BY-NC 4.0; VGGT-Omega FAIR noncommercial terms. Code licensing does not cover these weights.",
+      "dataStatus": "Author README provides a downloadable BigRoom3 example and links more Aria Office samples. Sample reuse terms are separate from the GPL-3.0 source."
     },
     "rootslam": {
       "status": "unknown",
@@ -18878,7 +18899,7 @@
     "xtream": {
       "status": "partial",
       "availability": "Research method / tool",
-      "verified": "2026-11-28",
+      "verified": "2026-12-01",
       "evidence": [
         {
           "label": "Primary paper",
@@ -18891,9 +18912,14 @@
         {
           "label": "Code (Apache-2.0)",
           "url": "https://github.com/ErnestoLozano/Xtream"
+        },
+        {
+          "label": "VBR IMU calibration (CC BY-SA 4.0)",
+          "url": "https://huggingface.co/datasets/ernestolozano/vbr-imu-calib"
         }
       ],
-      "softwareStatus": "Public repository includes runnable scripts, configs and factor-graph implementation. Upstream models have separate terms."
+      "softwareStatus": "Public repository includes runnable scripts, configs and factor-graph implementation. Upstream models have separate terms.",
+      "dataStatus": "Companion release contains CC BY-SA 4.0 VBR IMU-to-camera calibrations. Original benchmark assets remain under their own terms."
     },
     "egocarbs": {
       "status": "partial",
@@ -19608,6 +19634,538 @@
       ],
       "dataStatus": "Public dataset under CC BY-NC 4.0 with additional commercial evaluation permission described in the authors’ license note.",
       "softwareStatus": "Official public evaluation metrics and prompts for the dataset."
+    },
+    "accord": {
+      "status": "partial",
+      "availability": "Research method / tool",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.25279v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://be2rlab.github.io/accord-website/"
+        },
+        {
+          "label": "Code (GPL-3.0)",
+          "url": "https://github.com/be2rlab/ACCORD"
+        },
+        {
+          "label": "Data (CC BY 4.0 phone rig)",
+          "url": "https://huggingface.co/datasets/BE2R/accord-phone-rig"
+        }
+      ],
+      "softwareStatus": "Public GPL-3.0 core, ROS 2 wrapper and evaluation scripts.",
+      "modelStatus": "Uses Depth Anything 3 separately. Base is Apache-2.0; Large and Giant are CC BY-NC 4.0.",
+      "dataStatus": "Public CC BY 4.0 two-phone dataset with 21 recordings, calibration and a LiDAR-derived reference."
+    },
+    "accord-phone-rig": {
+      "status": "open",
+      "availability": "Research dataset",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Official resource",
+          "url": "https://huggingface.co/datasets/BE2R/accord-phone-rig"
+        },
+        {
+          "label": "Data files",
+          "url": "https://huggingface.co/datasets/BE2R/accord-phone-rig/tree/main"
+        },
+        {
+          "label": "Project",
+          "url": "https://be2rlab.github.io/accord-website/#dataset"
+        },
+        {
+          "label": "Paper (Accord)",
+          "url": "https://arxiv.org/abs/2611.25279"
+        }
+      ],
+      "dataStatus": "Public, ungated CC BY 4.0 data release. Dataset card lists 11 walks, 21 phone recordings and downloadable archives."
+    },
+    "map2slam": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.11169v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://robbyant-research.github.io/Map2SLAM/"
+        },
+        {
+          "label": "Code (forthcoming)",
+          "url": "https://github.com/robbyant-research/Map2SLAM"
+        }
+      ],
+      "softwareStatus": "Official repository currently contains only documentation and states code is forthcoming."
+    },
+    "slam-dunk": {
+      "status": "open",
+      "availability": "Research method / tool",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://www.alphaxiv.org/abs/2611.slam-dunk.pdf"
+        },
+        {
+          "label": "Code (AGPL-3.0-only)",
+          "url": "https://github.com/jacobvm04/slam-dunk"
+        },
+        {
+          "label": "Exact benchmark submission",
+          "url": "https://lamaria.ethz.ch/method_info.php?id=49"
+        }
+      ],
+      "softwareStatus": "Public original implementation, Docker build and evaluation tooling under AGPL-3.0-only; bundled components have their own terms."
+    },
+    "aria-hloc": {
+      "status": "open",
+      "availability": "Research method / tool",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Official resource",
+          "url": "https://facebookresearch.github.io/projectaria_tools/gen2/research-tools/integrations#visual-relocalization-with-hloc---github-repository"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/facebookresearch/projectaria_hloc_example"
+        },
+        {
+          "label": "Documentation",
+          "url": "https://facebookresearch.github.io/projectaria_tools/gen2/research-tools/integrations"
+        }
+      ],
+      "softwareStatus": "Public Apache-2.0 reference implementation. Feature-model and weight terms are independent."
+    },
+    "aria-viba": {
+      "status": "open",
+      "availability": "Research method / tool",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Official resource",
+          "url": "https://github.com/facebookresearch/visual_inertial_bundle_adjustment"
+        },
+        {
+          "label": "Documentation",
+          "url": "https://github.com/facebookresearch/visual_inertial_bundle_adjustment#readme"
+        }
+      ],
+      "softwareStatus": "Public MIT C++ implementation, VRS conversion tools, and observation preparation steps."
+    },
+    "anyvio": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.26625v1"
+        }
+      ],
+      "softwareStatus": "No public implementation or checkpoint verified from the paper."
+    },
+    "splattether": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.35452v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://smrg-students.github.io/splattether-site/"
+        }
+      ],
+      "softwareStatus": "Official project provides method and trajectory demos; source not verified."
+    },
+    "promano": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.34480v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://h0xg.github.io/ProManO/"
+        },
+        {
+          "label": "Code (forthcoming)",
+          "url": "https://github.com/h0xg/ProManO-code"
+        }
+      ],
+      "softwareStatus": "Official repository has documentation; authors specify implementation will follow acceptance."
+    },
+    "facet-slam": {
+      "status": "partial",
+      "availability": "Research method / tool",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.23935v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://edward62740.github.io/facetslam/"
+        },
+        {
+          "label": "Code (research use)",
+          "url": "https://github.com/edward62740/Facet-SLAM"
+        }
+      ],
+      "softwareStatus": "Public implementation, indoor configs and live RealSense D435 scripts. Original code includes MIT portions; the upstream project documents research-use limits for the combined system."
+    },
+    "gold-slam": {
+      "status": "partial",
+      "availability": "Research method / tool",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.32335v1"
+        },
+        {
+          "label": "Project repository (demos)",
+          "url": "https://github.com/InSAI-Lab/GOLD-SLAM"
+        },
+        {
+          "label": "Data (WHOLE)",
+          "url": "https://huggingface.co/datasets/InSAI-Lab/WHOLE"
+        }
+      ],
+      "softwareStatus": "Official GitHub currently hosts documentation and visualizations; implementation not verified.",
+      "dataStatus": "WHOLE files and calibration are listed in the official Hugging Face release; dataset reuse terms were not verified."
+    },
+    "whole-panoramic": {
+      "status": "partial",
+      "availability": "Research dataset",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Official resource",
+          "url": "https://huggingface.co/datasets/InSAI-Lab/WHOLE"
+        },
+        {
+          "label": "Data files",
+          "url": "https://huggingface.co/datasets/InSAI-Lab/WHOLE/tree/main"
+        },
+        {
+          "label": "Paper (GOLD-SLAM)",
+          "url": "https://arxiv.org/abs/2611.32335"
+        },
+        {
+          "label": "Sequence index",
+          "url": "https://huggingface.co/datasets/InSAI-Lab/WHOLE/blob/main/sequences.csv"
+        }
+      ],
+      "dataStatus": "Official Hugging Face lists raw bags, camera/IMU and inter-sensor calibration. License not stated in the dataset card."
+    },
+    "cosphere-slam": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.22235v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://cosphere-slam.github.io/"
+        }
+      ],
+      "softwareStatus": "Official project contains demos; a downloadable implementation or trained artifacts were not verified."
+    },
+    "pi4": {
+      "status": "partial",
+      "availability": "Research method / tool",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.23144v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://yyfz.github.io/pi4/"
+        },
+        {
+          "label": "Code (CC BY-NC 4.0)",
+          "url": "https://github.com/yyfz/Pi4"
+        },
+        {
+          "label": "Weights (CC BY-NC 4.0)",
+          "url": "https://huggingface.co/yyfz233/Pi4"
+        },
+        {
+          "label": "Demo",
+          "url": "https://huggingface.co/spaces/yyfz233/Pi4"
+        }
+      ],
+      "softwareStatus": "Public inference, viewer and examples; original Pi4 code is CC BY-NC 4.0.",
+      "modelStatus": "Official Hugging Face model lists downloadable weights under CC BY-NC 4.0."
+    },
+    "camera3r": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.13453v1"
+        }
+      ],
+      "softwareStatus": "The paper names an Android XR repository. It did not resolve publicly during this review."
+    },
+    "moge-4d": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.32198v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://microsoft.github.io/MoGe-4D/"
+        }
+      ],
+      "softwareStatus": "Official project offers demonstrations; no runnable model or weights were verified from its release links."
+    },
+    "recall4d": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.33655v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://kincin.github.io/Recall4D/"
+        },
+        {
+          "label": "Code (forthcoming)",
+          "url": "https://github.com/Recall4D/Recall4D"
+        }
+      ],
+      "softwareStatus": "Author repository contains README only and gives a planned December 20 release date."
+    },
+    "headio": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.14895v1"
+        }
+      ],
+      "softwareStatus": "No public author implementation or weights verified."
+    },
+    "defdvo": {
+      "status": "partial",
+      "availability": "Research method / tool",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.19095v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://buraksevsay.github.io/DEFDVO/"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/BurakSevsay/DEFDVO"
+        },
+        {
+          "label": "Weights",
+          "url": "https://huggingface.co/buraks1/DEFDVO"
+        }
+      ],
+      "softwareStatus": "MIT repository includes panoramic camera model, evaluation and training files.",
+      "modelStatus": "Author repository links DEFDVO.pth in release and Hugging Face; checkpoint terms should be checked separately."
+    },
+    "stac-plus": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.28793v1"
+        }
+      ],
+      "softwareStatus": "No author implementation verified from the primary sources reviewed."
+    },
+    "mobile-lio": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.30166v1"
+        }
+      ],
+      "softwareStatus": "The paper reports an inspectable prototype and evaluation. No downloadable repository was verified."
+    },
+    "twilight-visual-slam": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.30173v1"
+        }
+      ],
+      "softwareStatus": "The primary paper reports diagnostic setup and test outcomes. No public code release was verified."
+    },
+    "windex": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.21143v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://fruitrabbit.github.io/WinDEX/"
+        }
+      ],
+      "softwareStatus": "Official project shows reconstruction and robotics examples. Public implementation and checkpoints were not verified.",
+      "dataStatus": "WinDEX-Hand training annotation hours are paper-reported. Public corpus download was not verified."
+    },
+    "metrichand": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.21060v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://bieber1205.github.io/MetricHand/"
+        }
+      ],
+      "softwareStatus": "Official linked GitHub is a project website with visual examples; no method source or pretrained weights were verified."
+    },
+    "wearandgo": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.22894v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://tanyuanshuo.github.io/wearandgo_page/"
+        }
+      ],
+      "softwareStatus": "Official project offers author demonstrations; public implementation was not verified."
+    },
+    "hari4d": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.32932v1"
+        }
+      ],
+      "softwareStatus": "The paper announces code and pretrained models; downloads were not verified."
+    },
+    "gravhmr": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.29614v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://jhl25-pixel.github.io/gravhmr/"
+        }
+      ],
+      "softwareStatus": "Author website provides demonstrations and says method code is forthcoming."
+    },
+    "hoforce": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.23871v1"
+        },
+        {
+          "label": "Project demos",
+          "url": "https://huggingface.co/spaces/fnoi16wjhui/HOForce"
+        }
+      ],
+      "softwareStatus": "The official Space publishes visual media; a usable reconstruction implementation was not verified."
+    },
+    "ego2sim2humanoid": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.19196v1"
+        }
+      ],
+      "softwareStatus": "Paper-reported system. The linked project did not resolve during this review."
+    },
+    "h2rb": {
+      "status": "partial",
+      "availability": "Research method / tool",
+      "verified": "2026-12-01",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.04391v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://junhyeong-park.me/h2rb/"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/jun-brro/h2rb-code"
+        }
+      ],
+      "softwareStatus": "Public code, examples, documentation and synthetic tests; third-party terms retained.",
+      "modelStatus": "Official release excludes trained weights.",
+      "dataStatus": "Official release excludes in-house demonstrations, task lists and data statistics."
     }
   }
 }

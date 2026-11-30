@@ -8265,9 +8265,13 @@
         {
           "label": "Dataset",
           "url": "https://cvg-data.inf.ethz.ch/lamaria/"
+        },
+        {
+          "label": "Live leaderboard",
+          "url": "https://lamaria.ethz.ch/leaderboard"
         }
       ],
-      "verified": "2026-10-16",
+      "verified": "2026-12-01",
       "accessNote": "Official raw archive and downloader verified; ~890 GB raw across train/test is documented. Public total hours not independently re-summed.",
       "recordedSignals": [
         "Vision",
@@ -8293,7 +8297,7 @@
       ],
       "splits": "Current release: 23 training sequences with GT and 63 test sequences evaluated through server.",
       "dataLicense": "Dataset CC BY 4.0; tooling MIT.",
-      "releaseScope": "Official raw archive and downloader verified; ~890 GB raw across train/test is documented. Public total hours not independently re-summed.",
+      "releaseScope": "Public train and test recordings are accessible from the official portal. Held-out test reference is scored on the benchmark leaderboard.",
       "contactType": "none",
       "reviewed": "2026-10-16",
       "fieldSources": {
@@ -8454,7 +8458,8 @@
           "https://arxiv.org/abs/2509.26639",
           "https://github.com/cvg/lamaria",
           "https://lamaria.ethz.ch/",
-          "https://cvg-data.inf.ethz.ch/lamaria/"
+          "https://cvg-data.inf.ethz.ch/lamaria/",
+          "https://lamaria.ethz.ch/leaderboard"
         ],
         "contactType": [
           "https://arxiv.org/abs/2509.26639",
@@ -18875,6 +18880,171 @@
         }
       ],
       "verified": "2026-11-30"
+    },
+    "accord-phone-rig": {
+      "summary": "Pairs RGB and inertial streams from two phones with a LiDAR-derived map reference.",
+      "bodyCoverage": "Scene / camera",
+      "dataRole": "reference",
+      "observationSignals": [
+        "Vision",
+        "Depth",
+        "IMU"
+      ],
+      "recordedStreams": "Monochrome or RGB camera data and IMU from Note 9 and iPhone capture; iPhone also provides LiDAR depth.",
+      "labels": "RTAB-Map iPhone trajectory and colored map per walk, with timestamp, calibration and preparation metadata.",
+      "access": "Public download listing",
+      "releaseScope": "Includes indoor and outdoor walks and two outdoor night conditions. Several recordings are partial; the map reference has limited range.",
+      "dataLicense": "CC BY 4.0",
+      "formats": [
+        "JSON",
+        "CSV",
+        "TAR",
+        "YAML"
+      ],
+      "scale": {
+        "sequences": 21,
+        "scope": "21 released phone recordings across 11 physical walks, with 59 minutes measured across walked reference paths."
+      },
+      "datasetUrl": "https://huggingface.co/datasets/BE2R/accord-phone-rig",
+      "fieldSources": {
+        "summary": [
+          "https://huggingface.co/datasets/BE2R/accord-phone-rig"
+        ],
+        "bodyCoverage": [
+          "https://huggingface.co/datasets/BE2R/accord-phone-rig"
+        ],
+        "dataRole": [
+          "https://huggingface.co/datasets/BE2R/accord-phone-rig"
+        ],
+        "observationSignals": [
+          "https://huggingface.co/datasets/BE2R/accord-phone-rig"
+        ],
+        "recordedStreams": [
+          "https://huggingface.co/datasets/BE2R/accord-phone-rig"
+        ],
+        "labels": [
+          "https://huggingface.co/datasets/BE2R/accord-phone-rig"
+        ],
+        "access": [
+          "https://huggingface.co/datasets/BE2R/accord-phone-rig"
+        ],
+        "releaseScope": [
+          "https://huggingface.co/datasets/BE2R/accord-phone-rig"
+        ],
+        "dataLicense": [
+          "https://huggingface.co/datasets/BE2R/accord-phone-rig"
+        ],
+        "formats": [
+          "https://huggingface.co/datasets/BE2R/accord-phone-rig"
+        ],
+        "scale": [
+          "https://huggingface.co/datasets/BE2R/accord-phone-rig"
+        ],
+        "datasetUrl": [
+          "https://huggingface.co/datasets/BE2R/accord-phone-rig"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Official resource",
+          "url": "https://huggingface.co/datasets/BE2R/accord-phone-rig"
+        },
+        {
+          "label": "Data files",
+          "url": "https://huggingface.co/datasets/BE2R/accord-phone-rig/tree/main"
+        },
+        {
+          "label": "Project",
+          "url": "https://be2rlab.github.io/accord-website/#dataset"
+        },
+        {
+          "label": "Paper (Accord)",
+          "url": "https://arxiv.org/abs/2611.25279"
+        }
+      ],
+      "verified": "2026-12-01"
+    },
+    "whole-panoramic": {
+      "summary": "Offers 20 360° camera, LiDAR and IMU sequences in challenging indoor and outdoor scenes.",
+      "bodyCoverage": "Scene / camera",
+      "dataRole": "reference",
+      "observationSignals": [
+        "Vision",
+        "LiDAR",
+        "IMU"
+      ],
+      "recordedStreams": "Panoramic camera images, LiDAR scans and IMU from handheld and UAV recordings.",
+      "labels": "Sensor calibration and sequence metadata. The release does not document independent ground-truth trajectories for every bag.",
+      "access": "Public download listing",
+      "releaseScope": "20 sequence directories and a shared calibration directory are listed.",
+      "dataLicense": "Dataset license was not stated in the official card.",
+      "formats": [
+        "ROS bag",
+        "CSV",
+        "YAML"
+      ],
+      "scale": {
+        "sequences": 20,
+        "scope": "Released author sequence index, mixed handheld and UAV"
+      },
+      "datasetUrl": "https://huggingface.co/datasets/InSAI-Lab/WHOLE",
+      "fieldSources": {
+        "summary": [
+          "https://huggingface.co/datasets/InSAI-Lab/WHOLE"
+        ],
+        "bodyCoverage": [
+          "https://huggingface.co/datasets/InSAI-Lab/WHOLE"
+        ],
+        "dataRole": [
+          "https://huggingface.co/datasets/InSAI-Lab/WHOLE"
+        ],
+        "observationSignals": [
+          "https://huggingface.co/datasets/InSAI-Lab/WHOLE"
+        ],
+        "recordedStreams": [
+          "https://huggingface.co/datasets/InSAI-Lab/WHOLE"
+        ],
+        "labels": [
+          "https://huggingface.co/datasets/InSAI-Lab/WHOLE"
+        ],
+        "access": [
+          "https://huggingface.co/datasets/InSAI-Lab/WHOLE"
+        ],
+        "releaseScope": [
+          "https://huggingface.co/datasets/InSAI-Lab/WHOLE"
+        ],
+        "dataLicense": [
+          "https://huggingface.co/datasets/InSAI-Lab/WHOLE"
+        ],
+        "formats": [
+          "https://huggingface.co/datasets/InSAI-Lab/WHOLE"
+        ],
+        "scale": [
+          "https://huggingface.co/datasets/InSAI-Lab/WHOLE"
+        ],
+        "datasetUrl": [
+          "https://huggingface.co/datasets/InSAI-Lab/WHOLE"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Official resource",
+          "url": "https://huggingface.co/datasets/InSAI-Lab/WHOLE"
+        },
+        {
+          "label": "Data files",
+          "url": "https://huggingface.co/datasets/InSAI-Lab/WHOLE/tree/main"
+        },
+        {
+          "label": "Paper (GOLD-SLAM)",
+          "url": "https://arxiv.org/abs/2611.32335"
+        },
+        {
+          "label": "Sequence index",
+          "url": "https://huggingface.co/datasets/InSAI-Lab/WHOLE/blob/main/sequences.csv"
+        }
+      ],
+      "verified": "2026-12-01"
     }
   }
 }

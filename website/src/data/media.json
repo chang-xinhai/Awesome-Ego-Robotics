@@ -17091,5 +17091,483 @@
     "datasetImageSource": "https://huggingface.co/datasets/PerceptronAI/EgoHome/resolve/main/assets/egohome_header_2x2.gif",
     "datasetImagePage": "https://huggingface.co/datasets/PerceptronAI/EgoHome",
     "datasetImageType": "Official dataset sample"
+  },
+  {
+    "id": "accord",
+    "name": "Accord",
+    "summary": "Anchors predicted dense submaps at metric scale with OpenVINS and revisits.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/accord-cover-20261201.webp",
+    "credit": "Accord authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.25279v1/arch_canva2.png",
+    "imagePage": "https://arxiv.org/html/2611.25279v1#S3.F2",
+    "imageAlt": "The camera and IMU map pipeline and a reconstructed room",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "accord-phone-rig",
+    "name": "Accord Phone Rig",
+    "summary": "Pairs RGB and inertial streams from two phones with a LiDAR-derived map reference.",
+    "signals": [
+      "Vision",
+      "Depth",
+      "IMU"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/accord-phone-rig-cover-20261201.webp",
+    "credit": "Accord Phone Rig authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.25279v1/phone_rig_dataset_merged.png",
+    "imagePage": "https://arxiv.org/html/2611.25279v1#S5.F6",
+    "imageAlt": "Walk geometry, sample phone frames and photographs of the two-phone capture rig",
+    "imageType": "Published author figure",
+    "datasetImage": "images/catalog/accord-phone-rig-cover-20261201.webp",
+    "datasetImageSource": "https://arxiv.org/html/2611.25279v1/phone_rig_dataset_merged.png",
+    "datasetImagePage": "https://arxiv.org/html/2611.25279v1#S5.F6",
+    "datasetImageAlt": "Walk geometry, sample phone frames and photographs of the two-phone capture rig",
+    "datasetImageType": "Published author figure"
+  },
+  {
+    "id": "map2slam",
+    "name": "Map2SLAM",
+    "summary": "Wraps a frozen streaming model with a revisable trajectory and dense back end.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/map2slam-cover-20261201.webp",
+    "credit": "Map2SLAM authors; third-party rights retained",
+    "imageSource": "https://robbyant-research.github.io/Map2SLAM/assets/images/teaser_v2.png",
+    "imagePage": "https://robbyant-research.github.io/Map2SLAM/",
+    "imageAlt": "Side-by-side room reconstruction before and after persistent-state correction",
+    "imageType": "Official project preview"
+  },
+  {
+    "id": "slam-dunk",
+    "name": "SLAM Dunk",
+    "summary": "Models camera drift and gyroscope intrinsics while refining long wearable trajectories.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/slam-dunk-cover-20261201.webp",
+    "credit": "SLAM Dunk authors; third-party rights retained",
+    "imageSource": "https://www.alphaxiv.org/abs/2611.slam-dunk.pdf",
+    "imagePage": "https://www.alphaxiv.org/abs/2611.slam-dunk.pdf",
+    "imageAlt": "Author plots of local position error over distance and horizon on LaMAria walking sequences",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "aria-hloc",
+    "name": "Aria Visual Relocalization with HLOC",
+    "summary": "Builds a sparse map from Aria recordings and anchors live or recorded VIO with visual fixes.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/aria-hloc-cover-20261201.webp",
+    "credit": "Aria Visual Relocalization with HLOC authors; third-party rights retained",
+    "imageSource": "https://facebookresearch.github.io/projectaria_tools/gen2/assets/images/hloc_relocalization-19374a2db0b59cb5f78ad3181578f27d.gif",
+    "imagePage": "https://facebookresearch.github.io/projectaria_tools/gen2/research-tools/integrations#visual-relocalization-with-hloc---github-repository",
+    "imageAlt": "Official HLOC localization animation showing camera fixes against the recorded Aria sparse map",
+    "imageType": "Official project preview"
+  },
+  {
+    "id": "aria-viba",
+    "name": "Aria Visual-Inertial Bundle Adjustment",
+    "summary": "Refines recorded Aria motion, map observations and camera/IMU calibration with full sensor modeling.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/aria-viba-cover-20261201.webp",
+    "credit": "Aria Visual-Inertial Bundle Adjustment authors; third-party rights retained",
+    "imageSource": "https://raw.githubusercontent.com/facebookresearch/visual_inertial_bundle_adjustment/main/docs/img/gui_animation.gif",
+    "imagePage": "https://github.com/facebookresearch/visual_inertial_bundle_adjustment/",
+    "imageAlt": "Author visualization of the Aria bundle-adjustment tool and trajectory inspection",
+    "imageType": "Official project preview"
+  },
+  {
+    "id": "anyvio",
+    "name": "AnyVIO",
+    "summary": "Fuses streaming visual and inertial motion estimates in one forward pass.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/anyvio-cover-20261201.webp",
+    "credit": "AnyVIO authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.26625v1/teaser_row3.png",
+    "imagePage": "https://arxiv.org/html/2611.26625v1#S0.F1",
+    "imageAlt": "Author teaser with wearable, legged and racecar reconstructions and trajectories",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "splattether",
+    "name": "SplatTether",
+    "summary": "Ties visual-inertial localization to renderings of an existing Gaussian-splatting map.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/splattether-cover-20261201.webp",
+    "credit": "SplatTether authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.35452v1/4-1_qualitative.png",
+    "imagePage": "https://arxiv.org/html/2611.35452v1#S3.F4",
+    "imageAlt": "Map-rendering correspondence examples under varying map quality",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "promano",
+    "name": "ProManO",
+    "summary": "Upgrades feed-forward 3D geometry using projective correction constrained by metric VIO anchors.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/promano-cover-20261201.webp",
+    "credit": "ProManO authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.34480v1/figures/promano_qualitative_paper.png",
+    "imagePage": "https://arxiv.org/html/2611.34480v1#S4.F4",
+    "imageAlt": "EuRoC and CID-SIMS camera trajectories and reconstructed geometry against baselines",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "facet-slam",
+    "name": "Facet-SLAM",
+    "summary": "Builds triangle-splat maps from RGB-D and exports a connected mesh directly.",
+    "signals": [
+      "Vision",
+      "Depth"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/facet-slam-cover-20261201.webp",
+    "credit": "Facet-SLAM authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.23935v1/fig/qual_geom_1114.jpg",
+    "imagePage": "https://arxiv.org/html/2611.23935v1#S4.F3",
+    "imageAlt": "Rendered camera views and surface error visualizations from RGB-D SLAM comparisons",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "gold-slam",
+    "name": "GOLD-SLAM",
+    "summary": "Uses panoramic features in LiDAR blind zones and measured range for Gaussian mapping.",
+    "signals": [
+      "Vision",
+      "LiDAR",
+      "IMU"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/gold-slam-cover-20261201.webp",
+    "credit": "GOLD-SLAM authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.32335v1/panoramic_rendering_examples.png",
+    "imagePage": "https://arxiv.org/html/2611.32335v1#S4.F7",
+    "imageAlt": "Side-by-side 360-degree Gaussian reconstructions and recorded panoramas on WHOLE outdoor sequences",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "whole-panoramic",
+    "name": "WHOLE",
+    "summary": "Offers 20 360° camera, LiDAR and IMU sequences in challenging indoor and outdoor scenes.",
+    "signals": [
+      "Vision",
+      "LiDAR",
+      "IMU"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/whole-panoramic-cover-20261201.webp",
+    "credit": "WHOLE authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.32335v1/self_collected_dataset_composite.png",
+    "imagePage": "https://arxiv.org/html/2611.32335v1#S4.F5",
+    "imageAlt": "Handheld and aerial scene previews for the WHOLE dataset across five capture conditions",
+    "imageType": "Published author figure",
+    "datasetImage": "images/catalog/whole-panoramic-cover-20261201.webp",
+    "datasetImageSource": "https://arxiv.org/html/2611.32335v1/self_collected_dataset_composite.png",
+    "datasetImagePage": "https://arxiv.org/html/2611.32335v1#S4.F5",
+    "datasetImageAlt": "Handheld and aerial scene previews for the WHOLE dataset across five capture conditions",
+    "datasetImageType": "Published author figure"
+  },
+  {
+    "id": "cosphere-slam",
+    "name": "CoSphere-SLAM",
+    "summary": "Registers panoramas with large heading differences into a shared multi-agent Gaussian map.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/cosphere-slam-cover-20261201.webp",
+    "credit": "CoSphere-SLAM authors; third-party rights retained",
+    "imageSource": "https://cosphere-slam.github.io/assets/teaser.png?v=1117m",
+    "imagePage": "https://cosphere-slam.github.io/",
+    "imageAlt": "Merged 3D Gaussian map and panoramic views from multiple camera agents",
+    "imageType": "Official project preview"
+  },
+  {
+    "id": "pi4",
+    "name": "Pi4",
+    "summary": "Reconstructs geometry and motion tracks in a joint forward pass from RGB views.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/pi4-cover-20261201.webp",
+    "credit": "Pi4 authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.23144v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2611.23144v1#S0.F1",
+    "imageAlt": "Joint point-cloud and motion-track reconstructions shown on real and stylized scenes",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "camera3r",
+    "name": "Camera3R",
+    "summary": "Adapts perspective-trained reconstruction backbones to mixed camera models.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/camera3r-cover-20261201.webp",
+    "credit": "Camera3R authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.13453v1/fig/teaser.jpg",
+    "imagePage": "https://arxiv.org/html/2611.13453v1#S1.F1",
+    "imageAlt": "Mixed lens source images and their reconstructed point clouds against reference geometry",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "moge-4d",
+    "name": "MoGe-4D",
+    "summary": "Queries world-space and camera-space geometry from a shared dense video representation.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/moge-4d-cover-20261201.webp",
+    "credit": "MoGe-4D authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.32198v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2611.32198v1#p1.fig1",
+    "imageAlt": "Author scene canvas showing input video, depth, point tracks and recovered moving geometry",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "recall4d",
+    "name": "Recall4D",
+    "summary": "Maintains persistent world state to retain background tracks and bridge occlusions.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/recall4d-cover-20261201.webp",
+    "credit": "Recall4D authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.33655v1/fig4.png",
+    "imagePage": "https://arxiv.org/html/2611.33655v1#S3.F4",
+    "imageAlt": "Schematic with recovered static landmarks, handheld camera motion and dynamic point tracks",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "headio",
+    "name": "HeadIO",
+    "summary": "Estimates headset motion from IMU using a representation that separates tilt and heading.",
+    "signals": [
+      "IMU"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/headio-cover-20261201.webp",
+    "credit": "HeadIO authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.14895v1/figures/main_figure.png",
+    "imagePage": "https://arxiv.org/html/2611.14895v1#S1.F1",
+    "imageAlt": "Author illustration showing heading and tilt variation in body-frame measurements",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "defdvo",
+    "name": "DEFDVO",
+    "summary": "Adapts deep patch odometry to full equirectangular image streams.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/defdvo-cover-20261201.webp",
+    "credit": "DEFDVO authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.19095v1/sec/figures/fig_overview_C_v3.png",
+    "imagePage": "https://arxiv.org/html/2611.19095v1#S2.F2",
+    "imageAlt": "Spherical patch sampling in a panoramic room and the reconstructed camera track",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "stac-plus",
+    "name": "STAC++",
+    "summary": "Compresses and reuses spatial attention memory for extended streaming reconstruction.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/stac-plus-cover-20261201.webp",
+    "credit": "STAC++ authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.28793v1/qualitative.png",
+    "imagePage": "https://arxiv.org/html/2611.28793v1#S4.F3",
+    "imageAlt": "Comparison of reconstructed Oxford Spires scenes and their memory-constrained variants",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "mobile-lio",
+    "name": "Mobile-LIO room scanning study",
+    "summary": "Evaluates inspectable depth–inertial mapping from measured phone LiDAR without ARKit poses.",
+    "signals": [
+      "Depth",
+      "IMU"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/mobile-lio-cover-20261201.webp",
+    "credit": "Mobile-LIO room scanning study authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.30166v1/fig3_trajectories.png",
+    "imagePage": "https://arxiv.org/html/2611.30166v1#S5.F3",
+    "imageAlt": "Top-down trajectories comparing depth–inertial phone capture with held-out reference trajectories",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "twilight-visual-slam",
+    "name": "Confidently Lost",
+    "summary": "Tests how learned pair geometry can pass internal checks while drifting on dark capture.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/twilight-visual-slam-cover-20261201.webp",
+    "credit": "Confidently Lost authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.30173v1/figures/fig1_hook.png",
+    "imagePage": "https://arxiv.org/html/2611.30173v1#S1.F1",
+    "imageAlt": "MASt3R-SLAM low-light failure plot and erroneous versus scaffolded reconstructions",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "windex",
+    "name": "WinDEX",
+    "summary": "Reconstructs metric hand motion from synchronized fisheye stereo and visual–inertial camera pose.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/windex-cover-20261201.webp",
+    "credit": "WinDEX authors; third-party rights retained",
+    "imageSource": "https://fruitrabbit.github.io/WinDEX/assets/media/world-surface-craft.jpg",
+    "imagePage": "https://fruitrabbit.github.io/WinDEX/",
+    "imageAlt": "World-space hand and room reconstruction from a first-person stereo recording",
+    "imageType": "Official project preview"
+  },
+  {
+    "id": "metrichand",
+    "name": "MetricHand",
+    "summary": "Recovers temporally coherent world-space MANO hand motion with geometry-guided flow matching.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/metrichand-cover-20261201.webp",
+    "credit": "MetricHand authors; third-party rights retained",
+    "imageSource": "https://bieber1205.github.io/MetricHand/media/ours/hot3d_01.jpg",
+    "imagePage": "https://bieber1205.github.io/MetricHand/",
+    "imageAlt": "MetricHand world-space hand reconstruction on an author HOT3D example",
+    "imageType": "Official project preview"
+  },
+  {
+    "id": "wearandgo",
+    "name": "Wear and Go",
+    "summary": "MOSAIC recovers where sensors are worn and their orientations from ordinary movement.",
+    "signals": [
+      "IMU"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/wearandgo-cover-20261201.webp",
+    "credit": "Wear and Go authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.22894v1/fig/live_demo_horizontal_screen_toned.png",
+    "imagePage": "https://arxiv.org/html/2611.22894v1#S4.F6",
+    "imageAlt": "Live wearer video and overlaid full-body reconstruction from six inertial sensors",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "hari4d",
+    "name": "HARI4D",
+    "summary": "Reconstructs full-body and fine hand contacts with coarse-to-fine object interaction reasoning.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/hari4d-cover-20261201.webp",
+    "credit": "HARI4D authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.32932v1/Qualitative_arctic.png",
+    "imagePage": "https://arxiv.org/html/2611.32932v1#S3.F3",
+    "imageAlt": "Qualitative ARCTIC examples with articulated hands and an object tracked during human interaction",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "gravhmr",
+    "name": "GravHMR",
+    "summary": "Couples camera motion and human mesh recovery in a common gravity frame.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/gravhmr-cover-20261201.webp",
+    "credit": "GravHMR authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.29614v1/result2.png",
+    "imagePage": "https://arxiv.org/html/2611.29614v1#S4.F3",
+    "imageAlt": "Monocular sequence and its gravity-aligned global human trajectory against competing estimators",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "hoforce",
+    "name": "HOForce",
+    "summary": "Infers fingertip and object contact forces while jointly refining hand and object motion.",
+    "signals": [
+      "Vision",
+      "Depth"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/hoforce-cover-20261201.webp",
+    "credit": "HOForce authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.23871v1/figures/dexycb_qualitative_main.png",
+    "imagePage": "https://arxiv.org/html/2611.23871v1#S4.F4",
+    "imageAlt": "DexYCB hand and object reconstructions and inferred contacts compared with baseline methods",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "ego2sim2humanoid",
+    "name": "Ego2Sim2Humanoid",
+    "summary": "Synthesizes sim-verified robot trajectories and trains a humanoid visuomotor policy from glasses recordings.",
+    "signals": [
+      "Vision",
+      "Depth"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/ego2sim2humanoid-cover-20261201.webp",
+    "credit": "Ego2Sim2Humanoid authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.19196v1/figures/hat.png",
+    "imagePage": "https://arxiv.org/html/2611.19196v1#S4.F5",
+    "imageAlt": "Unitree G1 wearing a hat, with earlier frames overlaid in the original rollout visualization",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "h2rb",
+    "name": "H2RB",
+    "summary": "Aligns human and robot action representations while decoding each embodiment separately.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-01",
+    "image": "images/catalog/h2rb-cover-20261201.webp",
+    "credit": "H2RB authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.04391v1/fig_success.png",
+    "imagePage": "https://arxiv.org/html/2611.04391v1#A3.F11",
+    "imageAlt": "Real robot H2RB manipulation rollouts for box, ball, towel and articulated-object tasks",
+    "imageType": "Published author figure"
   }
 ]
