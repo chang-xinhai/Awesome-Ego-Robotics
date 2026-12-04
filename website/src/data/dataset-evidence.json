@@ -1981,13 +1981,13 @@
         "objects": 21
       },
       "publicScale": {},
-      "access": "Access conditions",
+      "access": "Public Hugging Face file listing and ungated download",
       "formats": [
         "MP4",
         "JSON"
       ],
       "observations": "Quest stereo and backpack-mounted external camera videos.",
-      "labels": "Hand meshes/poses, object poses for a subset, calibration and action captions.",
+      "labels": "UmeTrack, MANO and MHR hand geometry, object poses where available, hand–object interaction vectors in millimeters, calibration and action captions.",
       "bodyCoverage": "Bimanual",
       "annotationEvidence": "Markerless multi-view tracking and optimization with separate quality validation.",
       "limitations": "Object-pose availability varies by scene; tracking annotations are not direct force measurements.",
@@ -2007,10 +2007,26 @@
         {
           "label": "Dataset release",
           "url": "https://huggingface.co/datasets/facebook/show3d-dataset"
+        },
+        {
+          "label": "Toolkit and annotation formats",
+          "url": "https://github.com/facebookresearch/show3d#get-the-data"
+        },
+        {
+          "label": "Versioned hand pose files",
+          "url": "https://huggingface.co/datasets/facebook/show3d-dataset/tree/main/hand_pose/v3"
+        },
+        {
+          "label": "Interaction fields",
+          "url": "https://huggingface.co/datasets/facebook/show3d-dataset/tree/main/interaction_field/v1"
+        },
+        {
+          "label": "Versioned object pose files",
+          "url": "https://huggingface.co/datasets/facebook/show3d-dataset/tree/main/object_pose/v2"
         }
       ],
       "name": "SHOW3D",
-      "verified": "2026-10-19",
+      "verified": "2026-12-04",
       "accessNote": "Hugging Face release and official loader; test poses are withheld.",
       "recordedSignals": [
         "Monochrome"
@@ -2033,9 +2049,9 @@
         "Cross-dataset evaluation"
       ],
       "splits": "Training poses public; test poses withheld. has_object_pose indicates object-label subset.",
-      "dataLicense": "CC BY-NC 4.0; third-party hand models have separate terms.",
+      "dataLicense": "CC BY-NC 4.0",
       "contactType": "none",
-      "releaseScope": "Versioned hand/object annotations; object poses are not present for every scene.",
+      "releaseScope": "Released labels include hand_pose/v3, object_pose/v2 and interaction_field/v1; each has dedicated train/test layout. Label coverage varies by scene.",
       "reviewed": "2026-10-16",
       "recordedStreams": "Quest stereo and backpack-mounted external camera videos.",
       "fieldSources": {
@@ -2083,7 +2099,11 @@
         ],
         "dataLicense": [
           "https://github.com/facebookresearch/show3d",
-          "https://huggingface.co/datasets/facebook/show3d-dataset"
+          "https://huggingface.co/datasets/facebook/show3d-dataset",
+          "https://github.com/facebookresearch/show3d#get-the-data",
+          "https://huggingface.co/datasets/facebook/show3d-dataset/tree/main/hand_pose/v3",
+          "https://huggingface.co/datasets/facebook/show3d-dataset/tree/main/interaction_field/v1",
+          "https://huggingface.co/datasets/facebook/show3d-dataset/tree/main/object_pose/v2"
         ],
         "contactType": [
           "https://show3d-dataset.github.io/",
@@ -2095,10 +2115,24 @@
           "https://show3d-dataset.github.io/",
           "https://arxiv.org/abs/2603.28760",
           "https://github.com/facebookresearch/show3d",
-          "https://huggingface.co/datasets/facebook/show3d-dataset"
+          "https://huggingface.co/datasets/facebook/show3d-dataset",
+          "https://github.com/facebookresearch/show3d#get-the-data",
+          "https://huggingface.co/datasets/facebook/show3d-dataset/tree/main/hand_pose/v3",
+          "https://huggingface.co/datasets/facebook/show3d-dataset/tree/main/interaction_field/v1",
+          "https://huggingface.co/datasets/facebook/show3d-dataset/tree/main/object_pose/v2"
         ],
         "access": [
-          "https://huggingface.co/datasets/facebook/show3d-dataset/tree/main"
+          "https://huggingface.co/datasets/facebook/show3d-dataset/tree/main",
+          "https://github.com/facebookresearch/show3d#get-the-data",
+          "https://huggingface.co/datasets/facebook/show3d-dataset/tree/main/hand_pose/v3",
+          "https://huggingface.co/datasets/facebook/show3d-dataset/tree/main/interaction_field/v1",
+          "https://huggingface.co/datasets/facebook/show3d-dataset/tree/main/object_pose/v2"
+        ],
+        "labels": [
+          "https://github.com/facebookresearch/show3d#get-the-data",
+          "https://huggingface.co/datasets/facebook/show3d-dataset/tree/main/hand_pose/v3",
+          "https://huggingface.co/datasets/facebook/show3d-dataset/tree/main/interaction_field/v1",
+          "https://huggingface.co/datasets/facebook/show3d-dataset/tree/main/object_pose/v2"
         ]
       },
       "evidenceNote": "Observed streams, derived annotations and reference labels are listed separately; curation facets summarize this evidence."
@@ -19045,6 +19079,91 @@
         }
       ],
       "verified": "2026-12-01"
+    },
+    "dexhoi": {
+      "summary": "Pairs high-speed egocentric video with seven external cameras and aligned 3D hand/object annotations.",
+      "bodyCoverage": "Hands",
+      "dataRole": "human-ego",
+      "observationSignals": [
+        "Vision"
+      ],
+      "recordedStreams": "400 Hz synchronized RGB from one head-mounted and seven fixed cameras.",
+      "labels": "Aligned 3D MHR and MANO hand annotations, masks and metric object pose/meshes.",
+      "access": "Gated Hugging Face download",
+      "releaseScope": "Gated author repository provides data manifests and payloads. Per-camera frame totals describe the full author corpus.",
+      "dataLicense": "CC BY-NC 4.0, with separate third-party asset terms",
+      "formats": [
+        "NPZ",
+        "NPY",
+        "JSON",
+        "MKV",
+        "GLB"
+      ],
+      "scale": {
+        "sequences": 272,
+        "tasks": 17,
+        "participants": 16,
+        "objects": 30,
+        "scope": "272 sequences across 17 tasks, 16 participants and 30 objects. The author project reports 10.6 million camera frames."
+      },
+      "datasetUrl": "https://huggingface.co/datasets/Leiyao-Cui/DexHOI",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2611.39826v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.39826v1"
+        ],
+        "dataRole": [
+          "https://arxiv.org/html/2611.39826v1"
+        ],
+        "observationSignals": [
+          "https://arxiv.org/html/2611.39826v1"
+        ],
+        "recordedStreams": [
+          "https://arxiv.org/html/2611.39826v1"
+        ],
+        "labels": [
+          "https://arxiv.org/html/2611.39826v1"
+        ],
+        "access": [
+          "https://arxiv.org/html/2611.39826v1"
+        ],
+        "releaseScope": [
+          "https://arxiv.org/html/2611.39826v1"
+        ],
+        "dataLicense": [
+          "https://arxiv.org/html/2611.39826v1"
+        ],
+        "formats": [
+          "https://arxiv.org/html/2611.39826v1"
+        ],
+        "scale": [
+          "https://arxiv.org/html/2611.39826v1"
+        ],
+        "datasetUrl": [
+          "https://arxiv.org/html/2611.39826v1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.39826v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://dexhoi27.github.io/"
+        },
+        {
+          "label": "Data (gated, CC BY-NC 4.0)",
+          "url": "https://huggingface.co/datasets/Leiyao-Cui/DexHOI"
+        },
+        {
+          "label": "Data files",
+          "url": "https://huggingface.co/datasets/Leiyao-Cui/DexHOI/tree/main"
+        }
+      ],
+      "verified": "2026-12-04"
     }
   }
 }

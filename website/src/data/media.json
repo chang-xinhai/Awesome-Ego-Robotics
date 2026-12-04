@@ -17569,5 +17569,528 @@
     "imagePage": "https://arxiv.org/html/2611.04391v1#A3.F11",
     "imageAlt": "Real robot H2RB manipulation rollouts for box, ball, towel and articulated-object tasks",
     "imageType": "Published author figure"
+  },
+  {
+    "id": "slam3r-v2",
+    "name": "SLAM3R-V2",
+    "summary": "Connects local feed-forward tracking to global loop closure and dense map refinement.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/slam3r-v2-cover-20261204.webp",
+    "credit": "SLAM3R-V2 authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.05911v1/fig/teaser_v0.png",
+    "imagePage": "https://arxiv.org/html/2612.05911v1#S0.F1",
+    "imageAlt": "Indoor and outdoor 3D pointmap reconstructions from monocular video",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "cr-gs-slam",
+    "name": "CR-GS SLAM",
+    "summary": "Weights geometric and photometric pose constraints by their directional reliability.",
+    "signals": [
+      "Vision",
+      "Depth"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/cr-gs-slam-cover-20261204.webp",
+    "credit": "CR-GS SLAM authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.06255v1/figures/system_overview.png",
+    "imagePage": "https://arxiv.org/html/2612.06255v1#S3.F2",
+    "imageAlt": "RGB-D visual SLAM method diagram with geometric, photometric and motion input",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "vistream",
+    "name": "VIStream",
+    "summary": "Fuses streaming geometry predictions with inertial observations in one visual-inertial estimator.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/vistream-cover-20261204.webp",
+    "credit": "VIStream authors; third-party rights retained",
+    "imageSource": "https://rcl-robotics.github.io/VIStream/static/scenes/oxford-keble02/card.webp",
+    "imagePage": "https://rcl-robotics.github.io/VIStream/",
+    "imageAlt": "VIStream’s metric reconstruction of the Oxford Keble walk",
+    "imageType": "Official project preview"
+  },
+  {
+    "id": "lop3r",
+    "name": "LoP3R",
+    "summary": "Keeps cubemap views tied to one spherical camera node during global refinement.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/lop3r-cover-20261204.webp",
+    "credit": "LoP3R authors; third-party rights retained",
+    "imageSource": "https://raw.githubusercontent.com/cvlab-kaist/LoP3R/HEAD/assets/teaser.jpg",
+    "imagePage": "https://github.com/cvlab-kaist/LoP3R",
+    "imageAlt": "Panoramic point-cloud map before and after loop-consistent refinement",
+    "imageType": "Official project preview"
+  },
+  {
+    "id": "wildflow",
+    "name": "WildFlow",
+    "summary": "Learns flow-residual uncertainty online to downweight scene motion during camera tracking.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/wildflow-cover-20261204.webp",
+    "credit": "WildFlow authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.03881v1/4_mask_v6.png",
+    "imagePage": "https://arxiv.org/html/2612.03881v1#S4.F3",
+    "imageAlt": "Motion masks and uncertainty comparisons for dynamic-scene camera tracking",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "gyroviba",
+    "name": "GyroViBA",
+    "summary": "Uses gyroscope motion to recover useful image matches when rapid turns blur the video.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/gyroviba-cover-20261204.webp",
+    "credit": "GyroViBA authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.03749v1/clear_motion.png",
+    "imagePage": "https://arxiv.org/html/2612.03749v1#S1.F1",
+    "imageAlt": "Normal and strongly blurred camera frames before and during rapid rotation",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "kv-slam",
+    "name": "KV-SLAM",
+    "summary": "Rebuilds a bounded streaming cache from persistent keyframes when a camera revisits a mapped area.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/kv-slam-cover-20261204.webp",
+    "credit": "KV-SLAM authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.00050v1/Burghers-point-cloud.png",
+    "imagePage": "https://arxiv.org/html/2612.00050v1#S3.F4",
+    "imageAlt": "Recovered statue point cloud illustrating keyframe retrieval at revisits",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "stable3r",
+    "name": "Stable3R",
+    "summary": "Maintains a stable local geometric reference while updating streaming 3D predictions.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/stable3r-cover-20261204.webp",
+    "credit": "Stable3R authors; third-party rights retained",
+    "imageSource": "https://venite-xjc.github.io/Stable3R-page/assets/paper/reconstruction-1600.webp",
+    "imagePage": "https://venite-xjc.github.io/Stable3R-page/",
+    "imageAlt": "Comparison of indoor dense point clouds reconstructed by streaming geometry methods",
+    "imageType": "Official project preview"
+  },
+  {
+    "id": "vggt-long-pp",
+    "name": "VGGT-Long++",
+    "summary": "Aligns overlapping reconstructions using a scale graph and adapts dense geometry across chunks.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/vggt-long-pp-cover-20261204.webp",
+    "credit": "VGGT-Long++ authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.41137v1/dense_comparison-figure.png",
+    "imagePage": "https://arxiv.org/html/2611.41137v1#S4.F5",
+    "imageAlt": "Dense scene comparison on KITTI and Oxford Spires",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "pvgt",
+    "name": "PVGT",
+    "summary": "Exchanges pixel-scale local structure with multi-view geometry tokens.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/pvgt-cover-20261204.webp",
+    "credit": "PVGT authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.03790v1/fig4_pointclouds_sixcol.png",
+    "imagePage": "https://arxiv.org/html/2612.03790v1#S5.F3",
+    "imageAlt": "Detailed reconstructed scenes for PVGT and selected baselines",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "keyloc",
+    "name": "KeyLoc",
+    "summary": "Uses stable 3D keypoints for pose initialization and Gaussians for visual refinement.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/keyloc-cover-20261204.webp",
+    "credit": "KeyLoc authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.05821v1/method_h2_v3.png",
+    "imagePage": "https://arxiv.org/html/2612.05821v1#S3.F3",
+    "imageAlt": "Relocalization overview with 3D feature landmarks and pose refinement",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "eipnet",
+    "name": "EIPNet",
+    "summary": "Uses synchronized event and inertial data for direct camera relocalization under fast motion.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/eipnet-cover-20261204.webp",
+    "credit": "EIPNet authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.38076v1/figures/architecture.png",
+    "imagePage": "https://arxiv.org/html/2611.38076v1#S3.F1",
+    "imageAlt": "Event stream and inertial feature branches for camera pose estimation",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "memo3r",
+    "name": "Memo3R",
+    "summary": "Tests whether a streaming model retains earlier observations while adapting to edits and noisy frames.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/memo3r-cover-20261204.webp",
+    "credit": "Memo3R authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.04706v1/teaser_.png",
+    "imagePage": "https://arxiv.org/html/2612.04706v1#fig1",
+    "imageAlt": "Examples of persistent and updated scene geometry under diagnostic input changes",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "tachinpose-vet",
+    "name": "TachinPose-VET",
+    "summary": "Fuses stereo views with wrist-local electromagnetic and glove tactile observations.",
+    "signals": [
+      "Vision",
+      "Tactile"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/tachinpose-vet-cover-20261204.webp",
+    "credit": "TachinPose-VET authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.04906v1/fig01_teaser_tachinpose_vet.png",
+    "imagePage": "https://arxiv.org/html/2612.04906v1#fig1",
+    "imageAlt": "Head-mounted stereo camera, sensor glove and measured tactile channels",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "catch-hoi",
+    "name": "CATCH",
+    "summary": "Refines initial hand tracks while sampling object movement and per-hand contact jointly.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/catch-hoi-cover-20261204.webp",
+    "credit": "CATCH authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.40662v1/fig/fig3_comparison.jpg",
+    "imagePage": "https://arxiv.org/html/2611.40662v1#S4.F3",
+    "imageAlt": "Qualitative HOT3D reconstruction examples of bimanual interaction and object occlusion",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "s3al",
+    "name": "S3AL",
+    "summary": "Produces refined hand poses, metric object frames and signed hand-to-surface distances from RGB.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/s3al-cover-20261204.webp",
+    "credit": "S3AL authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.38666v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2611.38666v1#S0.F1",
+    "imageAlt": "Hand-object annotation and mesh-free reconstruction examples from the author figure",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "egoart",
+    "name": "EgoArt",
+    "summary": "Learns 3D hinges and motion from human hand traces and predicts part affordances from one image.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/egoart-cover-20261204.webp",
+    "credit": "EgoArt authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.04728v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.04728v1#S1.F1",
+    "imageAlt": "Hand trajectories supervising door hinge and articulated-part geometry",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "dexhoi",
+    "name": "DexHOI",
+    "summary": "Pairs high-speed egocentric video with seven external cameras and aligned 3D hand/object annotations.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/dexhoi-cover-20261204.webp",
+    "credit": "DexHOI authors; third-party rights retained",
+    "imageSource": "https://dexhoi27.github.io/static/media/pen-spin-comparison.webp",
+    "imagePage": "https://dexhoi27.github.io/",
+    "imageAlt": "Author video poster of a rapid pen-spinning interaction with aligned pose thumbnails",
+    "imageType": "Official project preview",
+    "datasetImage": "images/catalog/dexhoi-cover-20261204.webp",
+    "datasetImageSource": "https://dexhoi27.github.io/static/media/pen-spin-comparison.webp",
+    "datasetImagePage": "https://dexhoi27.github.io/",
+    "datasetImageAlt": "Author video poster of a rapid pen-spinning interaction with aligned pose thumbnails",
+    "datasetImageType": "Official project preview"
+  },
+  {
+    "id": "evegoimu",
+    "name": "EvEgoIMU",
+    "summary": "Combines body-facing events and sparse body-worn IMUs to recover motion during occlusions.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/evegoimu-cover-20261204.webp",
+    "credit": "EvEgoIMU authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.06320v1/fig_teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.06320v1#S1.F1",
+    "imageAlt": "Author’s body-facing event camera, wearable IMUs and full-body pose examples",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "egom3",
+    "name": "EgoM³",
+    "summary": "Combines the moving egocentric views of people in a group to reconstruct their full-body motion.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/egom3-cover-20261204.webp",
+    "credit": "EgoM³ authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.38950v1/qualitative.png",
+    "imagePage": "https://arxiv.org/html/2611.38950v1#S4.F4",
+    "imageAlt": "Side-by-side reconstruction of people from multiple egocentric views",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "hit-inertial",
+    "name": "HiT",
+    "summary": "Estimates body motion from changing sets of IMUs without calibration or fixed placement labels.",
+    "signals": [
+      "IMU"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/hit-inertial-cover-20261204.webp",
+    "credit": "HiT authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.36562v1/hit_teaser.png",
+    "imagePage": "https://arxiv.org/html/2611.36562v1#S1.F1",
+    "imageAlt": "Example sparse sensor configurations and reconstructed body poses",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "toccata",
+    "name": "Toccata",
+    "summary": "Tracks human hand-object demonstrations in simulation using an object-conditioned world model.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/toccata-cover-20261204.webp",
+    "credit": "Toccata authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.06199v1/figures/qualitative.jpg",
+    "imagePage": "https://arxiv.org/html/2612.06199v1#S4.F3",
+    "imageAlt": "Simulation rollouts of reconstructed human hand-object trajectories and dexterous tracking",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "dexify",
+    "name": "Dexify",
+    "summary": "Turns motion-capture or reconstructed hand-object tracks into simulated dexterous robot trajectories.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/dexify-cover-20261204.webp",
+    "credit": "Dexify authors; third-party rights retained",
+    "imageSource": "https://sanbens.github.io/dexify/static/web/paper-teaser.png",
+    "imagePage": "https://sanbens.github.io/dexify/",
+    "imageAlt": "Human hand-object examples and corresponding simulated dexterous robot tracks",
+    "imageType": "Official project preview"
+  },
+  {
+    "id": "dexfaith",
+    "name": "DexFaith",
+    "summary": "Anchors scale with an object mesh, then checks whether simulated retargeting preserves the demonstrated object motion.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/dexfaith-cover-20261204.webp",
+    "credit": "DexFaith authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.01407v1/fig2_overview_r.png",
+    "imagePage": "https://arxiv.org/html/2612.01407v1#S1.F2",
+    "imageAlt": "Monocular hand and object geometry followed by verified simulated dexterous replay",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "dexmimicanything",
+    "name": "DexMimicAnything",
+    "summary": "Uses a single dexterous tracking policy for in-hand motions across varied objects and tools.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/dexmimicanything-cover-20261204.webp",
+    "credit": "DexMimicAnything authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.39288v1/figures/teaser_draft.png",
+    "imagePage": "https://arxiv.org/html/2611.39288v1#S0.F1",
+    "imageAlt": "Human in-hand motion reference and paired real robot tool-use examples",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "egomip",
+    "name": "EgoMIP",
+    "summary": "Learns visual foresight from egocentric interactions and uses robot data for contact and control.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/egomip-cover-20261204.webp",
+    "credit": "EgoMIP authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.40708v1/figures/figure_01_01.png",
+    "imagePage": "https://arxiv.org/html/2611.40708v1#S1.F1",
+    "imageAlt": "Author overview of human video supervision, robot contact and action experts",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "gigaworld-policy-06",
+    "name": "GigaWorld-Policy-0.6",
+    "summary": "Aligns human hand and arm motions with robot action coordinates for joint visual and action pretraining.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/gigaworld-policy-06-cover-20261204.webp",
+    "credit": "GigaWorld-Policy-0.6 authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.40739v1/method.png",
+    "imagePage": "https://arxiv.org/html/2611.40739v1#S3.F2",
+    "imageAlt": "Alignment of human hand and arm tracks and the robot world-action training pipeline",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "crest",
+    "name": "CREST",
+    "summary": "Adds event-progress supervision so video models and robot policies can distinguish completed steps.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/crest-cover-20261204.webp",
+    "credit": "CREST authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.05789v1/fig1_teaser_v2.png",
+    "imagePage": "https://arxiv.org/html/2612.05789v1#S1.F1",
+    "imageAlt": "Repeated task views and robot behavior after explicit completion supervision",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "roboline",
+    "name": "RoboLINE",
+    "summary": "Learns how to approach and navigate around people from first-person human trajectories.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/roboline-cover-20261204.webp",
+    "credit": "RoboLINE authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.06297v1/gt20_test_1104_0040.png",
+    "imagePage": "https://arxiv.org/html/2612.06297v1#S4.F3",
+    "imageAlt": "Qualitative first-person trajectory forecasts overlaid on Nymeria video and a top-down track",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "egoweargen",
+    "name": "EgoWearGen",
+    "summary": "Transforms third-person video into a target wearer viewpoint conditioned on camera placement.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/egoweargen-cover-20261204.webp",
+    "credit": "EgoWearGen authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.05088v1/qual_comparison.png",
+    "imagePage": "https://arxiv.org/html/2612.05088v1#S4.F3",
+    "imageAlt": "Exocentric reference frames and generated egocentric views for wearable camera positions",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "emr-retarget",
+    "name": "EMR",
+    "summary": "Retargets human motion to humanoid bodies and dexterous hands with explicit kinematic constraints.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/emr-retarget-cover-20261204.webp",
+    "credit": "EMR authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.03948v1/fig_framework.png",
+    "imagePage": "https://arxiv.org/html/2612.03948v1#S3.F3",
+    "imageAlt": "Human motion references and reconstructed hand-object configurations mapped to robot embodiments",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "redext",
+    "name": "ReDexT",
+    "summary": "Learns residual corrections to preserve object motion after kinematic retargeting.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/redext-cover-20261204.webp",
+    "credit": "ReDexT authors; third-party rights retained",
+    "imageSource": "https://aim-uofa.github.io/ReDexT/assets/teaser.png",
+    "imagePage": "https://aim-uofa.github.io/ReDexT/",
+    "imageAlt": "Hand-object motion and residual-control performance reported by ReDexT",
+    "imageType": "Official project preview"
+  },
+  {
+    "id": "haptwin",
+    "name": "HapTwin",
+    "summary": "Estimates how an articulated object moves and resists a measured human fingertip force.",
+    "signals": [
+      "Vision",
+      "Depth",
+      "Force"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/haptwin-cover-20261204.webp",
+    "credit": "HapTwin authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.41593v1/dataset_takes.png",
+    "imagePage": "https://arxiv.org/html/2611.41593v1#S4.F3",
+    "imageAlt": "Interaction takes with a fingertip force sensor and articulated object motions",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "retrace-ego",
+    "name": "Retrace",
+    "summary": "Evaluates whether video models can reconstruct the intermediate steps behind a route answer.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-04",
+    "image": "images/catalog/retrace-ego-cover-20261204.webp",
+    "credit": "Retrace authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.40471v1/overview_v46.png",
+    "imagePage": "https://arxiv.org/html/2611.40471v1#S3.F2",
+    "imageAlt": "Egocentric frame clustering and revisit-aware route reasoning benchmark construction",
+    "imageType": "Published author figure"
   }
 ]

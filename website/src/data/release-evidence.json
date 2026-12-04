@@ -884,12 +884,28 @@
         {
           "label": "Verified data file manifest",
           "url": "https://huggingface.co/datasets/facebook/show3d-dataset/tree/main"
+        },
+        {
+          "label": "Toolkit and annotation formats",
+          "url": "https://github.com/facebookresearch/show3d#get-the-data"
+        },
+        {
+          "label": "Versioned hand pose files",
+          "url": "https://huggingface.co/datasets/facebook/show3d-dataset/tree/main/hand_pose/v3"
+        },
+        {
+          "label": "Interaction fields",
+          "url": "https://huggingface.co/datasets/facebook/show3d-dataset/tree/main/interaction_field/v1"
+        },
+        {
+          "label": "Versioned object pose files",
+          "url": "https://huggingface.co/datasets/facebook/show3d-dataset/tree/main/object_pose/v2"
         }
       ],
       "availability": "Research resource",
       "softwareStatus": "Public source files verified (show3d: repository-specific terms). Model/data and third-party terms remain separate.",
-      "verified": "2026-10-19",
-      "dataStatus": "Data files verified; public file listing; cc-by-nc-4.0."
+      "verified": "2026-12-04",
+      "dataStatus": "Ungated CC BY-NC 4.0 dataset tree includes public hand_pose/v3, object_pose/v2 and interaction_field/v1 files, with train/test variants of available labels."
     },
     "ego-1k": {
       "status": "partial",
@@ -5381,14 +5397,18 @@
           "url": "https://huggingface.co/robbyant/lingbot-map/tree/main"
         },
         {
-          "label": "SLAM backend (forthcoming code)",
+          "label": "SLAM wrapper paper",
           "url": "https://arxiv.org/abs/2611.11169"
+        },
+        {
+          "label": "Map2SLAM implementation",
+          "url": "https://github.com/robbyant-research/Map2SLAM"
         }
       ],
       "notes": [
         "Software and pretrained weights are checked separately. Apache-2.0 code; official model card repeats project terms without a separately scoped weight license"
       ],
-      "verified": "2026-12-01",
+      "verified": "2026-12-04",
       "modelStatus": "Model files verified; public file listing; terms not independently established."
     },
     "filt3r": {
@@ -17494,18 +17514,26 @@
     "tactohand": {
       "status": "partial",
       "availability": "Source and checkpoint public; dataset pending",
-      "softwareStatus": "MIT training, inference and evaluation source; third-party dependencies have independent terms.",
-      "modelStatus": "Checkpoint and configuration listed; tactohand.ckpt returned HTTP 206 on 2026-11-15.",
+      "softwareStatus": "MIT training, inference and evaluation source at the BeingBeyond organization; third-party components preserve their terms.",
+      "modelStatus": "Ungated official MIT model repository includes tactohand.ckpt and tactohand.yaml. DINOv3 components preserve separate terms.",
       "dataStatus": "Dataset coming soon.",
-      "verified": "2026-11-15",
+      "verified": "2026-12-04",
       "evidence": [
         {
           "label": "Official code",
-          "url": "https://github.com/zhenqis123/Tactohand"
+          "url": "https://github.com/BeingBeyond/Tactohand"
         },
         {
           "label": "Official model",
           "url": "https://huggingface.co/zhenqis123/TactoHand"
+        },
+        {
+          "label": "Code and license",
+          "url": "https://github.com/BeingBeyond/Tactohand"
+        },
+        {
+          "label": "Checkpoint and config files",
+          "url": "https://huggingface.co/zhenqis123/TactoHand/tree/main"
         }
       ],
       "notes": [
@@ -17515,7 +17543,7 @@
         "status": "open",
         "availability": "Public source",
         "license": "MIT",
-        "licenseURL": "https://github.com/zhenqis123/Tactohand/blob/main/LICENSE"
+        "licenseURL": "https://github.com/BeingBeyond/Tactohand/blob/main/LICENSE"
       }
     },
     "open-humanwam": {
@@ -18740,7 +18768,7 @@
     "memhand": {
       "status": "partial",
       "availability": "Research method / tool",
-      "verified": "2026-11-28",
+      "verified": "2026-12-04",
       "evidence": [
         {
           "label": "Primary paper",
@@ -18749,9 +18777,13 @@
         {
           "label": "Project",
           "url": "https://irmvlab.github.io/memhand.github.io/"
+        },
+        {
+          "label": "Release tracker (code pending)",
+          "url": "https://github.com/IRMVLab/MemHand"
         }
       ],
-      "softwareStatus": "Project shows clips; the author marks the implementation as coming soon."
+      "softwareStatus": "Official repository contains README and media; the linked project states code is coming soon."
     },
     "horcrux": {
       "status": "partial",
@@ -19383,26 +19415,59 @@
       "hardwareStatus": "Project publishes the core enclosure, chest mount and cuff STL files, plus add-on PCB design files. File license not verified."
     },
     "stereohand": {
-      "status": "unknown",
+      "status": "partial",
       "availability": "Research method",
-      "verified": "2026-11-30",
+      "verified": "2026-12-04",
       "evidence": [
         {
           "label": "Primary paper",
           "url": "https://arxiv.org/html/2611.36203v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://stereohand.github.io/"
+        },
+        {
+          "label": "Code (training and inference)",
+          "url": "https://github.com/stereohand/StereoHand"
+        },
+        {
+          "label": "Weights (joint checkpoint)",
+          "url": "https://huggingface.co/cskrren/StereoHand"
         }
-      ]
+      ],
+      "softwareStatus": "Public training and reconstruction implementation. Repository and checkpoint do not declare an overall license; third-party components have separate terms.",
+      "modelStatus": "Public ungated stereohand_v1.pt joint checkpoint. Requires separately obtained third-party weights, code and licensed MANO assets."
     },
     "handquery": {
-      "status": "unknown",
+      "status": "partial",
       "availability": "Research method",
-      "verified": "2026-11-30",
+      "verified": "2026-12-04",
       "evidence": [
         {
           "label": "Primary paper",
           "url": "https://arxiv.org/html/2611.36369v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://reconworldlab.github.io/handquery/"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/ReconWorldLab/handquery"
+        },
+        {
+          "label": "Weights (Apache-2.0)",
+          "url": "https://huggingface.co/ReconWorldLab/HandQuery"
+        },
+        {
+          "label": "Demo sequences",
+          "url": "https://github.com/ReconWorldLab/handquery#built-in-demo-sequences--interactive-3d-viewer-viser"
         }
-      ]
+      ],
+      "softwareStatus": "Apache-2.0 implementation and real multi-view examples are publicly available. Fitting requires separately licensed MANO assets.",
+      "modelStatus": "Ungated Apache-2.0 handquery_vitb.pt is listed on Hugging Face.",
+      "dataStatus": "Two small four-camera example sequences are in the author code repository: Rubik’s cube and pen spinning."
     },
     "touchatlas": {
       "status": "unknown",
@@ -19686,9 +19751,9 @@
       "dataStatus": "Public, ungated CC BY 4.0 data release. Dataset card lists 11 walks, 21 phone recordings and downloadable archives."
     },
     "map2slam": {
-      "status": "unknown",
+      "status": "partial",
       "availability": "Research method / tool",
-      "verified": "2026-12-01",
+      "verified": "2026-12-04",
       "evidence": [
         {
           "label": "Primary paper",
@@ -19699,11 +19764,20 @@
           "url": "https://robbyant-research.github.io/Map2SLAM/"
         },
         {
-          "label": "Code (forthcoming)",
+          "label": "Code (Apache-2.0 core)",
           "url": "https://github.com/robbyant-research/Map2SLAM"
+        },
+        {
+          "label": "Weights (LingBot-Map base)",
+          "url": "https://huggingface.co/robbyant/lingbot-map"
+        },
+        {
+          "label": "Implementation details",
+          "url": "https://github.com/robbyant-research/Map2SLAM#installation"
         }
       ],
-      "softwareStatus": "Official repository currently contains only documentation and states code is forthcoming."
+      "softwareStatus": "Actual project core, CLI, GTSAM bindings, evaluation and visualization are now available. Original contributions are Apache-2.0; SALAD-derived and visibility-filter components retain separate terms.",
+      "modelStatus": "The default release reuses and downloads the LingBot-Map base checkpoint; terms are independent from the wrapper."
     },
     "slam-dunk": {
       "status": "open",
@@ -20092,14 +20166,22 @@
     "hari4d": {
       "status": "unknown",
       "availability": "Research method / tool",
-      "verified": "2026-12-01",
+      "verified": "2026-12-04",
       "evidence": [
         {
           "label": "Primary paper",
           "url": "https://arxiv.org/html/2611.32932v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://virtualhumans.mpi-inf.mpg.de/hari4d/"
+        },
+        {
+          "label": "Release tracker (code pending)",
+          "url": "https://github.com/xiexh20/HARI4D"
         }
       ],
-      "softwareStatus": "The paper announces code and pretrained models; downloads were not verified."
+      "softwareStatus": "The official HARI4D repository contains a README, license and gitignore. Inference, evaluation and training remain unchecked."
     },
     "gravhmr": {
       "status": "unknown",
@@ -20166,6 +20248,544 @@
       "softwareStatus": "Public code, examples, documentation and synthetic tests; third-party terms retained.",
       "modelStatus": "Official release excludes trained weights.",
       "dataStatus": "Official release excludes in-house demonstrations, task lists and data statistics."
+    },
+    "slam3r-v2": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.05911v1"
+        },
+        {
+          "label": "Code tracker (README only)",
+          "url": "https://github.com/PKU-VCL-3DV/SLAM3R-V2"
+        }
+      ],
+      "softwareStatus": "The official repository contains a README only. An implementation and weights were not available in that repository."
+    },
+    "cr-gs-slam": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.06255v1"
+        }
+      ]
+    },
+    "vistream": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.04142v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://rcl-robotics.github.io/VIStream/"
+        }
+      ],
+      "softwareStatus": "Author paper announces code; the project shows method details, results and videos."
+    },
+    "lop3r": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.04356v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://cvlab-kaist.github.io/LoP3R/"
+        },
+        {
+          "label": "Code tracker (source forthcoming)",
+          "url": "https://github.com/cvlab-kaist/LoP3R"
+        }
+      ],
+      "softwareStatus": "The official repository currently contains README and image assets. The project lists demo as forthcoming."
+    },
+    "wildflow": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.03881v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://knt0613pow.github.io/WildFlow/"
+        }
+      ]
+    },
+    "gyroviba": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.03749v1"
+        }
+      ]
+    },
+    "kv-slam": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.00050v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://booksource1.github.io/kv-slam/"
+        }
+      ]
+    },
+    "stable3r": {
+      "status": "partial",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.41722v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://venite-xjc.github.io/Stable3R-page/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/venite-xjc/Stable3R"
+        },
+        {
+          "label": "Weights",
+          "url": "https://huggingface.co/venite/Stable3R"
+        }
+      ],
+      "softwareStatus": "Public inference CLI, optional CUDA kernels and benchmark runners; see component terms.",
+      "modelStatus": "Ungated Hugging Face repository includes pytorch_model.bin and model config; check component terms."
+    },
+    "vggt-long-pp": {
+      "status": "partial",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.41137v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://ruixu15.github.io/vggt-long-plus-plus/"
+        },
+        {
+          "label": "Code (research terms)",
+          "url": "https://github.com/ruixu15/vggt-long-plus-plus"
+        }
+      ],
+      "softwareStatus": "Public project runners and evaluation tools. The source uses the VGGT License and inherits separate third-party component terms.",
+      "modelStatus": "Uses separately downloaded π³ and SALAD weights."
+    },
+    "pvgt": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.03790v1"
+        },
+        {
+          "label": "Release tracker (source and weights pending)",
+          "url": "https://github.com/YijingGuo-June/PVGT"
+        }
+      ],
+      "softwareStatus": "The release tracker currently contains README and media assets only.",
+      "modelStatus": "The checklist marks pretrained weights as pending."
+    },
+    "keyloc": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.05821v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://wenlyver.github.io/keyloc-reloc/"
+        }
+      ]
+    },
+    "eipnet": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.38076v1"
+        }
+      ]
+    },
+    "memo3r": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.04706v1"
+        }
+      ]
+    },
+    "tachinpose-vet": {
+      "status": "partial",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.04906v1"
+        },
+        {
+          "label": "Data (inferred poses, CC BY-NC 4.0)",
+          "url": "https://huggingface.co/datasets/Tachin-TachinTech/TachinGlove_Pro-E"
+        }
+      ],
+      "softwareStatus": "The author project page says coming soon. No implementation or weights were verified.",
+      "dataStatus": "Ungated TachinGlove_Pro-E release includes LeRobot and other packages under CC BY-NC 4.0. These contain inferred pose labels, separate from the paper’s 161 synchronized MoCap-supervised sessions."
+    },
+    "catch-hoi": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.40662v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://dinnno.github.io/catch/"
+        }
+      ]
+    },
+    "s3al": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.38666v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://research.beingbeyond.com/s3al"
+        }
+      ],
+      "dataStatus": "The paper reports over one million annotated in-the-wild frames for training; a separate public corpus download was not verified."
+    },
+    "egoart": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.04728v1"
+        }
+      ]
+    },
+    "dexhoi": {
+      "status": "partial",
+      "availability": "Research dataset",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.39826v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://dexhoi27.github.io/"
+        },
+        {
+          "label": "Data (gated, CC BY-NC 4.0)",
+          "url": "https://huggingface.co/datasets/Leiyao-Cui/DexHOI"
+        },
+        {
+          "label": "Data files",
+          "url": "https://huggingface.co/datasets/Leiyao-Cui/DexHOI/tree/main"
+        }
+      ],
+      "dataStatus": "Hugging Face lists gated downloadable dataset payloads, objects and processing code under CC BY-NC 4.0. The MHR and other third-party assets have separate terms."
+    },
+    "evegoimu": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.06320v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://wataru823.github.io/EvEgoIMU/"
+        }
+      ],
+      "softwareStatus": "The official project labels code as coming soon.",
+      "dataStatus": "Paper introduces EIHP-FastMotion and EIHP-Visibility; the official project labels downloads as coming soon."
+    },
+    "egom3": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.38950v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://shigurex.github.io/egom3/"
+        }
+      ],
+      "softwareStatus": "The project labels code release as forthcoming."
+    },
+    "hit-inertial": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.36562v1"
+        }
+      ]
+    },
+    "toccata": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.06199v1"
+        }
+      ]
+    },
+    "dexify": {
+      "status": "partial",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.41056v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://sanbens.github.io/dexify/"
+        },
+        {
+          "label": "Data (mixed source licenses)",
+          "url": "https://huggingface.co/datasets/sanbens/Dexify"
+        },
+        {
+          "label": "Repository (website only)",
+          "url": "https://github.com/sanbens/dexify"
+        }
+      ],
+      "softwareStatus": "The author-linked repository contains website assets and README. Training and inference code were not verified.",
+      "dataStatus": "Ungated multi-source data archives list original terms by collection. They include objects, hand-object targets and generated trajectories."
+    },
+    "dexfaith": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.01407v1"
+        }
+      ]
+    },
+    "dexmimicanything": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.39288v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://dexmimicanything.github.io/"
+        }
+      ],
+      "dataStatus": "The author page reports 40.1 hours, with the dataset release listed as forthcoming."
+    },
+    "egomip": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.40708v1"
+        }
+      ]
+    },
+    "gigaworld-policy-06": {
+      "status": "partial",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.40739v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://open-gigaai.github.io/giga-world-policy/"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/open-gigaai/giga-world-policy"
+        }
+      ],
+      "softwareStatus": "The public source includes policy training, inference and evaluation code for version 0.6.",
+      "modelStatus": "The official README marks pretrained 0.6 weights as coming soon."
+    },
+    "crest": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.05789v1"
+        }
+      ]
+    },
+    "roboline": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.06297v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://research.nvidia.com/labs/amri/projects/RoboLINE/"
+        }
+      ]
+    },
+    "egoweargen": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.05088v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://egoweargen.github.io/"
+        }
+      ]
+    },
+    "emr-retarget": {
+      "status": "partial",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.03948v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://rcl-robotics.github.io/emr-project/"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/Beat-in-our-hearts/EMR"
+        },
+        {
+          "label": "Data (demo samples)",
+          "url": "https://huggingface.co/datasets/seu-zuxing/EMR-Demo"
+        }
+      ],
+      "softwareStatus": "Public Apache-2.0 retargeting, evaluation and benchmark tools for locomotion, hands and human-object interaction.",
+      "dataStatus": "Ungated example NPZ files. Source datasets, SMPL-X and MANO are separately licensed and not bundled."
+    },
+    "redext": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.02194v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://aim-uofa.github.io/ReDexT/"
+        },
+        {
+          "label": "Code tracker (implementation pending)",
+          "url": "https://github.com/aim-uofa/ReDexT"
+        }
+      ],
+      "softwareStatus": "GitHub currently contains README and gitignore. The authors say that implementation is being prepared."
+    },
+    "haptwin": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.41593v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://tt-232.github.io/HapTwin/"
+        }
+      ]
+    },
+    "retrace-ego": {
+      "status": "unknown",
+      "availability": "Research method / tool",
+      "verified": "2026-12-04",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.40471v1"
+        }
+      ]
     }
   }
 }
