@@ -19164,6 +19164,291 @@
         }
       ],
       "verified": "2026-12-04"
+    },
+    "mt-hoi": {
+      "name": "MT-HOI",
+      "reportedScale": {
+        "hours": 100,
+        "frames": "43M frames",
+        "episodes": 1800,
+        "tasks": 454,
+        "objects": 219
+      },
+      "publicScale": {
+        "scope": "announcement and project page only"
+      },
+      "access": "Access pending",
+      "accessNote": "Dataset hosting link not yet listed on project website.",
+      "formats": [
+        "Video",
+        "Mocap",
+        "Tactile"
+      ],
+      "observations": "Synchronized egocentric RGB, bimanual tactile sensors and optical mocap.",
+      "labels": "Frame-level hand-object contact labels, 3D hand meshes and object 6-DoF poses.",
+      "bodyCoverage": "Hands and objects",
+      "annotationEvidence": "See primary paper.",
+      "limitations": "See primary paper for sensor/split constraints.",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.07365v1#S1.F1"
+        },
+        {
+          "label": "Project",
+          "url": "https://gdwang08.github.io/mt-hoi/"
+        }
+      ],
+      "verified": "2026-12-07",
+      "recordedSignals": [
+        "Vision",
+        "Tactile",
+        "State"
+      ],
+      "annotationType": "measured",
+      "dataRole": "egocentric",
+      "scaleType": "hours"
+    },
+    "ehle": {
+      "name": "Ego Hands' Last Exam",
+      "reportedScale": {
+        "clips": 3600,
+        "scope": "3,600 five-second stereo clips across 13 failure modes"
+      },
+      "publicScale": {
+        "clips": 3600,
+        "scope": "ropedia-ai/EHLE Hugging Face repo (18,018 files)"
+      },
+      "access": "Public download",
+      "accessNote": "Public dataset on Hugging Face (CC BY-NC 4.0); Apache-2.0 benchmark code.",
+      "formats": [
+        "Video",
+        "Annotations"
+      ],
+      "observations": "Synchronized stereo egocentric video clips.",
+      "labels": "Presence, hand ownership, laterality, continuity and human blind-study reviews.",
+      "bodyCoverage": "Hands",
+      "annotationEvidence": "See primary paper.",
+      "limitations": "See primary paper for sensor/split constraints.",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.05796v1#p2.fig1"
+        },
+        {
+          "label": "Project",
+          "url": "https://ropedia.github.io/EHLE/"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/Ropedia/EHLE"
+        },
+        {
+          "label": "Data (CC BY-NC 4.0)",
+          "url": "https://huggingface.co/datasets/ropedia-ai/EHLE"
+        }
+      ],
+      "verified": "2026-12-07",
+      "recordedSignals": [
+        "Vision",
+        "Stereo"
+      ],
+      "annotationType": "human",
+      "dataRole": "egocentric",
+      "scaleType": "clips"
+    },
+    "clay4d": {
+      "name": "Clay4D",
+      "reportedScale": {
+        "hours": 2.2,
+        "images": "2.5M images",
+        "sequences": 165
+      },
+      "publicScale": {
+        "scope": "release pending"
+      },
+      "access": "Release pending",
+      "accessNote": "No public dataset URL in arXiv v1.",
+      "formats": [
+        "Video",
+        "Mesh"
+      ],
+      "observations": "Calibrated multi-view exocentric and egocentric RGB videos at 20 Hz.",
+      "labels": "Fitted 4D SMPL-X body, triangulated hand meshes and time-varying parametric clay surfaces.",
+      "bodyCoverage": "Hands and whole body",
+      "annotationEvidence": "See primary paper.",
+      "limitations": "See primary paper for sensor/split constraints.",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.06274v1#S3.F2"
+        }
+      ],
+      "verified": "2026-12-07",
+      "recordedSignals": [
+        "Vision"
+      ],
+      "annotationType": "estimated",
+      "dataRole": "mixed",
+      "scaleType": "hours"
+    },
+    "palm-hand": {
+      "name": "PALM",
+      "reportedScale": {
+        "scope": "multi-camera 77-camera studio capture across diverse subjects"
+      },
+      "publicScale": {
+        "scope": "not publicly released"
+      },
+      "access": "Restricted / unreleased",
+      "accessNote": "Public download URL not linked at review.",
+      "formats": [
+        "Video",
+        "Mesh"
+      ],
+      "observations": "Calibrated 77-camera multi-view studio RGB captures.",
+      "labels": "Articulated high-resolution 3D hand scans and pose fits.",
+      "bodyCoverage": "Hands",
+      "annotationEvidence": "See primary paper.",
+      "limitations": "See primary paper for sensor/split constraints.",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2511.05403v1#S3.F2"
+        }
+      ],
+      "verified": "2026-12-07",
+      "recordedSignals": [
+        "Vision"
+      ],
+      "annotationType": "measured",
+      "dataRole": "reference",
+      "scaleType": "sequences"
+    },
+    "dytact": {
+      "name": "DyTact",
+      "reportedScale": {
+        "scope": "multi-view dynamic hand-object manipulation sequences"
+      },
+      "publicScale": {
+        "scope": "release pending"
+      },
+      "access": "Release pending",
+      "accessNote": "Project site published; dataset download pending in tracker.",
+      "formats": [
+        "Video",
+        "Mesh"
+      ],
+      "observations": "Calibrated multi-view RGB captures of dynamic manipulation.",
+      "labels": "Deforming soft-tissue hand meshes, object geometry and dynamic contact maps.",
+      "bodyCoverage": "Hands and objects",
+      "annotationEvidence": "See primary paper.",
+      "limitations": "See primary paper for sensor/split constraints.",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2506.03103v1#S0.F1"
+        },
+        {
+          "label": "Project",
+          "url": "https://ivl.cs.brown.edu/research/dytact"
+        },
+        {
+          "label": "Code tracker (README only)",
+          "url": "https://github.com/oliver-cong02/DyTact"
+        }
+      ],
+      "verified": "2026-12-07",
+      "recordedSignals": [
+        "Vision"
+      ],
+      "annotationType": "estimated",
+      "dataRole": "reference",
+      "scaleType": "sequences"
+    },
+    "core4d": {
+      "name": "CORE4D",
+      "reportedScale": {
+        "scope": "multi-view synchronized collaborative 4D interaction sequences"
+      },
+      "publicScale": {
+        "scope": "CORE4D-Real V1 and V2 hosted on Hugging Face"
+      },
+      "access": "Public download",
+      "accessNote": "Public dataset hosted on Hugging Face.",
+      "formats": [
+        "Video",
+        "Depth",
+        "Mesh"
+      ],
+      "observations": "Calibrated multi-view RGB-D and mocap.",
+      "labels": "Synchronized SMPL-X bodies, articulated hands and 6-DoF object poses.",
+      "bodyCoverage": "Whole body and hands",
+      "annotationEvidence": "See primary paper.",
+      "limitations": "See primary paper for sensor/split constraints.",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2406.19353v1#S3.F1"
+        },
+        {
+          "label": "Project",
+          "url": "https://core4d.github.io/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/leolyliu/CORE4D-Instructions"
+        },
+        {
+          "label": "Data",
+          "url": "https://huggingface.co/datasets/leolyliu/CORE4D"
+        }
+      ],
+      "verified": "2026-12-07",
+      "recordedSignals": [
+        "Vision",
+        "Depth"
+      ],
+      "annotationType": "measured",
+      "dataRole": "reference",
+      "scaleType": "sequences"
+    },
+    "reinterhand": {
+      "name": "A Dataset of Relighted 3D Interacting Hands",
+      "reportedScale": {
+        "scope": "Mugsy dome multi-view two-hand sequences across diverse subjects"
+      },
+      "publicScale": {
+        "scope": "public download links on mks0601.github.io/ReInterHand"
+      },
+      "access": "Public download",
+      "accessNote": "Available via Google Drive and InterWild download scripts.",
+      "formats": [
+        "Images",
+        "Annotations"
+      ],
+      "observations": "Multi-view Mugsy dome and synthesized egocentric view renders under diverse illumination.",
+      "labels": "3D interacting hand keypoints and MANO parameters.",
+      "bodyCoverage": "Bimanual",
+      "annotationEvidence": "See primary paper.",
+      "limitations": "See primary paper for sensor/split constraints.",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2310.17768v1#S1.F1"
+        },
+        {
+          "label": "Project",
+          "url": "https://mks0601.github.io/ReInterHand/"
+        }
+      ],
+      "verified": "2026-12-07",
+      "recordedSignals": [
+        "Vision"
+      ],
+      "annotationType": "measured",
+      "dataRole": "mixed",
+      "scaleType": "sequences"
     }
   }
 }

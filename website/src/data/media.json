@@ -18092,5 +18092,1317 @@
     "imagePage": "https://arxiv.org/html/2611.40471v1#S3.F2",
     "imageAlt": "Egocentric frame clustering and revisit-aware route reasoning benchmark construction",
     "imageType": "Published author figure"
+  },
+  {
+    "id": "stier",
+    "name": "STIER",
+    "summary": "Recovers metrically accurate, identity-consistent 4D egocentric hands via stereo-anchored geometric constraints.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/stier-cover-20261207.webp",
+    "credit": "STIER authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.07222v1/figure1.png",
+    "imagePage": "https://arxiv.org/html/2612.07222v1#S0.F1",
+    "imageAlt": "Figure 1 : STIER reconstructs identity-consistent metric hand motion from stereo egocentric videos. Comparisons with WiLoR [ 1 ] (Baseline) illustrate wearer-hand selection among other people (a) and improved metric plac",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "fresh",
+    "name": "FReSH",
+    "summary": "Jointly reconstructs 4D articulated hands and scene point geometry from uncalibrated sparse multi-view videos in a single feed-forward pass.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/fresh-cover-20261207.webp",
+    "credit": "FReSH authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.36957v1/pipeline.png",
+    "imagePage": "https://arxiv.org/html/2611.36957v1#S1.F2",
+    "imageAlt": "Figure 2 : Pipeline of FReSH. (a) Joint hand–scene reconstruction from uncalibrated views. (b) Causal token updates at ① and world registration extend the model to video.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "alignhand",
+    "name": "AlignHand",
+    "summary": "Fuses and aligns predictions from a frozen monocular hand prior across calibrated multi-view images into consistent 3D hand meshes.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/alignhand-cover-20261207.webp",
+    "credit": "AlignHand authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.28979v1/AlignHand_overview.png",
+    "imagePage": "https://arxiv.org/html/2611.28979v1#S2.F2",
+    "imageAlt": "Figure 2 : Aligning and enhancing the outputs of one frozen monocular prior. Observation refinement corrects 2D joints and estimates view support, metric alignment fits each decoded mesh to the weighted triangulated skel",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "interband-emg",
+    "name": "InterBand-EMG",
+    "summary": "Learns cross-device wearable surface-EMG representations for generalizable continuous 3D hand pose estimation across heterogeneous armbands.",
+    "signals": [
+      "EMG"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/interband-emg-cover-20261207.webp",
+    "credit": "InterBand-EMG authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.27289v1/figures/figure_1.png",
+    "imagePage": "https://arxiv.org/html/2611.27289v1#S1.F1",
+    "imageAlt": "Figure 1 : Reconstruction strategies for band-specific EMG tokenization. z L z_{L} , z M z_{M} , and z H z_{H} denote quantized features from the low-, mid-, and high-frequency bands, respectively. (a) Independent recons",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "dof-query",
+    "name": "DoF-Query Transformer for Adaptive Fusion of Egocentric Vision and Forearm HD-sEMG in Continuous Hand Kinematics",
+    "summary": "Adaptively fuses egocentric visual features with high-density forearm sEMG via DoF-specific queries to recover continuous hand kinematics under occlusion.",
+    "signals": [
+      "Vision",
+      "EMG"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/dof-query-cover-20261207.webp",
+    "credit": "DoF-Query Transformer for Adaptive Fusion of Egocentric Vision and Forearm HD-sEMG in Continuous Hand Kinematics authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/pdf/2611.20196",
+    "imagePage": "https://arxiv.org/abs/2611.20196",
+    "imageAlt": "DoF-Query Transformer fusing egocentric vision and forearm HD-sEMG for continuous hand kinematics",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "silhand",
+    "name": "Hand in Silhouette",
+    "summary": "Bridges synthetic-to-real domain gaps in multi-view 3D hand mesh reconstruction by aligning multi-view binary silhouette masks.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/silhand-cover-20261207.webp",
+    "credit": "Hand in Silhouette authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.16339v1/figure/teaser.png",
+    "imagePage": "https://arxiv.org/html/2611.16339v1#S1.F1",
+    "imageAlt": "Figure 1: Multi-view masks contain hand geometry cues.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "instanthand",
+    "name": "InstantHand",
+    "summary": "Predicts an animatable 3D Gaussian splatting hand avatar from a single RGB image in a feed-forward pass without per-identity optimization.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/instanthand-cover-20261207.webp",
+    "credit": "InstantHand authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.08330v1/Fig2_pipeline.png",
+    "imagePage": "https://arxiv.org/html/2611.08330v1#S2.F2",
+    "imageAlt": "Figure 2: Overview of InstantHand. A frozen DINOv3 encoder provides image features 𝐅 s \\mathbf{F}_{s} that serve as keys and values for a conditional transformer, whose query tokens are point-embedded MANO-surface anchor",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "fah",
+    "name": "Fast and Accurate Hand Estimation in Pixels, Interaction and World Space",
+    "summary": "Predicts 2D/3D hand joints and dense surface points directly in real time, fitting MANO/MHR-Hand meshes alongside optional part and contact labels.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/fah-cover-20261207.webp",
+    "credit": "Fast and Accurate Hand Estimation in Pixels, Interaction and World Space authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.07711v1/figures/teaser_outputs_v5.jpg",
+    "imagePage": "https://arxiv.org/html/2611.07711v1#S0.F1",
+    "imageAlt": "Figure 1 : Five outputs of FAH-H (FAH with ViT-H backbone) on ten scenes. Left to right: 2D keypoints, visible dense points at predicted 2D locations, a MANO mesh fitted to the 3D points, optional part labels within the",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "handmvnet",
+    "name": "HandMvNet",
+    "summary": "Fuses multi-view visual features via lightweight joint-aligned cross-attention for real-time calibrated multi-view 3D hand pose estimation.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/handmvnet-cover-20261207.webp",
+    "credit": "HandMvNet authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2608.20093v1/pipelinev2.png",
+    "imagePage": "https://arxiv.org/html/2608.20093v1#S1.F2",
+    "imageAlt": "Figure 2: HandMvNet’ architecture consists of three stages: (a) Sampling joint-aligned features using predicted 2D joints from each image (b) Fusing multi-view sampled features, (c) Regressing 3D hand joints and vertices",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "mgdhand",
+    "name": "MGDHand",
+    "summary": "Distills visual/kinematic hand motion priors into a sparse-IMU temporal model for sequential 3D hand pose recovery.",
+    "signals": [
+      "IMU"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/mgdhand-cover-20261207.webp",
+    "credit": "MGDHand authors; third-party rights retained",
+    "imageSource": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_MGDHand_Multi-Granularity_Prior-to-Inertial_Distillation_Framework_for_Sequential_3D_Hand_Pose_CVPR_2026_paper.pdf",
+    "imagePage": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_MGDHand_Multi-Granularity_Prior-to-Inertial_Distillation_Framework_for_Sequential_3D_Hand_Pose_CVPR_2026_paper.html",
+    "imageAlt": "MGDHand sparse-IMU to 3D hand pose multi-granularity prior-to-inertial distillation overview",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "tokenhand",
+    "name": "TokenHand",
+    "summary": "Reformulates single-view 3D hand mesh recovery as discrete compositional sub-structure token classification followed by lightweight decoding.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/tokenhand-cover-20261207.webp",
+    "credit": "TokenHand authors; third-party rights retained",
+    "imageSource": "https://openaccess.thecvf.com/content/CVPR2026/papers/He_TokenHand_Discrete_Token_Representation_for_Efficient_Hand_Mesh_Reconstruction_CVPR_2026_paper.pdf",
+    "imagePage": "https://openaccess.thecvf.com/content/CVPR2026/html/He_TokenHand_Discrete_Token_Representation_for_Efficient_Hand_Mesh_Reconstruction_CVPR_2026_paper.html",
+    "imageAlt": "TokenHand discrete compositional token hand mesh reconstruction architecture",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "ust-hand",
+    "name": "UST-Hand",
+    "summary": "Estimates 3D hand pose from dynamic depth point clouds using uncertainty-aware self-supervised spatiotemporal interaction modeling.",
+    "signals": [
+      "Depth"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/ust-hand-cover-20261207.webp",
+    "credit": "UST-Hand authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2605.17742v1/final_figure/framework.png",
+    "imagePage": "https://arxiv.org/html/2605.17742v1#S2.F1",
+    "imageAlt": "Figure 1 : Overview of the UST-Hand framework. The reconstruction consists of two stages: (1) generating confidence-aware 2D features and sampling multi-view hypotheses via conditional normalizing flow (NF) to model unce",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "geohand",
+    "name": "GeoHand",
+    "summary": "Injects geometric foundation model priors into monocular 3D hand reconstruction to resolve depth ambiguity and occlusion.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/geohand-cover-20261207.webp",
+    "credit": "GeoHand authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2605.17354v1/GeoHand_framework_20260401.png",
+    "imagePage": "https://arxiv.org/html/2605.17354v1#S3.F2",
+    "imageAlt": "Figure 2: Overall pipeline of GeoHand. The network extracts parallel appearance tokens and prior geometry features (adapted via GeoAdapter). These are integrated using a gated cross-modal token fusion strategy. Finally,",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "egoforce",
+    "name": "EgoForce",
+    "summary": "Uses forearm geometric context in monocular egocentric cameras to recover accurate camera-space 3D hand pose and interaction cues.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/egoforce-cover-20261207.webp",
+    "credit": "EgoForce authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2605.12498v1/Teaser_V4.png",
+    "imagePage": "https://arxiv.org/html/2605.12498v1#S0.F1",
+    "imageAlt": "Figure 1. EgoForce reconstructs the absolute 3D pose and shape of the hands from the user’s viewpoint using a monocular RGB camera from Aria glasses (top left). With a unified framework, it supports diverse camera models",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "mass-hand",
+    "name": "MASS",
+    "summary": "Attaches deformable surface surfels aligned to mesh triangles for photo-realistic hand reconstruction and rendering from egocentric monocular video.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/mass-hand-cover-20261207.webp",
+    "credit": "MASS authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2604.08943v1/self_capture_cmyk.png",
+    "imagePage": "https://arxiv.org/html/2604.08943v1#S1.F1",
+    "imageAlt": "Figure 1: Hand reconstruction on real-world phone-shot videos. Extracted frames from two videos are shown in the first row. The second row images depict renderings of reconstructed hands.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "handx",
+    "name": "HandX",
+    "summary": "Scales generative autoregressive and diffusion modeling for two-hand motion and bimanual object-interaction synthesis.",
+    "signals": [
+      "Vision",
+      "Language"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/handx-cover-20261207.webp",
+    "credit": "HandX authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2603.28766v1/pipeline_v3.png",
+    "imagePage": "https://arxiv.org/html/2603.28766v1#S5.F2",
+    "imageAlt": "Figure 2 : Two benchmark models. ( a ) Diffusion model. Text embeddings for the left hand, right hand, and bimanual interaction are separately cross-attended with noisy motion embeddings, and then fused through residual",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "pad-hand",
+    "name": "PAD-Hand",
+    "summary": "Incorporates physics-consistent motion constraints inside diffusion denoising to recover plausible 3D hand sequences from monocular observations.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/pad-hand-cover-20261207.webp",
+    "credit": "PAD-Hand authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2603.26068v1/diffusion.png",
+    "imagePage": "https://arxiv.org/html/2603.26068v1#S2.F2",
+    "imageAlt": "Figure 2 : Overview of PAD-Hand. A sequence of images ℐ 1 : T \\mathcal{I}_{1:T} is passed through an image-based pose estimator to obtain per-frame pose θ 1 : T \\theta_{1:T} and the average shape β a ​ v ​ g \\beta_{avg}",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "hggt",
+    "name": "HGGT",
+    "summary": "Uses a Hand Geometry Grounding Transformer to handle both single-view and uncalibrated multi-view RGB images cleanly without known camera poses.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/hggt-cover-20261207.webp",
+    "credit": "HGGT authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2603.23997v1/images/pipeline_new.png",
+    "imagePage": "https://arxiv.org/html/2603.23997v1#S3.F2",
+    "imageAlt": "Figure 2 : The pipeline of HGGT. Given uncalibrated multi-view images, we first employ a VGGT Aggregator to extract image tokens and initial camera tokens. These are processed alongside learnable random hand tokens via a",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "fast-hamer",
+    "name": "Fast-HaMeR",
+    "summary": "Distills the HaMeR transformer into compact lightweight backbones for fast real-time monocular 3D hand mesh recovery.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/fast-hamer-cover-20261207.webp",
+    "credit": "Fast-HaMeR authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2603.16444v1/FastHaMeR/figures/teaser-imgs/original/image_020.jpg",
+    "imagePage": "https://arxiv.org/html/2603.16444v1#S1.F1",
+    "imageAlt": "fast-hamer official paper figure",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "sesahand",
+    "name": "SesaHand",
+    "summary": "Aligns semantic and structural priors through controllable generative modeling to improve monocular 3D hand mesh accuracy under occlusion.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/sesahand-cover-20261207.webp",
+    "credit": "SesaHand authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2603.00443v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2603.00443v1#S1.F1",
+    "imageAlt": "Figure 1: (a) We present a controllable hand image generation method that generates diverse hand images with semantic and structural alignment. (b) 3D hand reconstruction performance in the wild can be improved with bett",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "surgical-mv-hand",
+    "name": "A Multi-View Pipeline and Benchmark Dataset for 3D Hand Pose Estimation in Surgery",
+    "summary": "Presents a calibrated multi-camera pipeline and gloved surgical benchmark for 3D two-hand pose estimation under instrument occlusion.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/surgical-mv-hand-cover-20261207.webp",
+    "credit": "A Multi-View Pipeline and Benchmark Dataset for 3D Hand Pose Estimation in Surgery authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2601.15918v1/frame_00120_with_zooms_compressed.png",
+    "imagePage": "https://arxiv.org/html/2601.15918v1#S1.F1",
+    "imageAlt": "Figure 1 : Example showing the challenges of hand localization in surgical scenes caused by lighting conditions and the similar appearance of gloves and gowns. Left: RTMPose Jiang et al. (2023) fails to accurately locali",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "ego-exo-mobile-hand",
+    "name": "Ego-Exo 3D Hand Tracking in the Wild with a Mobile Multi-Camera Rig",
+    "summary": "Tracks 3D two-hand motion in the wild using a portable calibrated multi-camera wearable/exocentric rig.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/ego-exo-mobile-hand-cover-20261207.webp",
+    "credit": "Ego-Exo 3D Hand Tracking in the Wild with a Mobile Multi-Camera Rig authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2510.02601v1/figures/Figure_rig.png",
+    "imagePage": "https://arxiv.org/html/2510.02601v1#S1.F1",
+    "imageAlt": "Figure 1 : Our mobile multi-camera capture rig. Left: annotated hardware layout showing five OptiTrack motion capture cameras (red), two egocentric headset cameras (blue), and eight exocentric fisheye cameras mounted in",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "srhand",
+    "name": "SRHand",
+    "summary": "Jointly super-resolves blurry/low-res hand images and reconstructs explicit 3D hand meshes via view/pose-aware neural image representations.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/srhand-cover-20261207.webp",
+    "credit": "SRHand authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2509.21859v1/Teaser3.png",
+    "imagePage": "https://arxiv.org/html/2509.21859v1#S0.F1",
+    "imageAlt": "Figure 1 : From low-resolution multi-view RGB images, SRHand reconstructs highly detailed animatable hand avatars by super-resolving both images and 3D geometry.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "a2p-hand",
+    "name": "From 2D Alignment to 3D Plausibility",
+    "summary": "Decouples monocular interacting two-hand reconstruction into heterogeneous 2D structural alignment and penetration-free 3D diffusion.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/a2p-hand-cover-20261207.webp",
+    "credit": "From 2D Alignment to 3D Plausibility authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2503.17788v1/teaser3.png",
+    "imagePage": "https://arxiv.org/html/2503.17788v1#S1.F1",
+    "imageAlt": "Figure 1 : Two-hand recovery on InterHand2.6M (1st, 3rd rows), Re:InterHand (4th, 5th rows), and In-the-Wild (2nd, 6th rows).",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "simhand",
+    "name": "SiMHand",
+    "summary": "Mines similar hand poses across unlabelled RGB corpora (Hand100M) for scalable contrastive self-supervised 3D hand pose pretraining.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/simhand-cover-20261207.webp",
+    "credit": "SiMHand authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2502.15251v1/figure1_pipline.png",
+    "imagePage": "https://arxiv.org/html/2502.15251v1#S1.F1",
+    "imageAlt": "Figure 1: The pipeline of pre-training and fine-tuning. (Left) Previous pre-training methods ( e.g . , PeCLR ( Spurr et al., 2021 ) ) learn from positive pairs originating from the different augmentations and fine-tune t",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "interhandgs",
+    "name": "Learning Interaction-aware 3D Gaussian Splatting for One-shot Hand Avatars",
+    "summary": "Reconstructs an animatable, interaction-aware 3D Gaussian hand avatar from a single RGB image capturing fine self-contact deformation.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/interhandgs-cover-20261207.webp",
+    "credit": "Learning Interaction-aware 3D Gaussian Splatting for One-shot Hand Avatars authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2410.08840v1/banner.png",
+    "imagePage": "https://arxiv.org/html/2410.08840v1#S0.F1",
+    "imageAlt": "Figure 1: We present a novel interaction-aware Gaussian splatting framework that creates animatable interacting hand avatars from a single image. These high-fidelity avatars support various applications, such as editing,",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "poem-v2",
+    "name": "Multi-view Hand Reconstruction with a Point-Embedded Transformer",
+    "summary": "Embeds sparse 3D query points into multi-view feature aggregation via a transformer to reconstruct two-hand meshes across calibrated cameras.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/poem-v2-cover-20261207.webp",
+    "credit": "Multi-view Hand Reconstruction with a Point-Embedded Transformer authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2408.10581v1/model_architecture.png",
+    "imagePage": "https://arxiv.org/html/2408.10581v1#S3.F1",
+    "imageAlt": "Fig. 1: The architecture of POEM model. The first stage estimates the root position 𝐑 \\mathbf{R} and the second stage reconstructs the query points 𝐗 \\mathbf{X} .",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "handdagt",
+    "name": "HandDAGT",
+    "summary": "Applies denoising queries inside an adaptive graph transformer on 3D hand point clouds for accurate articulated joint estimation.",
+    "signals": [
+      "Depth"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/handdagt-cover-20261207.webp",
+    "credit": "HandDAGT authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2407.20542v1/concept.png",
+    "imagePage": "https://arxiv.org/html/2407.20542v1#S1.F1",
+    "imageAlt": "Figure 1 : Illustration of the HandDAGT concept. The model feeds 3D local patches cropped from input depth images and corresponding point clouds to the adaptive graph transformer for the keypoint coordinate estimation. T",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "fmhr",
+    "name": "Fine-Grained Multi-View Hand Reconstruction Using Inverse Rendering",
+    "summary": "Refines multi-view hand geometry beyond MANO via differentiable inverse rendering and shape-from-shading surface detail optimization.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/fmhr-cover-20261207.webp",
+    "credit": "Fine-Grained Multi-View Hand Reconstruction Using Inverse Rendering authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2407.05680v1/overall.png",
+    "imagePage": "https://arxiv.org/html/2407.05680v1#Sx1.F1",
+    "imageAlt": "Figure 1: Our proposed approach focuses on reconstructing hands from multi-view images, allowing for the generation of precise poses, geometry, and photo-realistic rendering.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "mlphand",
+    "name": "MLPHand",
+    "summary": "Replaces heavy transformers with structured lightweight MLPs across multi-view features for real-time calibrated multi-view hand mesh recovery.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/mlphand-cover-20261207.webp",
+    "credit": "MLPHand authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2406.16137v1/Overview_v2.png",
+    "imagePage": "https://arxiv.org/html/2406.16137v1#S2.F1",
+    "imageAlt": "Figure 1 : The Overview of MLPHand and its training strategy. MLPHand consists of: ( 𝐚 {\\bf a} ) multi-view hand skeleton estimator and ( 𝐛 {\\bf b} ) multi-view geometry feature fusion prediction module. ( 𝐜 {\\bf c} ) di",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "uhm",
+    "name": "Authentic Hand Avatar from a Phone Scan via Universal Hand Model",
+    "summary": "Constructs high-fidelity personalized relightable hand avatars from a short monocular phone scan using a universal non-rigid prior.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/uhm-cover-20261207.webp",
+    "credit": "Authentic Hand Avatar from a Phone Scan via Universal Hand Model authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2405.07933v1/effect_of_corr.png",
+    "imagePage": "https://arxiv.org/html/2405.07933v1#S3.F2",
+    "imageAlt": "Figure 2 : The effectiveness of the correctives.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "simplehand",
+    "name": "A Simple Baseline for Efficient Hand Mesh Reconstruction",
+    "summary": "Presents a simple, fast token-based baseline architecture for single-view 3D hand mesh estimation without heavy graph convolutions.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/simplehand-cover-20261207.webp",
+    "credit": "A Simple Baseline for Efficient Hand Mesh Reconstruction authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2403.01813v1/figures/token_generator.png",
+    "imagePage": "https://arxiv.org/html/2403.01813v1#S1.F2",
+    "imageAlt": "Figure 2 : An illustration demonstrates various designs of token generators. The grids colored in red represent the sampled points. a) Global feature; b) Grid sampling; c) Keypoint-guided sampling on the original feature",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "sima-hand",
+    "name": "SiMA-Hand",
+    "summary": "Adapts pretrained single-view hand mesh estimators to calibrated multi-view setups via view-consistent geometry adaptation.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/sima-hand-cover-20261207.webp",
+    "credit": "SiMA-Hand authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2402.01389v1/figures/teaser.png",
+    "imagePage": "https://arxiv.org/html/2402.01389v1#Sx1.F1",
+    "imageAlt": "Figure 1: Framework comparison between our SiMA-Hand and previous methods. We exploit non-occluded information from the multi-view reconstructor (MVR) and carefully adopt it to the single-view reconstructor (SVR) through",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "urhand",
+    "name": "URHand",
+    "summary": "Builds a universal relightable neural hand model across identities supporting physically plausible illumination under arbitrary environment maps.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/urhand-cover-20261207.webp",
+    "credit": "URHand authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2401.05334v1/framework-new.png",
+    "imagePage": "https://arxiv.org/html/2401.05334v1#S3.F2",
+    "imageAlt": "Figure 2 : Overview of URHand. Our model takes as input a mean texture 𝒯 {\\mathcal{T}} , hand pose θ \\theta , and a coarse mesh ℳ {\\mathcal{M}} for each identity. The physical branch (Sec. 4.1 ) focuses on geometry refin",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "ev2hands",
+    "name": "3D Pose Estimation of Two Interacting Hands from a Monocular Event Camera",
+    "summary": "Estimates 3D poses and shapes of two closely interacting hands at high temporal resolution solely from a monocular neuromorphic event camera.",
+    "signals": [
+      "Event"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/ev2hands-cover-20261207.webp",
+    "credit": "3D Pose Estimation of Two Interacting Hands from a Monocular Event Camera authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2312.14157v1/new_teaser-lite.png",
+    "imagePage": "https://arxiv.org/html/2312.14157v1#S1.F1",
+    "imageAlt": "Figure 1 : We propose Ev2Hands , the first method for the 3D reconstruction of two interacting hands from a single event camera. Our method operates on event clouds and outputs the shape, pose, and position of both hands",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "spectral-graphormer",
+    "name": "Spectral Graphormer",
+    "summary": "Combines multi-view camera geometry with spectral graph transformer refinement for calibrated egocentric multi-camera two-hand mesh reconstruction.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/spectral-graphormer-cover-20261207.webp",
+    "credit": "Spectral Graphormer authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2308.11015v1/teaser_new.png",
+    "imagePage": "https://arxiv.org/html/2308.11015v1#S1.F1",
+    "imageAlt": "Figure 1 : Our method jointly reconstructs high fidelity two-hand meshes from multi-view RGB image. The input images shown here are from our synthetic dataset, which contains challenging video sequences of two hands rend",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "fourierhandflow",
+    "name": "FourierHandFlow",
+    "summary": "Models continuous-time 4D articulated hand trajectories with neural Fourier query flows to enforce smooth temporal consistency.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/fourierhandflow-cover-20261207.webp",
+    "credit": "FourierHandFlow authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2307.08100v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2307.08100v1#S0.F1",
+    "imageAlt": "Figure 1: From monocular RGB sequence inputs, FourierHandFlow learns 4D hand shapes that are continuous in both space and time. It models temporal shape evolutions with query flows learned as a fixed number of coefficien",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "poem",
+    "name": "POEM",
+    "summary": "Projects 3D mesh query points directly into calibrated multi-view images to jointly reconstruct interacting hands across cameras.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/poem-cover-20261207.webp",
+    "credit": "POEM authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2304.04038v1/multi_cams_views.png",
+    "imagePage": "https://arxiv.org/html/2304.04038v1#S1.F1",
+    "imageAlt": "Figure 1 : Intersection area of N cameras’ frustum spaces. The gray dots represent the point cloud 𝐏 \\mathbf{P} aggregated from N frustums. Our method: POEM, standing for the point embedded multi-view stereo, focuses on",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "handnerf",
+    "name": "HandNeRF",
+    "summary": "Learns pose-driven deformable radiance fields for animatable photorealistic synthesis of closely interacting two hands from multi-view video.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/handnerf-cover-20261207.webp",
+    "credit": "HandNeRF authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2303.13825v1/pipeline.png",
+    "imagePage": "https://arxiv.org/html/2303.13825v1#S1.F2",
+    "imageAlt": "Figure 2 : Overview of HandNeRF. A straight observing ray is warped to a canonical space by the deformation field, depending on the different poses of two hands. Colors and densities of the two sets of samples are then p",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "interwild",
+    "name": "Bringing Inputs to Shared Domains for 3D Interacting Hands Recovery in the Wild",
+    "summary": "Reconciles studio-to-wild visual and geometric domain gaps to recover interacting two-hand 3D meshes from unconstrained monocular images.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/interwild-cover-20261207.webp",
+    "credit": "Bringing Inputs to Shared Domains for 3D Interacting Hands Recovery in the Wild authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2303.13652v1/motivation.png",
+    "imagePage": "https://arxiv.org/html/2303.13652v1#S0.F1",
+    "imageAlt": "Figure 1 : (a) Only a very small amount of 2D interacting hands are available in ITW datasets despite a relaxed threshold of intersection-over-union (IoU). We consider two hands are interacting if the IoU between the two",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "acr",
+    "name": "ACR",
+    "summary": "Uses attention collaboration across center and part-level features to handle arbitrary single-hand or tightly interacting two-hand configurations from monocular RGB.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/acr-cover-20261207.webp",
+    "credit": "ACR authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2303.05938v1/open_final.png",
+    "imagePage": "https://arxiv.org/html/2303.05938v1#S1.F1",
+    "imageAlt": "Figure 1 : Given a monocular RGB image, our method makes the first attempt to reconstruct hands under arbitrary scenarios by representation disentanglement and interaction mutual reasoning while the previous state-of-the",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "livehand",
+    "name": "LiveHand",
+    "summary": "Combines fast low-resolution neural NeRF rendering on MANO canonical meshes with 2D super-resolution for real-time photorealistic hand avatars.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/livehand-cover-20261207.webp",
+    "credit": "LiveHand authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2302.07672v1/figures/teaser.png",
+    "imagePage": "https://arxiv.org/html/2302.07672v1#S0.F1",
+    "imageAlt": "Figure 1. We present LiveHand, the first neural implicit approach for rendering articulated hands in real-time at unprecedented photorealism. (a) Our method captures pose-dependent effects such as hand shadows, popping v",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "relightablehands",
+    "name": "RelightableHands",
+    "summary": "Decouples diffuse, specular and subsurface light transport over articulated hand geometry for real-time relightable neural hand rendering.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/relightablehands-cover-20261207.webp",
+    "credit": "RelightableHands authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2302.04866v1/overview_teacher3.png",
+    "imagePage": "https://arxiv.org/html/2302.04866v1#S3.F2",
+    "imageAlt": "Figure 2 : Overview of the teacher model. Our texture decoder U-Net takes as input view and light directions in local primitive coordinates, and visibility at each voxel in the primitives. Input pose parameters are encod",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "hamuco",
+    "name": "HaMuCo",
+    "summary": "Trains calibrated and uncalibrated multi-view 3D hand estimators collaboratively without 3D labels via cross-view epipolar and camera consistency.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/hamuco-cover-20261207.webp",
+    "credit": "HaMuCo authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2302.00988v1/framework.png",
+    "imagePage": "https://arxiv.org/html/2302.00988v1#S3.F2",
+    "imageAlt": "Figure 2 : The left illustrates our whole pipeline (2 views for simplicity). The bottom right depicts our cross-view interaction networks (3 views for simplicity). The top right shows the single-view graph feature extrac",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "intaghand",
+    "name": "Interacting Attention Graph for Single Image Two-Hand Reconstruction",
+    "summary": "Models vertex-to-vertex intra-hand and inter-hand relationships with graph attention for single-image closely interacting two-hand reconstruction.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/intaghand-cover-20261207.webp",
+    "credit": "Interacting Attention Graph for Single Image Two-Hand Reconstruction authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2203.09364v1/pics/teaser_v2.png",
+    "imagePage": "https://arxiv.org/html/2203.09364v1#S1.F1",
+    "imageAlt": "Figure 1 : Illustration of our IntagHand for two-hand reconstruction. The top two rows are results on InterHand2.6M [ 25 ] dataset and the bottom two rows are results on in-the-wild images. Our method produces high quali",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "nimble-hand",
+    "name": "NIMBLE",
+    "summary": "Defines an anatomically realistic non-rigid hand model coupling internal bones, muscles and surface soft-tissue skin deformation.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/nimble-hand-cover-20261207.webp",
+    "credit": "NIMBLE authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2202.04533v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2202.04533v1#S0.F1",
+    "imageAlt": "Figure 1. We present NIMBLE, a non-rigid parametric hand model that includes bones and muscles, bringing 3D hand model to a new level of realism. By enforcing the inner bones and muscles to match anatomic and kinematic r",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "mobrecon",
+    "name": "MobRecon",
+    "summary": "Achieves lightweight real-time single-view 3D hand mesh reconstruction on mobile devices using map-based pose encoding and spiral graph decoding.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/mobrecon-cover-20261207.webp",
+    "credit": "MobRecon authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2112.02753v1/tradeoff.png",
+    "imagePage": "https://arxiv.org/html/2112.02753v1#S1.F1",
+    "imageAlt": "Figure 1: Accuracy vs. inference speed. The marker size is related to the model size. Besides, our tailored method can run at a fast speed on mobile CPUs.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "mesh-graphormer",
+    "name": "Mesh Graphormer",
+    "summary": "Fuses multi-head self-attention with graph convolution on template mesh vertices for accurate monocular hand and human mesh recovery.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/mesh-graphormer-cover-20261207.webp",
+    "credit": "Mesh Graphormer authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2104.00272v1/figures/fig1-v35.png",
+    "imagePage": "https://arxiv.org/html/2104.00272v1#S1.F1",
+    "imageAlt": "Figure 1: Summary. We study how to combine self-attentions and graph convolutions in a transformer for human mesh reconstruction. The proposed Graphormer outperforms existing graph convolution networks [ 5 , 19 ] and tra",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "contexthands",
+    "name": "ContextHands",
+    "summary": "Synthesizes and completes occluded or missing fine 3D hand motion conditioned on whole-body upper-limb kinematic context.",
+    "signals": [
+      "State"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/contexthands-cover-20261207.webp",
+    "credit": "ContextHands authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.34027v1/method_quality_20261117_v1.png",
+    "imagePage": "https://arxiv.org/html/2611.34027v1#S3.F2",
+    "imageAlt": "Figure 2 : Overview of ContextHands. From body motion and assigned text descriptions, the Hand Context Encoder produces contextual features U U shared within each hand. The Joint-Query Kinematic Encoder provides joint-sp",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "s2hand",
+    "name": "S2HAND",
+    "summary": "Investigates specialization strategies that boost fine hand pose accuracy inside whole-body human mesh models without degrading full-body accuracy.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/s2hand-cover-20261207.webp",
+    "credit": "S2HAND authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.10416v1/figures/fig_s2hand_system.png",
+    "imagePage": "https://arxiv.org/html/2611.10416v1#S3.F1",
+    "imageAlt": "Fig. 1: S2HAND system overview. S2HAND-MT duplicates the lightweight pose decoder and projection to route 40 adapted finger heatmaps into the frozen public output. S2HAND-Pose additionally fine-tunes Transformer blocks 3",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "fast-sam-3d-body",
+    "name": "Fast SAM 3D Body",
+    "summary": "Accelerates SAM 3D Body via architectural pruning and TensorRT engine conversion for real-time full-body and articulated hand mesh recovery.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/fast-sam-3d-body-cover-20261207.webp",
+    "credit": "Fast SAM 3D Body authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2603.15603v1/fast_sam_3d_body.png",
+    "imagePage": "https://arxiv.org/html/2603.15603v1#S3.F2",
+    "imageAlt": "Figure 2 : Overview of the Fast SAM 3D Body pipeline. A pose detector predicts 2D body keypoints from which body and hand coarse bboxes are derived simultaneously, enabling all crops to be encoded in a single batched bac",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "hand4whole-pp",
+    "name": "Enhancing Hands in 3D Whole-Body Pose Estimation with Conditional Hands Modulator",
+    "summary": "Conditions whole-body mesh recovery on a dedicated hands modulator to fuse fine wrist/finger predictions coherently with body estimation.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/hand4whole-pp-cover-20261207.webp",
+    "credit": "Enhancing Hands in 3D Whole-Body Pose Estimation with Conditional Hands Modulator authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2603.14726v1/intro_compare.png",
+    "imagePage": "https://arxiv.org/html/2603.14726v1#S1.F1",
+    "imageAlt": "Figure 1 : Comparison between (b) previous works and (c) the proposed Hand4Whole++. Hand pose estimators [ 29 , 30 ] recover each hand well but fail under interaction due to missing full-body context. Whole-body pose est",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "sam-3d-body",
+    "name": "SAM 3D Body",
+    "summary": "Foundation promptable encoder-decoder recovering full-body human and detailed MHR-Hand meshes jointly in challenging occlusion and viewpoint conditions.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/sam-3d-body-cover-20261207.webp",
+    "credit": "SAM 3D Body authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2602.15989v1/3db_arch_unified.png",
+    "imagePage": "https://arxiv.org/html/2602.15989v1#S2.F2",
+    "imageAlt": "Figure 2 : SAM 3D Body Model Architecture. We employ a promptable encoder–decoder architecture with a shared image encoder and separate decoders for body and hand pose estimation.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "hand3r",
+    "name": "Hand3R",
+    "summary": "Couples a pretrained hand estimator with a streaming 4D scene foundation model to jointly reconstruct dynamic hands and dense world scene geometry online.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/hand3r-cover-20261207.webp",
+    "credit": "Hand3R authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2602.03200v1/compare-figure2.png",
+    "imagePage": "https://arxiv.org/html/2602.03200v1#S1.F1",
+    "imageAlt": "Fig. 1: Hand3R vs Other hand methods. (a): Traditional methods recover isolated hand meshes in root-relative coordinates. (b): Recent global methods rely on complex, disjoint pipelines to lift hands into world space.(c)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "uni-hand-forecast",
+    "name": "Uni-Hand",
+    "summary": "Forecasts future 3D egocentric bimanual hand trajectories directly from past first-person RGB observations under camera ego-motion.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/uni-hand-forecast-cover-20261207.webp",
+    "credit": "Uni-Hand authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2511.12878v1/motivation.png",
+    "imagePage": "https://arxiv.org/html/2511.12878v1#S1.F1",
+    "imageAlt": "Fig. 1 : Uni-Hand is a universal hand motion forecasting framework which facilitates multi-dimensional and multi-target predictions with multi-modal input. It also enables multi-task affordances for downstream applicatio",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "hand4whole",
+    "name": "Accurate 3D Hand Pose Estimation for Whole-Body 3D Human Mesh Estimation",
+    "summary": "Introduces positional pose-guided rotational prediction so whole-body human mesh estimators retain crisp articulated 3D wrist and finger poses.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/hand4whole-cover-20261207.webp",
+    "credit": "Accurate 3D Hand Pose Estimation for Whole-Body 3D Human Mesh Estimation authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2011.11534v1/overall_pipeline.png",
+    "imagePage": "https://arxiv.org/html/2011.11534v1#S2.F2",
+    "imageAlt": "Figure 2 : The overall pipeline of Pose2Pose, which consists of PositionNet and RotationNet. The PositionNet predicts the 3D positional pose. Then, the positional pose-guided pooling extracts the joint-specific local and",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "frankmocap",
+    "name": "FrankMocap",
+    "summary": "Integrates fast modular body and hand regressors into unified real-time monocular SMPL-X motion capture.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/frankmocap-cover-20261207.webp",
+    "credit": "FrankMocap authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2008.08324v1/overview.png",
+    "imagePage": "https://arxiv.org/html/2008.08324v1#S1.F1",
+    "imageAlt": "Figure 1 : Overview of our pipeline for whole body motion capture. Given a single RGB image input, we apply our hand module and body module to estimate 3D hands and 3D body. Our integration module combines these outputs",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "toolposehand",
+    "name": "Tool Pose Estimation and Tracking Needs a Helping Hand",
+    "summary": "Conditions 6-DoF object/tool pose tracking on articulated hand masks and poses to resolve heavy hand occlusion during tool manipulation.",
+    "signals": [
+      "Vision",
+      "Depth"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/toolposehand-cover-20261207.webp",
+    "credit": "Tool Pose Estimation and Tracking Needs a Helping Hand authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.36594v1/model_architecture.png",
+    "imagePage": "https://arxiv.org/html/2611.36594v1#S0.F2",
+    "imageAlt": "Figure 2 : Mask-augmented refinement network architecture. Building on FoundationPose [ 32 ] , our refinement network encodes the rendered and observed RGB-D crops with frozen encoders. Hand and object masks are encoded",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "beyond-rigid-hands",
+    "name": "Beyond Rigid Hands",
+    "summary": "Refines rigid MANO hand-object reconstructions by modeling compliant soft-tissue palm and fingerpad deformation under contact.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/beyond-rigid-hands-cover-20261207.webp",
+    "credit": "Beyond Rigid Hands authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.31950v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2611.31950v1#S1.F1",
+    "imageAlt": "Figure 1 : Rigid hands misrepresent contact. The rigid annotation misses most of the thermally measured contact [ 2 ] , the pose refiner ContactOpt [ 7 ] adds false contact, and our lift covers more of the measurement wh",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "vaco",
+    "name": "VACO",
+    "summary": "Reconstructs dense MANO-vertex hand-object contact distributions from a single RGB image using vertex-aligned pixel feature decoding.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/vaco-cover-20261207.webp",
+    "credit": "VACO authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.17755v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2611.17755v1#S1.F1",
+    "imageAlt": "Figure 1: Dense hand contact paradigms. (a) Geometric proximity after reconstruction. (b) Shared-query direct prediction. (c) VACO samples image evidence at projected vertices.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "handf",
+    "name": "HaNDF",
+    "summary": "Models SE(3)-aware neural signed/unsigned distance fields conditioned on object geometry for physically plausible hand-object grasp estimation and refinement.",
+    "signals": [
+      "State"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/handf-cover-20261207.webp",
+    "credit": "HaNDF authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.08578v1/HaNDF_Teaser.png",
+    "imagePage": "https://arxiv.org/html/2611.08578v1#S0.F1",
+    "imageAlt": "Figure 1 : We introduce HaNDF , an object-conditioned generative hand prior. HaNDF is a geometric neural distance field representing the plausible hand configurations under interaction, and enables numerous tasks from de",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "host-4d",
+    "name": "High-Fidelity 4D Hand-Object Capture via Multi-View Spatiotemporal Tracking and Physics-Aware Gaussians",
+    "summary": "Reconstructs high-fidelity 4D articulating hands and manipulated objects jointly from calibrated multi-view RGB captures via physics-aware Gaussian splatting.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/host-4d-cover-20261207.webp",
+    "credit": "High-Fidelity 4D Hand-Object Capture via Multi-View Spatiotemporal Tracking and Physics-Aware Gaussians authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2606.15908v1/pipelinev5.png",
+    "imagePage": "https://arxiv.org/html/2606.15908v1#S3.F1",
+    "imageAlt": "Figure 1 : Overview of our framework. Our pipeline operates in two stages. First, the Hand Object Spatiotemporal Transformer (HOST) processes multi-view videos to robustly regress parametric hand/object poses, dense obje",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "touchmap-or",
+    "name": "TouchMap-OR",
+    "summary": "Tracks multi-view hands against reconstructed 3D environment meshes to log persistent 3D surface-touch event maps in multi-person settings.",
+    "signals": [
+      "Vision",
+      "Depth"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/touchmap-or-cover-20261207.webp",
+    "credit": "TouchMap-OR authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2605.17638v1/pipeline_hygiene.png",
+    "imagePage": "https://arxiv.org/html/2605.17638v1#S3.F2",
+    "imageAlt": "Figure 2 : Overview of the TouchMap-OR pipeline. Multi-view RGB-D cameras capture the operating room.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "clutch-hand",
+    "name": "CLUTCH",
+    "summary": "Leverages contextualized language representations for text-conditioned two-hand motion synthesis and reconstruction in the wild.",
+    "signals": [
+      "Vision",
+      "Language"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/clutch-hand-cover-20261207.webp",
+    "credit": "CLUTCH authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2602.17770v1/teaser_berna.png",
+    "imagePage": "https://arxiv.org/html/2602.17770v1#S1.F1",
+    "imageAlt": "Figure 1: CLUTCH is a novel LLM-based model that enables text-conditioned synthesis (left) and captioning of in-the-wild 3D hand motions (right).",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "hort",
+    "name": "HORT",
+    "summary": "Reconstructs 3D shapes and 6D poses of hand-held objects conditioned directly on estimated hand cues from a single RGB image using transformers.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/hort-cover-20261207.webp",
+    "credit": "HORT authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2503.21313v1/runtime.png",
+    "imagePage": "https://arxiv.org/html/2503.21313v1#S1.F1",
+    "imageAlt": "Figure 1 : Comparison of inference speed and reconstruction quality on the ObMan dataset. Methods based on implicit functions [ 35 , 91 , 13 , 14 ] take around 2 seconds to generate an object mesh and fail to obtain comp",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "unihope",
+    "name": "UniHOPE",
+    "summary": "Unifies hand-only and hand-object pose estimation in a single adaptive network regardless of whether an object is present or occluded.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/unihope-cover-20261207.webp",
+    "credit": "UniHOPE authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2503.13303v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2503.13303v1#S1.F1",
+    "imageAlt": "Figure 1 : Existing approaches (top) for 3D hand pose estimation are either Hand Pose Estimation (HPE), which predicts hand pose only, or Hand-Object Pose Estimation (HOPE), which assumes hand-held object. Our novel UniH",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "stereoho",
+    "name": "Stereo Hand-Object Reconstruction for Human-to-Robot Handover",
+    "summary": "Reconstructs metric 3D hands and unknown handheld objects from a calibrated stereo camera to enable collision-free human-to-robot object handovers.",
+    "signals": [
+      "Vision",
+      "Stereo"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/stereoho-cover-20261207.webp",
+    "credit": "Stereo Hand-Object Reconstruction for Human-to-Robot Handover authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2412.07487v1/setup3big.jpg",
+    "imagePage": "https://arxiv.org/html/2412.07487v1#S1.F1",
+    "imageAlt": "Fig. 1 : We reconstruct the hand-object pointcloud from stereo RGB input for human-to-robot handover. (1) A safe grasp is selected for the handover and the robot moves in to grasp the object. (2) The object is delivered",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "hmdo",
+    "name": "HMDO",
+    "summary": "Captures coupled 3D hand articulation and non-rigid deformable object surfaces simultaneously using markerless multi-view RGB-D cameras.",
+    "signals": [
+      "Vision",
+      "Depth"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/hmdo-cover-20261207.webp",
+    "credit": "HMDO authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2301.07652v1/illus/teaser.jpg",
+    "imagePage": "https://arxiv.org/html/2301.07652v1#fig1",
+    "imageAlt": "Figure 1: HMDO dataset . (a) 12 zodiacs as manipulated objects; (b) Data including multi-view synchronized images, 3D meshes and contact deformation maps.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "keypoint-transformer",
+    "name": "Keypoint Transformer",
+    "summary": "Resolves keypoint identity association ambiguities across self-occluding hands and held objects from a single RGB image using transformers.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/keypoint-transformer-cover-20261207.webp",
+    "credit": "Keypoint Transformer authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2104.14639v1/figures/teaser/mano_img_1.png",
+    "imagePage": "https://arxiv.org/html/2104.14639v1#S1.F1",
+    "imageAlt": "(a)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "touchhub",
+    "name": "TouchHub",
+    "summary": "Maps dense tactile readings between heterogeneous human tactile gloves and multiple dexterous robot hands through a shared 3D hand surface without policy retraining.",
+    "signals": [
+      "Tactile",
+      "State"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/touchhub-cover-20261207.webp",
+    "credit": "TouchHub authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.07347v1/fig1_teaser_v17.png",
+    "imagePage": "https://arxiv.org/abs/2612.07347",
+    "imageAlt": "TouchHub cross-sensor tactile retargeting from human gloves to dexterous robot hands",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "remain-ego",
+    "name": "REMAIN",
+    "summary": "Compresses streaming egocentric video history into bounded memory tokens to answer long-horizon temporal queries past transformer context windows.",
+    "signals": [
+      "Vision",
+      "Language"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/remain-ego-cover-20261207.webp",
+    "credit": "REMAIN authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.05562v1/architecture.png",
+    "imagePage": "https://arxiv.org/html/2612.05562v1#S3.F2",
+    "imageAlt": "Figure 2 : The streaming window and the long-term memory. (a) Cheap write. The stream runs from top to bottom. The window’s pruning rule picks six frames of each past clip, and the long-term memory stores them with the c",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "egonavflow",
+    "name": "EgoNavFlow",
+    "summary": "Predicts future indoor human wayfinding trajectories directly from monocular egocentric video observations using conditional flow matching.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/egonavflow-cover-20261207.webp",
+    "credit": "EgoNavFlow authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.07645v1/figures/teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.07645v1#S0.F1",
+    "imageAlt": "Figure 1 : Egocentric forecasting for wayfinding. (a) The Egocentric Indoor Wayfinding (EIW) Dataset comprises 16.5 hours of multimodal recordings across 12 wayfinding task types, spanning familiar-route navigation and s",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "autostagerl",
+    "name": "AutoStageRL",
+    "summary": "Decomposes long-horizon human videos via VLM stage planning into shaped multi-stage reinforcement learning rewards for cross-embodiment loco-manipulation.",
+    "signals": [
+      "Vision",
+      "Language"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/autostagerl-cover-20261207.webp",
+    "credit": "AutoStageRL authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.06980v1/figure2_preview.png",
+    "imagePage": "https://arxiv.org/html/2612.06980v1#S1.F2",
+    "imageAlt": "Fig. 2: AutoStageRL. Once per task, the VLM plans the stages from the video and the robot description; plans that break a structural check or the skill-continuity constraint are returned to it. For each stage, the VLM wr",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "gazewam",
+    "name": "GazeWAM",
+    "summary": "Post-trains a world-action video/trajectory model conditioned on eye gaze crops, head pose and wrist kinematics to jointly forecast future egocentric video, gaze and wrist actions.",
+    "signals": [
+      "Vision",
+      "Gaze",
+      "State"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/gazewam-cover-20261207.webp",
+    "credit": "GazeWAM authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.06653v1/method.png",
+    "imagePage": "https://arxiv.org/html/2612.06653v1#S2.F2",
+    "imageAlt": "Figure 2 : GazeWAM. The frozen Cosmos 3 reasoner reads one image-text prompt: a fixed caption, an image prefix, 13 gaze-centered image crops, and the intent question. The generator denoises future video latents and head",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "stereovit",
+    "name": "StereoViT",
+    "summary": "Adapts a shared ViT monocular geometric backbone with lightweight stereo cross-view attention for fast metric disparity and downstream robotic manipulation.",
+    "signals": [
+      "Vision",
+      "Stereo"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/stereovit-cover-20261207.webp",
+    "credit": "StereoViT authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.07985v1/pipeline.png",
+    "imagePage": "https://arxiv.org/html/2612.07985v1#S2.F2",
+    "imageAlt": "Figure 2 : Overview of StereoViT . A shared ViT encoder, initialized from Depth Anything V2 [ 119 ] , embeds each view. A transformer decoder relates the two views through window, shifted-window and global attention, pro",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "eventgs-slam",
+    "name": "EventGS-SLAM",
+    "summary": "Couples an event-image luminance reconstruction network with decoupled chrominance/luminance Gaussian mapping and multi-submap optimization for blurred or dim scenes.",
+    "signals": [
+      "Vision",
+      "Depth",
+      "Event"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/eventgs-slam-cover-20261207.webp",
+    "credit": "EventGS-SLAM authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.06921v1/image0/00_pipeline.png",
+    "imagePage": "https://arxiv.org/html/2612.06921v1#S3.F1",
+    "imageAlt": "Fig. 1: Overview of EventGS-SLAM, comprising camera tracking, Gaussian mapping, and global consistency optimization. An adapted event–image frontend provides shared luminance observations for tracking and mapping.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "liv3r",
+    "name": "LiV3R",
+    "summary": "Unifies cross-modal 3D registration across LiDAR scans, RGB images and depth maps in a feed-forward transformer.",
+    "signals": [
+      "Vision",
+      "LiDAR"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/liv3r-cover-20261207.webp",
+    "credit": "LiV3R authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.07129v1/overview.png",
+    "imagePage": "https://arxiv.org/html/2612.07129v1#S2.F2",
+    "imageAlt": "Fig. 2: Overview of the proposed architecture. Given N N inputs consisting of RGB images, LiDAR point clouds, and their corresponding optional geometric inputs, the model projects each modality into a shared latent space",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "robust3r",
+    "name": "Robust3R",
+    "summary": "Reconstructs 3D point maps and camera poses recurrently while remaining robust to missing, noisy or corrupted multimodal depth/RGB frames.",
+    "signals": [
+      "Vision",
+      "Depth"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/robust3r-cover-20261207.webp",
+    "credit": "Robust3R authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.06591v1/architecture.png",
+    "imagePage": "https://arxiv.org/html/2612.06591v1#Sx3.F1",
+    "imageAlt": "Figure 1: Overview of Robust3R. RGB or depth provides observation tokens to the recurrent decoder. After each of the first four decoder blocks, state-conditioned observation features refine geometric priors before zero-i",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "skip-calibration-dance",
+    "name": "Skip the Calibration Dance",
+    "summary": "Recovers targetless extrinsics across multi-camera and robot arm setups directly from routine uncalibrated motion without fiducial targets.",
+    "signals": [
+      "Vision",
+      "State"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/skip-calibration-dance-cover-20261207.webp",
+    "credit": "Skip the Calibration Dance authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.06050v1/fig_unitree_diagnostics.png",
+    "imagePage": "https://arxiv.org/html/2612.06050v1#S3.F2",
+    "imageAlt": "Figure 2: The humanoid sequence in Table II , illustrated with a Unitree G1+ model. Blue markers indicate the camera mounts. Dashed lines connect their centers at each observed pose. The ranks are from the synthetic pose",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "mt-hoi",
+    "name": "MT-HOI",
+    "summary": "Provides 100 hours and 43M time-aligned egocentric visual, bimanual tactile glove and optical motion-capture frames with frame-level contact annotations.",
+    "signals": [
+      "Vision",
+      "Tactile",
+      "State"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/mt-hoi-cover-20261207.webp",
+    "credit": "MT-HOI authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.07365v1/figures/mthoi_teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.07365v1#S1.F1",
+    "imageAlt": "Figure 1: MT-HOI. The benchmark comprises approximately 100 hours and 43 million frames across 1,800 episodes, 454 tasks, and 219 objects, with egocentric video, bimanual tactile and mocap data, and scanned object meshes",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "ehle",
+    "name": "Ego Hands' Last Exam",
+    "summary": "Stress-tests full egocentric hand estimation pipelines across 3,600 curated 5-second stereo clips covering 13 hard occlusion, motion blur and skin/glove conditions.",
+    "signals": [
+      "Vision",
+      "Stereo"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/ehle-cover-20261207.webp",
+    "credit": "Ego Hands' Last Exam authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.05796v1/figures/teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.05796v1#p2.fig1",
+    "imageAlt": "Figure 1: EHLE: a stress test for complete egocentric hand-annotation systems. 3,600 stereo clips. 13 hard conditions. Detection, ownership, side and continuity evaluated together.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "clay4d",
+    "name": "Clay4D",
+    "summary": "Captures multi-view exocentric and egocentric pottery shaping sequences with joint 4D SMPL-X body, MANO hands and time-varying deformable clay meshes.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/clay4d-cover-20261207.webp",
+    "credit": "Clay4D authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.06274v1/pipeline_flow2.png",
+    "imagePage": "https://arxiv.org/html/2612.06274v1#S3.F2",
+    "imageAlt": "Figure 2 : Overview of the Clay4D annotation pipeline. Given multi-view images { I t , c } \\{I_{t,c}\\} , we reconstruct the SMPL-X body and hands 𝚽 t \\boldsymbol{\\Phi}_{t} and the clay surface S t S_{t} in a shared metri",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "palm-hand",
+    "name": "PALM",
+    "summary": "Multi-camera high-resolution multi-subject hand capture dataset and baseline for personalized 3D neural hand prior learning.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/palm-hand-cover-20261207.webp",
+    "credit": "PALM authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2511.05403v1/1_figures/dataset_setup.jpg",
+    "imagePage": "https://arxiv.org/html/2511.05403v1#S3.F2",
+    "imageAlt": "Figure 2 : Capture setup . Our 3dMD setup with 7 7 RGB cameras.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "dytact",
+    "name": "DyTact",
+    "summary": "Markerless multi-view dynamic contact capture framework and manipulation dataset recovering detailed soft-skin contact deformation.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/dytact-cover-20261207.webp",
+    "credit": "DyTact authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2506.03103v1/teaser_new.png",
+    "imagePage": "https://arxiv.org/html/2506.03103v1#S0.F1",
+    "imageAlt": "Figure 1. DyTact is a markerless Dy namic con Tact capture method for complex hand-object manipulations. DyTact employs markerless contact capture (left) and uses a dynamic articulated representation based on 2D Gaussian",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "core4d",
+    "name": "CORE4D",
+    "summary": "Large-scale multi-view 4D dataset capturing two humans collaboratively rearranging 3D objects with synchronized SMPL-X bodies, hands and object meshes.",
+    "signals": [
+      "Vision",
+      "Depth"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/core4d-cover-20261207.webp",
+    "credit": "CORE4D authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2406.19353v1/pic/cap_sys_2.png",
+    "imagePage": "https://arxiv.org/html/2406.19353v1#S3.F1",
+    "imageAlt": "Figure 1: Data capturing system. (a) demonstrates the wearing of mocap suits and the positioning of the egocentric camera. (b) shows an object with four markers. (c) illustrates the data capturing system and camera views",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "reinterhand",
+    "name": "A Dataset of Relighted 3D Interacting Hands",
+    "summary": "Relights multi-view Mugsy dome captures of closely interacting two hands across diverse HDR illumination maps with accurate 3D MANO annotations.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-07",
+    "image": "images/catalog/reinterhand-cover-20261207.webp",
+    "credit": "A Dataset of Relighted 3D Interacting Hands authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2310.17768v1/dataset_image_compare.png",
+    "imagePage": "https://arxiv.org/html/2310.17768v1#S1.F1",
+    "imageAlt": "Figure 1: Comparison of datasets from existing data capture approaches ((a), (b), and (c)) and our new Re:InterHand dataset ((d)). ITW represents in-the-wild environments.",
+    "imageType": "Published author figure"
   }
 ]

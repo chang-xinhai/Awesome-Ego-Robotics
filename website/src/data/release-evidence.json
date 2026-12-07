@@ -20164,9 +20164,9 @@
       "softwareStatus": "Official project offers author demonstrations; public implementation was not verified."
     },
     "hari4d": {
-      "status": "unknown",
-      "availability": "Research method / tool",
-      "verified": "2026-12-04",
+      "status": "partial",
+      "availability": "Research source and checkpoint",
+      "verified": "2026-12-07",
       "evidence": [
         {
           "label": "Primary paper",
@@ -20177,11 +20177,16 @@
           "url": "https://virtualhumans.mpi-inf.mpg.de/hari4d/"
         },
         {
-          "label": "Release tracker (code pending)",
+          "label": "Official code",
           "url": "https://github.com/xiexh20/HARI4D"
+        },
+        {
+          "label": "Weights",
+          "url": "https://huggingface.co/simonkim117/HARI4D"
         }
       ],
-      "softwareStatus": "The official HARI4D repository contains a README, license and gitignore. Inference, evaluation and training remain unchecked."
+      "softwareStatus": "Official repository xiexh20/HARI4D provides demo.py, render.py, hari4d package and install.sh (Dec 4-5, 2026); training and benchmark eval scripts remain TODO.",
+      "modelStatus": "Released pretrained checkpoints hosted at simonkim117/HARI4D on Hugging Face."
     },
     "gravhmr": {
       "status": "unknown",
@@ -20250,20 +20255,29 @@
       "dataStatus": "Official release excludes in-house demonstrations, task lists and data statistics."
     },
     "slam3r-v2": {
-      "status": "unknown",
-      "availability": "Research method / tool",
-      "verified": "2026-12-04",
+      "status": "partial",
+      "availability": "Research source and checkpoint",
+      "verified": "2026-12-07",
       "evidence": [
         {
           "label": "Primary paper",
           "url": "https://arxiv.org/html/2612.05911v1"
         },
         {
-          "label": "Code tracker (README only)",
+          "label": "Official code",
           "url": "https://github.com/PKU-VCL-3DV/SLAM3R-V2"
+        },
+        {
+          "label": "Weights",
+          "url": "https://huggingface.co/SLAM3R/SLAM3R-V2"
+        },
+        {
+          "label": "Demo sequences",
+          "url": "https://huggingface.co/datasets/SLAM3R/SLAM3R-V2_Demo"
         }
       ],
-      "softwareStatus": "The official repository contains a README only. An implementation and weights were not available in that repository."
+      "softwareStatus": "Official repository PKU-VCL-3DV/SLAM3R-V2 provides infer.py, slam3r package, configs and visualization scripts (Dec 6, 2026); training/evaluation scripts remain TODO.",
+      "modelStatus": "Public checkpoints slam3r_v2_da3.pth and slam3r_v2_omega.pth released on Hugging Face."
     },
     "cr-gs-slam": {
       "status": "unknown",
@@ -20784,6 +20798,1410 @@
         {
           "label": "Primary paper",
           "url": "https://arxiv.org/html/2611.40471v1"
+        }
+      ]
+    },
+    "stier": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "No public code or checkpoints linked at review.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.07222v1#S0.F1"
+        },
+        {
+          "label": "Project",
+          "url": "https://stier-ego.github.io/"
+        }
+      ]
+    },
+    "fresh": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Project page live; public source code not released at review.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.36957v1#S1.F2"
+        },
+        {
+          "label": "Project",
+          "url": "https://lym29.github.io/FReSH/"
+        }
+      ]
+    },
+    "alignhand": {
+      "status": "open",
+      "availability": "Public source under MIT",
+      "softwareStatus": "MIT-licensed repository ada-zy2425/AlignHand includes configs, src, scripts and pyproject.toml.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.28979v1#S2.F2"
+        },
+        {
+          "label": "Project",
+          "url": "https://ada-zy2425.github.io/AlignHand/"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/ada-zy2425/AlignHand"
+        }
+      ]
+    },
+    "interband-emg": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Paper-only release at review.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.27289v1#S1.F1"
+        }
+      ]
+    },
+    "dof-query": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Paper-only release at review.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.20196"
+        }
+      ]
+    },
+    "silhand": {
+      "status": "partial",
+      "availability": "Public code and dataset",
+      "softwareStatus": "Official repository leiyaocui/silhand provides infer.py, model and config without explicit license file.",
+      "dataStatus": "Dataset published at Leiyao-Cui/SilHand on Hugging Face (133 files).",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.16339v1#S1.F1"
+        },
+        {
+          "label": "Project",
+          "url": "https://silhand26.github.io/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/leiyaocui/silhand"
+        },
+        {
+          "label": "Data",
+          "url": "https://huggingface.co/datasets/Leiyao-Cui/SilHand"
+        }
+      ]
+    },
+    "instanthand": {
+      "status": "open",
+      "availability": "Public source under Apache-2.0",
+      "softwareStatus": "Apache-2.0 repository coolho1129/InstantHand contains demo.py, eval_efficient.py and configs.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.08330v1#S2.F2"
+        },
+        {
+          "label": "Project",
+          "url": "https://coolho1129.github.io/InstantHand-page/"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/coolho1129/InstantHand"
+        }
+      ]
+    },
+    "fah": {
+      "status": "open",
+      "availability": "Public source (Apache-2.0) and noncommercial weights",
+      "softwareStatus": "Apache-2.0 repository noahcao/FAH includes inference demo, benchmarking and video/world modes.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.07711v1#S0.F1"
+        },
+        {
+          "label": "Project",
+          "url": "https://noahcao.github.io/FAH/"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/noahcao/FAH"
+        }
+      ]
+    },
+    "handmvnet": {
+      "status": "partial",
+      "availability": "Public source (license unverified)",
+      "softwareStatus": "Repository pyxploiter/HandMvNet contains src, configs and tests pushed Nov 30, 2026.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2608.20093v1#S1.F2"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/pyxploiter/HandMvNet"
+        }
+      ]
+    },
+    "mgdhand": {
+      "status": "unknown",
+      "availability": "Published paper",
+      "softwareStatus": "No official repository linked in CVPR 2026 paper.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_MGDHand_Multi-Granularity_Prior-to-Inertial_Distillation_Framework_for_Sequential_3D_Hand_Pose_CVPR_2026_paper.html"
+        },
+        {
+          "label": "Paper PDF",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_MGDHand_Multi-Granularity_Prior-to-Inertial_Distillation_Framework_for_Sequential_3D_Hand_Pose_CVPR_2026_paper.pdf"
+        }
+      ]
+    },
+    "tokenhand": {
+      "status": "unknown",
+      "availability": "Published paper",
+      "softwareStatus": "No public code repository linked at CVPR 2026 release.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/He_TokenHand_Discrete_Token_Representation_for_Efficient_Hand_Mesh_Reconstruction_CVPR_2026_paper.html"
+        },
+        {
+          "label": "Paper PDF",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/He_TokenHand_Discrete_Token_Representation_for_Efficient_Hand_Mesh_Reconstruction_CVPR_2026_paper.pdf"
+        }
+      ]
+    },
+    "ust-hand": {
+      "status": "unknown",
+      "availability": "Published paper",
+      "softwareStatus": "No official code repository verified at review.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2605.17742v1#S2.F1"
+        }
+      ]
+    },
+    "geohand": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Code repository not verified as public.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2605.17354v1#S3.F2"
+        }
+      ]
+    },
+    "egoforce": {
+      "status": "partial",
+      "availability": "Public code and dataset",
+      "softwareStatus": "Repository dfki-av/EgoForce includes training, demo and camera models.",
+      "dataStatus": "Dataset hosted at chris10/EgoForce on Hugging Face.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2605.12498v1#S0.F1"
+        },
+        {
+          "label": "Project",
+          "url": "https://dfki-av.github.io/EgoForce/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/dfki-av/EgoForce"
+        },
+        {
+          "label": "Data",
+          "url": "https://huggingface.co/datasets/chris10/EgoForce"
+        }
+      ]
+    },
+    "mass-hand": {
+      "status": "unknown",
+      "availability": "Published paper",
+      "softwareStatus": "Paper-only release at review.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2604.08943v1#S1.F1"
+        }
+      ]
+    },
+    "handx": {
+      "status": "partial",
+      "availability": "Public code release",
+      "softwareStatus": "Repository handx-project/HandX hosts autoregressive and diffusion modules.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2603.28766v1#S5.F2"
+        },
+        {
+          "label": "Project",
+          "url": "https://handx-project.github.io/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/handx-project/HandX"
+        }
+      ]
+    },
+    "pad-hand": {
+      "status": "unknown",
+      "availability": "Published paper",
+      "softwareStatus": "No public code repository linked.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2603.26068v1#S2.F2"
+        }
+      ]
+    },
+    "hggt": {
+      "status": "partial",
+      "availability": "Public code and synthetic data",
+      "softwareStatus": "Repository lym29/HGGT contains inference demo and eval scripts; repository license unspecified.",
+      "dataStatus": "Synthetic training data hosted at catmint123/HGGT-synthetic-data (CC BY-NC 4.0).",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2603.23997v1#S3.F2"
+        },
+        {
+          "label": "Project",
+          "url": "https://lym29.github.io/HGGT/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/lym29/HGGT"
+        },
+        {
+          "label": "Data",
+          "url": "https://huggingface.co/datasets/catmint123/HGGT-synthetic-data"
+        }
+      ]
+    },
+    "fast-hamer": {
+      "status": "open",
+      "availability": "Public source under MIT",
+      "softwareStatus": "MIT-licensed repository hunainahmedj/Fast-HaMeR includes demo and evaluation scripts.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2603.16444v1#S1.F1"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/hunainahmedj/Fast-HaMeR"
+        }
+      ]
+    },
+    "sesahand": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Code repository not linked at review.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2603.00443v1#S1.F1"
+        }
+      ]
+    },
+    "surgical-mv-hand": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Code and benchmark dataset download not publicly linked at review.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2601.15918v1#S1.F1"
+        }
+      ]
+    },
+    "ego-exo-mobile-hand": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Internal Meta Reality Labs system; no public code repository.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2510.02601v1#S1.F1"
+        }
+      ]
+    },
+    "srhand": {
+      "status": "open",
+      "availability": "Public source under Apache-2.0",
+      "softwareStatus": "Apache-2.0 repository yunminjin2/SRHand includes evaluation scripts and configs.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2509.21859v1#S0.F1"
+        },
+        {
+          "label": "Project",
+          "url": "https://yunminjin2.github.io/projects/srhand/"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/yunminjin2/SRHand"
+        }
+      ]
+    },
+    "a2p-hand": {
+      "status": "unknown",
+      "availability": "Published paper and project page",
+      "softwareStatus": "Project website gaogehan/A2P contains HTML template only.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2503.17788v1#S1.F1"
+        },
+        {
+          "label": "Project",
+          "url": "https://gaogehan.github.io/A2P/"
+        }
+      ]
+    },
+    "simhand": {
+      "status": "partial",
+      "availability": "Public source and Hand100M links",
+      "softwareStatus": "Repository ut-vision/SiMHand provides source, torch.hub config and Hand100M instructions.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2502.15251v1#S1.F1"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/ut-vision/SiMHand"
+        }
+      ]
+    },
+    "interhandgs": {
+      "status": "partial",
+      "availability": "Public code (license unverified)",
+      "softwareStatus": "Repository XuanHuang0/GuassianHand includes training and evaluation scripts.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2410.08840v1#S0.F1"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/XuanHuang0/GuassianHand"
+        }
+      ]
+    },
+    "poem-v2": {
+      "status": "open",
+      "availability": "Public source under Apache-2.0",
+      "softwareStatus": "Apache-2.0 repository JubSteven/POEM-v2 includes full multi-view training and evaluation code.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2408.10581v1#S3.F1"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/JubSteven/POEM-v2"
+        }
+      ]
+    },
+    "handdagt": {
+      "status": "open",
+      "availability": "Public source under MIT",
+      "softwareStatus": "MIT-licensed repository cwc1260/HandDAGT provides model, dataloader, eval.py and pretrained weights links.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2407.20542v1#S1.F1"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/cwc1260/HandDAGT"
+        }
+      ]
+    },
+    "fmhr": {
+      "status": "open",
+      "availability": "Public source under Apache-2.0",
+      "softwareStatus": "Apache-2.0 repository agnJason/FMHR contains mano_optim.py, mesh_sfs_optim.py and demo data.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2407.05680v1#Sx1.F1"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/agnJason/FMHR"
+        }
+      ]
+    },
+    "mlphand": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Code repository not publicly linked.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2406.16137v1#S2.F1"
+        }
+      ]
+    },
+    "uhm": {
+      "status": "partial",
+      "availability": "Public source (FAIR research terms)",
+      "softwareStatus": "Repository facebookresearch/UHM provides Avatar and UHM code.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2405.07933v1#S3.F2"
+        },
+        {
+          "label": "Project",
+          "url": "https://mks0601.github.io/UHM/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/facebookresearch/UHM"
+        }
+      ]
+    },
+    "simplehand": {
+      "status": "open",
+      "availability": "Public source under MIT",
+      "softwareStatus": "MIT-licensed repository patienceFromZhou/simpleHand includes configs, dataset and eval scripts.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2403.01813v1#S1.F2"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/patienceFromZhou/simpleHand"
+        }
+      ]
+    },
+    "sima-hand": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Paper-linked GitHub repository returned 404 at review.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2402.01389v1#Sx1.F1"
+        }
+      ]
+    },
+    "urhand": {
+      "status": "partial",
+      "availability": "Public source (Meta Goliath repo)",
+      "softwareStatus": "Implementation released inside facebookresearch/goliath.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2401.05334v1#S3.F2"
+        },
+        {
+          "label": "Project",
+          "url": "https://frozenburning.github.io/projects/urhand/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/facebookresearch/goliath"
+        }
+      ]
+    },
+    "ev2hands": {
+      "status": "partial",
+      "availability": "Public source (license check needed)",
+      "softwareStatus": "Repository Chris10M/Ev2Hands contains training, evaluation and event hand simulator scripts.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2312.14157v1#S1.F1"
+        },
+        {
+          "label": "Project",
+          "url": "https://4dqv.mpi-inf.mpg.de/Ev2Hands/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Chris10M/Ev2Hands"
+        }
+      ]
+    },
+    "spectral-graphormer": {
+      "status": "unknown",
+      "availability": "Published paper",
+      "softwareStatus": "No public code repository linked.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2308.11015v1#S1.F1"
+        }
+      ]
+    },
+    "fourierhandflow": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Code repository not linked at review.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2307.08100v1#S0.F1"
+        }
+      ]
+    },
+    "poem": {
+      "status": "open",
+      "availability": "Public source under Apache-2.0",
+      "softwareStatus": "Apache-2.0 repository lixiny/POEM contains full model, configs and training pipeline.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2304.04038v1#S1.F1"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/lixiny/POEM"
+        }
+      ]
+    },
+    "handnerf": {
+      "status": "unknown",
+      "availability": "Published paper",
+      "softwareStatus": "No public repository linked on arXiv HTML.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2303.13825v1#S1.F2"
+        }
+      ]
+    },
+    "interwild": {
+      "status": "partial",
+      "availability": "Public source (FAIR terms)",
+      "softwareStatus": "Repository facebookresearch/InterWild includes inference demo, training and Re:InterHand tooling.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2303.13652v1#S0.F1"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/facebookresearch/InterWild"
+        }
+      ]
+    },
+    "acr": {
+      "status": "open",
+      "availability": "Public source under MIT",
+      "softwareStatus": "MIT repository ZhengdiYu/Arbitrary-Hands-3D-Reconstruction provides full demo and code.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2303.05938v1#S1.F1"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/ZhengdiYu/Arbitrary-Hands-3D-Reconstruction"
+        }
+      ]
+    },
+    "livehand": {
+      "status": "open",
+      "availability": "Public source under MIT",
+      "softwareStatus": "MIT repository amundra15/livehand provides training, rendering and mesh extraction.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2302.07672v1#S0.F1"
+        },
+        {
+          "label": "Project",
+          "url": "https://vcai.mpi-inf.mpg.de/projects/LiveHand/"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/amundra15/livehand"
+        }
+      ]
+    },
+    "relightablehands": {
+      "status": "unknown",
+      "availability": "Published paper and project page",
+      "softwareStatus": "No standalone public codebase linked.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2302.04866v1#S3.F2"
+        },
+        {
+          "label": "Project",
+          "url": "https://sh8.io/#/relightable_hands"
+        }
+      ]
+    },
+    "hamuco": {
+      "status": "open",
+      "availability": "Public source under MIT",
+      "softwareStatus": "MIT repository zxz267/HaMuCo provides models, MANO support and evaluation code.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2302.00988v1#S3.F2"
+        },
+        {
+          "label": "Project",
+          "url": "https://zxz267.github.io/HaMuCo/"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/zxz267/HaMuCo"
+        }
+      ]
+    },
+    "intaghand": {
+      "status": "open",
+      "availability": "Public source under GPL-3.0",
+      "softwareStatus": "GPL-3.0 repository Dw1010/IntagHand contains models, datasets and demo scripts.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2203.09364v1#S1.F1"
+        },
+        {
+          "label": "Code (GPL-3.0)",
+          "url": "https://github.com/Dw1010/IntagHand"
+        }
+      ]
+    },
+    "nimble-hand": {
+      "status": "unknown",
+      "availability": "Published paper",
+      "softwareStatus": "Parametric model release terms hosted externally; no GitHub link on arXiv HTML.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2202.04533v1#S0.F1"
+        }
+      ]
+    },
+    "mobrecon": {
+      "status": "open",
+      "availability": "Public source under MIT",
+      "softwareStatus": "MIT repository SeanChenxy/HandMesh includes MobRecon and CMR implementations.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2112.02753v1#S1.F1"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/SeanChenxy/HandMesh"
+        }
+      ]
+    },
+    "mesh-graphormer": {
+      "status": "partial",
+      "availability": "Public source (MIT/notice terms)",
+      "softwareStatus": "Repository microsoft/MeshGraphormer provides training, eval and inference scripts.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2104.00272v1#S1.F1"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/microsoft/MeshGraphormer"
+        }
+      ]
+    },
+    "contexthands": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Paper-only release at review.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.34027v1#S3.F2"
+        }
+      ]
+    },
+    "s2hand": {
+      "status": "partial",
+      "availability": "Public source (license check needed)",
+      "softwareStatus": "Repository ronggong000/S2HAND contains configs, changelog and validation scripts.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.10416v1#S3.F1"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/ronggong000/S2HAND"
+        }
+      ]
+    },
+    "fast-sam-3d-body": {
+      "status": "open",
+      "availability": "Public source under MIT",
+      "softwareStatus": "MIT repository yangtiming/Fast-SAM-3D-Body contains TensorRT conversion scripts and runtime inference.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2603.15603v1#S3.F2"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/yangtiming/Fast-SAM-3D-Body"
+        }
+      ]
+    },
+    "hand4whole-pp": {
+      "status": "open",
+      "availability": "Public source under MIT",
+      "softwareStatus": "MIT repository mks0601/Hand4Whole-plus-plus_RELEASE contains demo, main and evaluation tools.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2603.14726v1#S1.F1"
+        },
+        {
+          "label": "Project",
+          "url": "https://mks0601.github.io/Hand4Whole-plus-plus/"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/mks0601/Hand4Whole-plus-plus_RELEASE"
+        }
+      ]
+    },
+    "sam-3d-body": {
+      "status": "partial",
+      "availability": "Public code and gated/licensed weights",
+      "softwareStatus": "Repository facebookresearch/sam-3d-body contains demo.py, notebooks and installation tooling.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2602.15989v1#S2.F2"
+        },
+        {
+          "label": "Project",
+          "url": "https://ai.meta.com/sam3d"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/facebookresearch/sam-3d-body"
+        }
+      ]
+    },
+    "hand3r": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Paper-only release at review.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2602.03200v1#S1.F1"
+        }
+      ]
+    },
+    "uni-hand-forecast": {
+      "status": "open",
+      "availability": "Public source under MIT",
+      "softwareStatus": "MIT repository IRMVLab/UniHand includes preprocessing, unihand package and evaluation docs.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2511.12878v1#S1.F1"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/IRMVLab/UniHand"
+        }
+      ]
+    },
+    "hand4whole": {
+      "status": "open",
+      "availability": "Public source under MIT",
+      "softwareStatus": "MIT repository mks0601/Hand4Whole_RELEASE provides training, evaluation and demo scripts.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2011.11534v1#S2.F2"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/mks0601/Hand4Whole_RELEASE"
+        }
+      ]
+    },
+    "frankmocap": {
+      "status": "partial",
+      "availability": "Public source (FAIR research license)",
+      "softwareStatus": "Repository facebookresearch/frankmocap contains bodymocap, handmocap and integration modules.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2008.08324v1#S1.F1"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/facebookresearch/frankmocap"
+        }
+      ]
+    },
+    "toolposehand": {
+      "status": "unknown",
+      "availability": "Research paper and project page",
+      "softwareStatus": "Project page hosted; public codebase not yet linked.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.36594v1#S0.F2"
+        },
+        {
+          "label": "Project",
+          "url": "https://tool-pose-tracking.github.io/"
+        }
+      ]
+    },
+    "beyond-rigid-hands": {
+      "status": "unknown",
+      "availability": "Project page and README tracker",
+      "softwareStatus": "Repository shpark97/BeyondRigidHands contains documentation and README only.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.31950v1#S1.F1"
+        },
+        {
+          "label": "Project",
+          "url": "https://shpark97.github.io/BeyondRigidHands/"
+        },
+        {
+          "label": "Code tracker (README only)",
+          "url": "https://github.com/shpark97/BeyondRigidHands"
+        }
+      ]
+    },
+    "vaco": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Code repository not linked at review.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.17755v1#S1.F1"
+        }
+      ]
+    },
+    "handf": {
+      "status": "partial",
+      "availability": "Public source (license check needed)",
+      "softwareStatus": "Repository circle-group/HaNDF includes train.py, eval_testset.py and handf package.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.08578v1#S0.F1"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/circle-group/HaNDF"
+        }
+      ]
+    },
+    "host-4d": {
+      "status": "unknown",
+      "availability": "Project page and paper",
+      "softwareStatus": "No public source repository linked.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2606.15908v1#S3.F1"
+        },
+        {
+          "label": "Project",
+          "url": "https://hostpg.github.io/"
+        }
+      ]
+    },
+    "touchmap-or": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "No public code or dataset repository linked.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2605.17638v1#S3.F2"
+        }
+      ]
+    },
+    "clutch-hand": {
+      "status": "partial",
+      "availability": "Public source (license check needed)",
+      "softwareStatus": "Repository bala1144/CLUTCH provides configs and download scripts alongside project website.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2602.17770v1#S1.F1"
+        },
+        {
+          "label": "Project",
+          "url": "https://balamuruganthambiraja.github.io/CLUTCH/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/bala1144/CLUTCH"
+        }
+      ]
+    },
+    "hort": {
+      "status": "open",
+      "availability": "Public source under MIT",
+      "softwareStatus": "MIT repository zerchen/hort includes demo.py, Gradio demo and checkpoints.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2503.21313v1#S1.F1"
+        },
+        {
+          "label": "Project",
+          "url": "https://zerchen.github.io/projects/hort.html"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/zerchen/hort"
+        }
+      ]
+    },
+    "unihope": {
+      "status": "partial",
+      "availability": "Public source (license unverified)",
+      "softwareStatus": "Repository JoyboyWang/UniHOPE_Pytorch includes eval scripts on HO3D and hand-only benchmarks.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2503.13303v1#S1.F1"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/JoyboyWang/UniHOPE_Pytorch"
+        }
+      ]
+    },
+    "stereoho": {
+      "status": "open",
+      "availability": "Public source under MIT",
+      "softwareStatus": "MIT repository QM-IPAlab/StereoHO provides calibration, ROS catkin_ws and inference code.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2412.07487v1#S1.F1"
+        },
+        {
+          "label": "Project",
+          "url": "https://qm-ipalab.github.io/StereoHO/"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/QM-IPAlab/StereoHO"
+        }
+      ]
+    },
+    "hmdo": {
+      "status": "unknown",
+      "availability": "Published paper",
+      "softwareStatus": "No public repository linked.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2301.07652v1#fig1"
+        }
+      ]
+    },
+    "keypoint-transformer": {
+      "status": "unknown",
+      "availability": "Published paper",
+      "softwareStatus": "Code repository not linked on arXiv HTML.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2104.14639v1#S1.F1"
+        }
+      ]
+    },
+    "touchhub": {
+      "status": "unknown",
+      "availability": "Research paper and project page",
+      "softwareStatus": "Public code repository not linked at review.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.07347"
+        },
+        {
+          "label": "Project",
+          "url": "https://touchhub2027.github.io/"
+        }
+      ]
+    },
+    "remain-ego": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Paper-only release at review.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.05562v1#S3.F2"
+        }
+      ]
+    },
+    "egonavflow": {
+      "status": "unknown",
+      "availability": "Research paper and project page",
+      "softwareStatus": "Project page live; code repository not linked at review.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.07645v1#S0.F1"
+        },
+        {
+          "label": "Project",
+          "url": "https://lin102.github.io/egonavflow/"
+        }
+      ]
+    },
+    "autostagerl": {
+      "status": "partial",
+      "availability": "Public source (license unverified)",
+      "softwareStatus": "Repository papers0314/AutoStageRL contains eureka_extensions, embodiments, cfg and release code.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.06980v1#S1.F2"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/papers0314/AutoStageRL"
+        }
+      ]
+    },
+    "gazewam": {
+      "status": "partial",
+      "availability": "Public source under CC BY-NC 4.0 (weights pending)",
+      "softwareStatus": "CC BY-NC 4.0 repository facebookresearch/GazeWAM includes training, evaluation and NymeriaPlus dataset cards.",
+      "modelStatus": "Hugging Face checkpoint facebook/GazeWAM returned HTTP 401 (marked coming soon in README).",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.06653v1#S2.F2"
+        },
+        {
+          "label": "Project",
+          "url": "https://gazewam.github.io/"
+        },
+        {
+          "label": "Code (CC BY-NC 4.0)",
+          "url": "https://github.com/facebookresearch/GazeWAM"
+        }
+      ]
+    },
+    "stereovit": {
+      "status": "partial",
+      "availability": "Public source and CC BY-NC 4.0 weights",
+      "softwareStatus": "Repository cvg/stereovit includes demo.py, configs, stereovit package and scripts.",
+      "modelStatus": "Public checkpoint hosted at Kristen-Z/StereoViT on Hugging Face (CC BY-NC 4.0).",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.07985v1#S2.F2"
+        },
+        {
+          "label": "Project",
+          "url": "https://kristen-z.github.io/projects/stereovit/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/cvg/stereovit"
+        },
+        {
+          "label": "Weights (CC BY-NC 4.0)",
+          "url": "https://huggingface.co/Kristen-Z/StereoViT"
+        }
+      ]
+    },
+    "eventgs-slam": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Paper-listed GitHub repository dtc111111/EventGS-SLAM returned HTTP 404 at review.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.06921v1#S3.F1"
+        }
+      ]
+    },
+    "liv3r": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Code repository not linked at review.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.07129v1#S2.F2"
+        }
+      ]
+    },
+    "robust3r": {
+      "status": "partial",
+      "availability": "Public code and CC BY-NC-SA 4.0 weights",
+      "softwareStatus": "Repository smileyenot983/robust3r provides inference scripts and install guides.",
+      "modelStatus": "Checkpoints published at smileyenot983/robust3r on Hugging Face (CC BY-NC-SA 4.0).",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.06591v1#Sx3.F1"
+        },
+        {
+          "label": "Project",
+          "url": "https://smileyenot983.github.io/robust3r/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/smileyenot983/robust3r"
+        },
+        {
+          "label": "Weights (CC BY-NC-SA 4.0)",
+          "url": "https://huggingface.co/smileyenot983/robust3r"
+        }
+      ]
+    },
+    "skip-calibration-dance": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "No public repository linked.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.06050v1#S3.F2"
+        }
+      ]
+    },
+    "mt-hoi": {
+      "status": "unknown",
+      "availability": "Announced benchmark",
+      "dataStatus": "Project page published at gdwang08.github.io/mt-hoi; public download links not active at review.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.07365v1#S1.F1"
+        },
+        {
+          "label": "Project",
+          "url": "https://gdwang08.github.io/mt-hoi/"
+        }
+      ]
+    },
+    "ehle": {
+      "status": "partial",
+      "availability": "Public evaluator, baselines and dataset",
+      "softwareStatus": "Apache-2.0 repository Ropedia/EHLE provides evaluator, baseline runners and scripts.",
+      "dataStatus": "18,018 dataset files published on Hugging Face under CC BY-NC 4.0.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.05796v1#p2.fig1"
+        },
+        {
+          "label": "Project",
+          "url": "https://ropedia.github.io/EHLE/"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/Ropedia/EHLE"
+        },
+        {
+          "label": "Data (CC BY-NC 4.0)",
+          "url": "https://huggingface.co/datasets/ropedia-ai/EHLE"
+        }
+      ]
+    },
+    "clay4d": {
+      "status": "unknown",
+      "availability": "Research paper dataset",
+      "dataStatus": "No public download link posted in initial arXiv preprint.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.06274v1#S3.F2"
+        }
+      ]
+    },
+    "palm-hand": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "dataStatus": "Public dataset download URL not linked in arXiv preprint.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2511.05403v1#S3.F2"
+        }
+      ]
+    },
+    "dytact": {
+      "status": "unknown",
+      "availability": "Project page and README tracker",
+      "softwareStatus": "Repository oliver-cong02/DyTact holds README only at review.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2506.03103v1#S0.F1"
+        },
+        {
+          "label": "Project",
+          "url": "https://ivl.cs.brown.edu/research/dytact"
+        },
+        {
+          "label": "Code tracker (README only)",
+          "url": "https://github.com/oliver-cong02/DyTact"
+        }
+      ]
+    },
+    "core4d": {
+      "status": "partial",
+      "availability": "Public data and instructions",
+      "softwareStatus": "Repository leolyliu/CORE4D-Instructions provides benchmarks and dataset utilities.",
+      "dataStatus": "CORE4D-Real V1/V2 published on Hugging Face (leolyliu/CORE4D).",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2406.19353v1#S3.F1"
+        },
+        {
+          "label": "Project",
+          "url": "https://core4d.github.io/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/leolyliu/CORE4D-Instructions"
+        },
+        {
+          "label": "Data",
+          "url": "https://huggingface.co/datasets/leolyliu/CORE4D"
+        }
+      ]
+    },
+    "reinterhand": {
+      "status": "partial",
+      "availability": "Public dataset and download scripts",
+      "dataStatus": "Sequences distributed via project links and facebookresearch/InterWild downloader scripts.",
+      "verified": "2026-12-07",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2310.17768v1#S1.F1"
+        },
+        {
+          "label": "Project",
+          "url": "https://mks0601.github.io/ReInterHand/"
         }
       ]
     }
