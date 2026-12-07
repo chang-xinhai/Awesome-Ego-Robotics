@@ -19449,6 +19449,232 @@
       "annotationType": "measured",
       "dataRole": "mixed",
       "scaleType": "sequences"
+    },
+    "xstereo-scaling": {
+      "name": "XStereo (Scaling Laws)",
+      "observations": "Rendered rectified stereo RGB pairs across procedurally varied scenes and lighting.",
+      "recordedStreams": "Rendered rectified stereo RGB pairs across procedurally varied scenes and lighting.",
+      "labels": "Rendered dense ground-truth disparity maps.",
+      "recordedSignals": [],
+      "syntheticSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "cameraSetup": "Rendered rectified stereo RGB pairs across procedurally varied scenes and lighting.",
+      "calibration": "Standard rectified synthetic pinhole stereo geometry.",
+      "annotationType": "synthetic",
+      "annotationEvidence": "Rendered dense ground-truth disparity maps.",
+      "dataRole": "synthetic",
+      "access": "Gated Hugging Face download",
+      "releaseScope": "Synthetic high-diversity stereo corpus studying in-domain and cross-domain disparity scaling laws.",
+      "dataLicense": "CC BY-NC 4.0",
+      "formats": [
+        "PNG"
+      ],
+      "datasetUrl": "https://huggingface.co/datasets/Tong-Zhao/XStereo",
+      "limitations": "See primary paper and dataset repository for split details.",
+      "sources": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2610.38600"
+        },
+        {
+          "label": "Dataset (CC BY-NC 4.0)",
+          "url": "https://huggingface.co/datasets/Tong-Zhao/XStereo"
+        }
+      ],
+      "verified": "2026-12-07",
+      "fieldSources": {
+        "releaseScope": [
+          "https://arxiv.org/abs/2610.38600"
+        ],
+        "cameraSetup": [
+          "https://arxiv.org/abs/2610.38600"
+        ]
+      }
+    },
+    "eventkitchen": {
+      "name": "EventKitchen",
+      "observations": "Head-mounted stereo event and RGB streams recorded during unscripted cooking actions.",
+      "recordedStreams": "Head-mounted stereo event and RGB streams recorded during unscripted cooking actions.",
+      "labels": "Synchronized camera calibration, action annotations, and bounding-box / depth benchmark splits.",
+      "recordedSignals": [
+        "Vision",
+        "Events"
+      ],
+      "syntheticSignals": [],
+      "bodyCoverage": "Scene / camera",
+      "cameraSetup": "Head-mounted stereo event and RGB streams recorded during unscripted cooking actions.",
+      "calibration": "Extrinsic and intrinsic calibration provided in toolkit.",
+      "annotationType": "mixed",
+      "annotationEvidence": "Synchronized camera calibration, action annotations, and bounding-box / depth benchmark splits.",
+      "dataRole": "egocentric",
+      "access": "Project page and toolkit",
+      "releaseScope": "Wearable synchronized stereo event and RGB egocentric kitchen dataset for object detection and depth cues.",
+      "dataLicense": "Follow repository and paper release terms.",
+      "formats": [
+        "RAW",
+        "MP4",
+        "CSV"
+      ],
+      "datasetUrl": "https://chengmingf.github.io/EventKitchen.github.io/",
+      "limitations": "See primary paper and dataset repository for split details.",
+      "sources": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2608.04865"
+        },
+        {
+          "label": "Project",
+          "url": "https://chengmingf.github.io/EventKitchen.github.io/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/ChengmingF/EventKitchen_toolkit"
+        }
+      ],
+      "verified": "2026-12-07",
+      "fieldSources": {
+        "releaseScope": [
+          "https://arxiv.org/abs/2608.04865"
+        ],
+        "cameraSetup": [
+          "https://arxiv.org/abs/2608.04865"
+        ]
+      }
+    },
+    "robustspring": {
+      "name": "RobustSpring",
+      "observations": "Rendered Spring stereo sequences systematically degraded with blur, noise, compression, and weather corruptions.",
+      "recordedStreams": "Rendered Spring stereo sequences systematically degraded with blur, noise, compression, and weather corruptions.",
+      "labels": "Rendered reference disparity and flow inherited from Spring benchmark.",
+      "recordedSignals": [],
+      "syntheticSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "cameraSetup": "Rendered Spring stereo sequences systematically degraded with blur, noise, compression, and weather corruptions.",
+      "calibration": "Standard rectified Spring stereo parameters.",
+      "annotationType": "synthetic",
+      "annotationEvidence": "Rendered reference disparity and flow inherited from Spring benchmark.",
+      "dataRole": "synthetic",
+      "access": "Paper specification",
+      "releaseScope": "Corruption-robustness benchmark evaluating stereo, optical flow, and scene flow across 20 visual corruptions on Spring.",
+      "dataLicense": "Follow Spring benchmark terms.",
+      "formats": [
+        "PNG",
+        "HDF5"
+      ],
+      "datasetUrl": "https://arxiv.org/abs/2505.09368",
+      "limitations": "See primary paper and dataset repository for split details.",
+      "sources": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2505.09368"
+        }
+      ],
+      "verified": "2026-12-07",
+      "fieldSources": {
+        "releaseScope": [
+          "https://arxiv.org/abs/2505.09368"
+        ],
+        "cameraSetup": [
+          "https://arxiv.org/abs/2505.09368"
+        ]
+      }
+    },
+    "helvipad": {
+      "name": "Helvipad",
+      "observations": "Synchronized top-and-bottom 360° equirectangular stereo cameras with registered Ouster LiDAR scans.",
+      "recordedStreams": "Synchronized top-and-bottom 360° equirectangular stereo cameras with registered Ouster LiDAR scans.",
+      "labels": "Measured LiDAR-projected omnidirectional depth and disparity maps.",
+      "recordedSignals": [
+        "Vision",
+        "Depth"
+      ],
+      "syntheticSignals": [],
+      "bodyCoverage": "Scene / camera",
+      "cameraSetup": "Synchronized top-and-bottom 360° equirectangular stereo cameras with registered Ouster LiDAR scans.",
+      "calibration": "Top-bottom vertical omnidirectional stereo baseline and camera-LiDAR extrinsics.",
+      "annotationType": "measured",
+      "annotationEvidence": "Measured LiDAR-projected omnidirectional depth and disparity maps.",
+      "dataRole": "reference",
+      "access": "Public download (CC0-1.0)",
+      "releaseScope": "Real-world top-bottom 360° omnidirectional stereo dataset with LiDAR-projected depth and disparity labels.",
+      "dataLicense": "CC0-1.0",
+      "formats": [
+        "PNG",
+        "TXT"
+      ],
+      "datasetUrl": "https://huggingface.co/datasets/chcorbi/helvipad",
+      "limitations": "See primary paper and dataset repository for split details.",
+      "sources": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2411.18335"
+        },
+        {
+          "label": "Project",
+          "url": "https://vita-epfl.github.io/Helvipad"
+        },
+        {
+          "label": "Code (CC0-1.0)",
+          "url": "https://github.com/vita-epfl/Helvipad"
+        },
+        {
+          "label": "Dataset (CC0-1.0)",
+          "url": "https://huggingface.co/datasets/chcorbi/helvipad"
+        }
+      ],
+      "verified": "2026-12-07",
+      "fieldSources": {
+        "releaseScope": [
+          "https://arxiv.org/abs/2411.18335"
+        ],
+        "cameraSetup": [
+          "https://arxiv.org/abs/2411.18335"
+        ]
+      }
+    },
+    "rgb-nir-stereo": {
+      "name": "RGB-NIR Stereo",
+      "observations": "Beam-splitter pixel-aligned RGB and NIR stereo views paired with LiDAR depth across challenging lighting.",
+      "recordedStreams": "Beam-splitter pixel-aligned RGB and NIR stereo views paired with LiDAR depth across challenging lighting.",
+      "labels": "Measured LiDAR-derived depth reference.",
+      "recordedSignals": [
+        "Vision",
+        "Depth"
+      ],
+      "syntheticSignals": [],
+      "bodyCoverage": "Scene / camera",
+      "cameraSetup": "Beam-splitter pixel-aligned RGB and NIR stereo views paired with LiDAR depth across challenging lighting.",
+      "calibration": "Rectified binocular RGB-NIR stereo with precision time synchronization.",
+      "annotationType": "measured",
+      "annotationEvidence": "Measured LiDAR-derived depth reference.",
+      "dataRole": "reference",
+      "access": "Paper details",
+      "releaseScope": "Pixel-aligned binocular RGB and near-infrared stereo capture system and dataset with LiDAR depth ground truth.",
+      "dataLicense": "Not reported",
+      "formats": [
+        "PNG"
+      ],
+      "datasetUrl": "https://arxiv.org/abs/2411.18025",
+      "limitations": "See primary paper and dataset repository for split details.",
+      "sources": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2411.18025"
+        }
+      ],
+      "verified": "2026-12-07",
+      "fieldSources": {
+        "releaseScope": [
+          "https://arxiv.org/abs/2411.18025"
+        ],
+        "cameraSetup": [
+          "https://arxiv.org/abs/2411.18025"
+        ]
+      }
     }
   }
 }

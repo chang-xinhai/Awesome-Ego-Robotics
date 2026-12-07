@@ -95346,6 +95346,3288 @@
         }
       ],
       "verified": "2026-12-07"
+    },
+    "sgt": {
+      "summary": "Scales vision transformers for full-resolution zero-shot stereo matching without heavy 3D cost volumes.",
+      "input": "Rectified stereo image pair",
+      "output": "Full-resolution disparity; metric conversion requires calibration.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Full-resolution disparity; metric conversion requires calibration.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Project](https://tomtomtommi.github.io/SGT) / [Code (BSD-3-Clause)](https://github.com/TomTomTommi/SGT)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Full-resolution disparity; metric conversion requires calibration.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.01501"
+        },
+        {
+          "label": "Project",
+          "url": "https://tomtomtommi.github.io/SGT"
+        },
+        {
+          "label": "Code (BSD-3-Clause)",
+          "url": "https://github.com/TomTomTommi/SGT"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.01501"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2612.01501"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2612.01501"
+        ]
+      }
+    },
+    "trust-stereo": {
+      "summary": "Uses uncertainty-guided search adaptation and teacher distillation to prevent local cost-volume misses.",
+      "input": "Rectified stereo image pair",
+      "output": "Refined stereo disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Refined stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Code](https://github.com/PouyaSohrabipour/TRUST-Stereo)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Refined stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.05689"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/PouyaSohrabipour/TRUST-Stereo"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2611.05689"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2611.05689"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2611.05689"
+        ]
+      }
+    },
+    "zdpshift": {
+      "summary": "Extends deep stereo matching to predict both positive and negative disparities beyond zero-disparity planes.",
+      "input": "Rectified stereo image pair",
+      "output": "Signed bilateral stereo disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Signed bilateral stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Project](https://shijianjian.github.io/ZDPShift/) / [Code](https://github.com/shijianjian/ZDPShift) / [Data](https://huggingface.co/datasets/shijianjian/ZDPShift)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Signed bilateral stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.06809"
+        },
+        {
+          "label": "Project",
+          "url": "https://shijianjian.github.io/ZDPShift/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/shijianjian/ZDPShift"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/shijianjian/ZDPShift"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2609.06809"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2609.06809"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2609.06809"
+        ]
+      }
+    },
+    "phasornet": {
+      "summary": "Learns phase and frequency structure representations for real-time stereo matching on reflective or thin objects.",
+      "input": "Rectified stereo image pair",
+      "output": "Real-time stereo disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Real-time stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "Paper only",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Real-time stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2608.29819"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2608.29819"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2608.29819"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2608.29819"
+        ]
+      }
+    },
+    "geostereo": {
+      "summary": "Unified stereo geometry estimator jointly predicting disparity and surface normals across challenging scenes.",
+      "input": "Rectified stereo image pair",
+      "output": "Joint stereo disparity and surface normals.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Joint stereo disparity and surface normals.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Project](https://qz-wei.github.io/GeoStereo.github.io/) / [Code](https://github.com/qz-wei/GeoStereo) / [Models](https://huggingface.co/qz-wei/GeoStereo)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Joint stereo disparity and surface normals.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2607.24024"
+        },
+        {
+          "label": "Project",
+          "url": "https://qz-wei.github.io/GeoStereo.github.io/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/qz-wei/GeoStereo"
+        },
+        {
+          "label": "Models",
+          "url": "https://huggingface.co/qz-wei/GeoStereo"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2607.24024"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2607.24024"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2607.24024"
+        ]
+      }
+    },
+    "wave-stereo": {
+      "summary": "Unifies correlation matching and warp-aligned local feature encoding inside iterative disparity refinement.",
+      "input": "Rectified stereo image pair",
+      "output": "Iterative stereo disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Iterative stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "Paper only",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Iterative stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2607.13674"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2607.13674"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2607.13674"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2607.13674"
+        ]
+      }
+    },
+    "rethinking-monodepth-stereo": {
+      "summary": "Aligns monocular depth foundation embeddings into stereo cost matching for stronger cross-domain generalization.",
+      "input": "Rectified stereo image pair",
+      "output": "Generalized stereo disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Generalized stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Code (MIT)](https://github.com/linliboabc-maker/stereo-matching-digital)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Generalized stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2607.09284"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/linliboabc-maker/stereo-matching-digital"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2607.09284"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2607.09284"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2607.09284"
+        ]
+      }
+    },
+    "urs-stereo": {
+      "summary": "Relocates coarse-to-fine local stereo search windows dynamically using predicted disparity confidence and offsets.",
+      "input": "Rectified stereo image pair",
+      "output": "Real-time coarse-to-fine disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Real-time coarse-to-fine disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "Paper only",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Real-time coarse-to-fine disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2607.06779"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2607.06779"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2607.06779"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2607.06779"
+        ]
+      }
+    },
+    "litematch": {
+      "summary": "Stabilizes lightweight 3D cost volumes for fast zero-shot stereo matching without heavy foundation backbones.",
+      "input": "Rectified stereo image pair",
+      "output": "Lightweight zero-shot disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Lightweight zero-shot disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Project](https://mdraqibkhan.github.io/Litematch)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Lightweight zero-shot disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2606.31636"
+        },
+        {
+          "label": "Project",
+          "url": "https://mdraqibkhan.github.io/Litematch"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2606.31636"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2606.31636"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2606.31636"
+        ]
+      }
+    },
+    "linstereo": {
+      "summary": "Replaces costly recurrent convolutions with linear global attention across multi-scale iterative stereo updates.",
+      "input": "Rectified stereo image pair",
+      "output": "Multi-scale stereo disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Multi-scale stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "Paper only",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Multi-scale stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2606.25437"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2606.25437"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2606.25437"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2606.25437"
+        ]
+      }
+    },
+    "stereofactory": {
+      "summary": "Post-hoc parameter-merging framework combining diverse trained stereo specialists without expensive joint retraining.",
+      "input": "Rectified stereo image pair",
+      "output": "Merged stereo disparity estimation.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Merged stereo disparity estimation.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "Paper only",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Merged stereo disparity estimation.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2606.17475"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2606.17475"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2606.17475"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2606.17475"
+        ]
+      }
+    },
+    "mlg-stereo": {
+      "summary": "Fuses multi-stage ViT global priors with local convolutional details to handle varied resolutions and textures.",
+      "input": "Rectified stereo image pair",
+      "output": "High-resolution stereo disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "High-resolution stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Code](https://github.com/XiandaGuo/OpenStereo)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "High-resolution stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2604.20393"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/XiandaGuo/OpenStereo"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2604.20393"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2604.20393"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2604.20393"
+        ]
+      }
+    },
+    "smformer": {
+      "summary": "Improves self-supervised stereo matching under photometric breaks using foundation model distillation and augmentations.",
+      "input": "Rectified stereo image pair",
+      "output": "Self-supervised stereo disparity.",
+      "supervision": "Self-supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Self-supervised stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "Paper only",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "self-supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Self-supervised stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2604.10218"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2604.10218"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2604.10218"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2604.10218"
+        ]
+      }
+    },
+    "stereovggt": {
+      "summary": "Adapts Visual Geometry Grounded Transformers without retraining to perform stereo correspondence and disparity inference.",
+      "input": "Rectified stereo image pair",
+      "output": "Training-free stereo disparity.",
+      "supervision": "Optimization",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Training-free stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "Paper only",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Training-free stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2603.29368"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2603.29368"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2603.29368"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2603.29368"
+        ]
+      }
+    },
+    "act-active-stereo-humanoid": {
+      "summary": "Shows an active stereo camera setup outperforms multi-sensor RGB-D configurations for ACT imitation learning on Unitree G1.",
+      "input": "Rectified stereo image pair",
+      "output": "Bimanual humanoid imitation evaluation with active stereo streams.",
+      "supervision": "Supervised",
+      "robotEvidence": "Humanoid Unitree G1 three-finger ACT manipulation",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Bimanual humanoid imitation evaluation with active stereo streams.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "ACT imitation policy with Unitree G1 active stereo",
+      "implementation": "[Code](https://github.com/kuehnrobin/UAF_unitree_g1) / [Data](https://huggingface.co/datasets/kuehnrobin/uaf_g1_cubes_in_box)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "robot",
+      "evidenceLevel": "real-robot",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Bimanual humanoid imitation evaluation with active stereo streams.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Humanoid active stereo"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2603.28422"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/kuehnrobin/UAF_unitree_g1"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/kuehnrobin/uaf_g1_cubes_in_box"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2603.28422"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2603.28422"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2603.28422"
+        ]
+      }
+    },
+    "pip-stereo": {
+      "summary": "Dynamically prunes spatially converged pixels across iterative stereo refinement steps for faster edge deployment.",
+      "input": "Rectified stereo image pair",
+      "output": "Pruned iterative stereo disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Pruned iterative stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Code repo](https://github.com/XPENG-Aridge-AI)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Pruned iterative stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2602.20496"
+        },
+        {
+          "label": "Code repo",
+          "url": "https://github.com/XPENG-Aridge-AI"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2602.20496"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2602.20496"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2602.20496"
+        ]
+      }
+    },
+    "ggev": {
+      "summary": "Selectively fuses channel-wise matching costs into a generalized geometry encoding volume for real-time stereo.",
+      "input": "Rectified stereo image pair",
+      "output": "Real-time generalized stereo disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Real-time generalized stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Code (MIT)](https://github.com/JiaxinLiu-A/GGEV)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Real-time generalized stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2512.06793"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/JiaxinLiu-A/GGEV"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2512.06793"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2512.06793"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2512.06793"
+        ]
+      }
+    },
+    "mafnet": {
+      "summary": "Decouples low- and high-frequency disparity cues through adaptive frequency filtering for fast stereo inference.",
+      "input": "Rectified stereo image pair",
+      "output": "Real-time stereo disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Real-time stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "Paper only",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Real-time stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2512.04358"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2512.04358"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2512.04358"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2512.04358"
+        ]
+      }
+    },
+    "cogstereo": {
+      "summary": "Embeds implicit spatial cognition priors with uncertainty masking to overcome reflective and textureless stereo ambiguity.",
+      "input": "Rectified stereo image pair",
+      "output": "Stereo disparity with uncertainty filtering.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Stereo disparity with uncertainty filtering.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "Paper only",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Stereo disparity with uncertainty filtering.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2510.22119"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2510.22119"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2510.22119"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2510.22119"
+        ]
+      }
+    },
+    "matchattention": {
+      "summary": "Embeds explicit horizontal matching and non-negative similarity constraints directly inside cross-view attention.",
+      "input": "Rectified stereo image pair",
+      "output": "Epipolar attention disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Epipolar attention disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "Paper only",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Epipolar attention disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2510.14260"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2510.14260"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2510.14260"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2510.14260"
+        ]
+      }
+    },
+    "rose-stereo": {
+      "summary": "Learns invariant structural features for self-supervised stereo matching despite fog, rain, and low illumination.",
+      "input": "Rectified stereo image pair",
+      "output": "Self-supervised adverse-weather disparity.",
+      "supervision": "Self-supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Self-supervised adverse-weather disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Code (MIT)](https://github.com/cocowy1/RoSe-Robust-Self-supervised-Stereo-Matching-under-Adverse-Weather-Conditions)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "self-supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Self-supervised adverse-weather disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2509.19165"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/cocowy1/RoSe-Robust-Self-supervised-Stereo-Matching-under-Adverse-Weather-Conditions"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2509.19165"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2509.19165"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2509.19165"
+        ]
+      }
+    },
+    "urnet-stereo": {
+      "summary": "Estimates per-pixel matching uncertainty from asynchronous event streams to refine stereo disparity.",
+      "input": "Synchronized video stereo streams",
+      "output": "Event-stereo disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Event-stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Multi-frame temporal sequence",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Code](https://github.com/yifeng-cheng/URNet)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo",
+          "video"
+        ],
+        "inputSetup": [
+          "stereo",
+          "video"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Event-stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Temporal video stereo inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Video stereo"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2509.18184"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/yifeng-cheng/URNet"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2509.18184"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2509.18184"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2509.18184"
+        ]
+      }
+    },
+    "robusterio": {
+      "summary": "Enhances zero-shot stereo generalization across rain, snow, and fog degradations without target weather labels.",
+      "input": "Rectified stereo image pair",
+      "output": "Zero-shot weather-robust stereo disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Zero-shot weather-robust stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "Paper only",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Zero-shot weather-robust stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2507.01653"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2507.01653"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2507.01653"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2507.01653"
+        ]
+      }
+    },
+    "spikestereonet": {
+      "summary": "Processes asynchronous neuromorphic spike streams for microsecond-rate stereo depth estimation under fast motion.",
+      "input": "Synchronized video stereo streams",
+      "output": "Spike-stream stereo disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Spike-stream stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Multi-frame temporal sequence",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Code (MIT)](https://github.com/Criticality-Cognitive-Computation-Lab/SpikeStereoNet)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo",
+          "video"
+        ],
+        "inputSetup": [
+          "stereo",
+          "video"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Spike-stream stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Temporal video stereo inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Video stereo"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2505.19487"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/Criticality-Cognitive-Computation-Lab/SpikeStereoNet"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2505.19487"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2505.19487"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2505.19487"
+        ]
+      }
+    },
+    "multilabel-transparent-stereo": {
+      "summary": "Predicts dual foreground transparent-surface and background disparities simultaneously in glass and reflective scenes.",
+      "input": "Rectified stereo image pair",
+      "output": "Multi-layer transparent-scene disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Multi-layer transparent-scene disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Code](https://github.com/BFZD233/TranScene)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Multi-layer transparent-scene disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2505.14008"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/BFZD233/TranScene"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2505.14008"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2505.14008"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2505.14008"
+        ]
+      }
+    },
+    "boosting-zs-stereo": {
+      "summary": "Synthesizes and pseudo-labels large-scale real-world stereo pairs from monocular sources for zero-shot transfer.",
+      "input": "Rectified stereo image pair",
+      "output": "Zero-shot stereo disparity.",
+      "supervision": "Mixed",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Zero-shot stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "Paper only",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "mixed",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Zero-shot stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2505.08607"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2505.08607"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2505.08607"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2505.08607"
+        ]
+      }
+    },
+    "thermostereort": {
+      "summary": "Distills cross-spectral priors for real-time stereo depth estimation directly from thermal infrared image pairs.",
+      "input": "Rectified stereo image pair",
+      "output": "Real-time thermal stereo disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Real-time thermal stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Code (MIT)](https://github.com/SJTU-ViSYS-team/ThermoStereoRT)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Real-time thermal stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2504.07418"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/SJTU-ViSYS-team/ThermoStereoRT"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2504.07418"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2504.07418"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2504.07418"
+        ]
+      }
+    },
+    "banet": {
+      "summary": "Combines lightweight 2D and 3D bilateral cost aggregation branches for mobile real-time stereo matching.",
+      "input": "Rectified stereo image pair",
+      "output": "Mobile real-time stereo disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Mobile real-time stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Code (MIT)](https://github.com/gangweiX/BANet)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Mobile real-time stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2503.03259"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/gangweiX/BANet"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2503.03259"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2503.03259"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2503.03259"
+        ]
+      }
+    },
+    "zerostereo": {
+      "summary": "Generates calibrated-looking stereo training pairs from unconstrained single images using monocular depth priors.",
+      "input": "Rectified stereo image pair",
+      "output": "Zero-shot stereo disparity.",
+      "supervision": "Mixed",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Zero-shot stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Code (MIT)](https://github.com/Windsrain/ZeroStereo)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "mixed",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Zero-shot stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2501.08654"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/Windsrain/ZeroStereo"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2501.08654"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2501.08654"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2501.08654"
+        ]
+      }
+    },
+    "stereo-anything": {
+      "summary": "Unifies mixed synthetic and pseudo-labeled real datasets to scale zero-shot stereo matching generalization.",
+      "input": "Rectified stereo image pair",
+      "output": "Zero-shot stereo disparity.",
+      "supervision": "Mixed",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Zero-shot stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Code](https://github.com/XiandaGuo/OpenStereo/blob/v2/docs/StereoAnything.md)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "mixed",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Zero-shot stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2411.14053"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/XiandaGuo/OpenStereo/blob/v2/docs/StereoAnything.md"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2411.14053"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2411.14053"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2411.14053"
+        ]
+      }
+    },
+    "cleardepth": {
+      "summary": "Restores raw stereo depth of transparent objects using ray-traced synthetic supervision for robotic grasping.",
+      "input": "Rectified stereo image pair",
+      "output": "Stereo disparity and depth restoration for transparent objects.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Stereo disparity and depth restoration for transparent objects.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Project](https://sites.google.com/view/cleardepth/)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Stereo disparity and depth restoration for transparent objects.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2409.08926"
+        },
+        {
+          "label": "Project",
+          "url": "https://sites.google.com/view/cleardepth/"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2409.08926"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2409.08926"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2409.08926"
+        ]
+      }
+    },
+    "tcs-stereo": {
+      "summary": "Propagates temporal correspondence features across video frames to stabilize dynamic stereo disparity sequences.",
+      "input": "Synchronized video stereo streams",
+      "output": "Temporally consistent video stereo disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Temporally consistent video stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Multi-frame temporal sequence",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Code (MIT)](https://github.com/jiaxiZeng/Temporally-Consistent-Stereo-Matching)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo",
+          "video"
+        ],
+        "inputSetup": [
+          "stereo",
+          "video"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Temporally consistent video stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Temporal video stereo inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Video stereo"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2407.11950"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/jiaxiZeng/Temporally-Consistent-Stereo-Matching"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2407.11950"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2407.11950"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2407.11950"
+        ]
+      }
+    },
+    "temporal-event-stereo": {
+      "summary": "Jointly models temporal stereo disparity and stereoscopic optical flow from asynchronous event-camera sequences.",
+      "input": "Synchronized video stereo streams",
+      "output": "Continuous event-stream stereo disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Continuous event-stream stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Multi-frame temporal sequence",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Code](https://github.com/mickeykang16/TemporalEventStereo)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo",
+          "video"
+        ],
+        "inputSetup": [
+          "stereo",
+          "video"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Continuous event-stream stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Temporal video stereo inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Video stereo"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2407.10831"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/mickeykang16/TemporalEventStereo"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2407.10831"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2407.10831"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2407.10831"
+        ]
+      }
+    },
+    "recsm": {
+      "summary": "Estimates frame-to-frame disparity residuals recursively to reuse prior video computations cleanly.",
+      "input": "Synchronized video stereo streams",
+      "output": "Recursive video stereo disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Recursive video stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Multi-frame temporal sequence",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Code (MIT)](https://github.com/Y0uchenZ/RecSM)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo",
+          "video"
+        ],
+        "inputSetup": [
+          "stereo",
+          "video"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Recursive video stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Temporal video stereo inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Video stereo"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2406.03333"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/Y0uchenZ/RecSM"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2406.03333"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2406.03333"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2406.03333"
+        ]
+      }
+    },
+    "mocha-stereo": {
+      "summary": "Preserves fine edge and thin-structure motifs in iterative stereo matching via Motif Channel Attention.",
+      "input": "Rectified stereo image pair",
+      "output": "High-frequency stereo disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "High-frequency stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Code (MIT)](https://github.com/ZYangChen/MoCha-Stereo)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "High-frequency stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2404.06842"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/ZYangChen/MoCha-Stereo"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2404.06842"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2404.06842"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2404.06842"
+        ]
+      }
+    },
+    "nmrf-stereo": {
+      "summary": "Performs variational neural MRF inference directly over disparity proposals for sharp, accurate stereo matching.",
+      "input": "Rectified stereo image pair",
+      "output": "Variational stereo disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Variational stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Code (MIT)](https://github.com/aeolusguan/NMRF)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Variational stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2403.11193"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/aeolusguan/NMRF"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2403.11193"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2403.11193"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2403.11193"
+        ]
+      }
+    },
+    "openstereo": {
+      "summary": "Open-source benchmark and unified codebase for stereo matching methods along with a StereoBase baseline.",
+      "input": "Rectified stereo image pair",
+      "output": "Unified stereo disparity benchmark and baseline.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Unified stereo disparity benchmark and baseline.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Code](https://github.com/XiandaGuo/OpenStereo)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Unified stereo disparity benchmark and baseline.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2312.00343"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/XiandaGuo/OpenStereo"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2312.00343"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2312.00343"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2312.00343"
+        ]
+      }
+    },
+    "vpp-stereo": {
+      "summary": "Projects sparse depth measurements or cues into virtual textured patterns across stereo pairs before matching.",
+      "input": "Rectified stereo image pair",
+      "output": "Depth-guided virtual active stereo disparity.",
+      "supervision": "Mixed",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Depth-guided virtual active stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Project](https://vppstereo.github.io) / [Code](https://github.com/bartn8/vppstereo)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "mixed",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Depth-guided virtual active stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2309.12315"
+        },
+        {
+          "label": "Project",
+          "url": "https://vppstereo.github.io"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/bartn8/vppstereo"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2309.12315"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2309.12315"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2309.12315"
+        ]
+      }
+    },
+    "dlnr": {
+      "summary": "Decouples hidden states and normalizes disparities inside LSTM refinement to retain fine edge structures.",
+      "input": "Rectified stereo image pair",
+      "output": "High-frequency stereo disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "High-frequency stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Code (MIT)](https://github.com/David-Zhao-1997/High-frequency-Stereo-Matching-Network)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "High-frequency stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Zhao_High-Frequency_Stereo_Matching_Network_CVPR_2023_paper.html"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/David-Zhao-1997/High-frequency-Stereo-Matching-Network"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://openaccess.thecvf.com/content/CVPR2023/html/Zhao_High-Frequency_Stereo_Matching_Network_CVPR_2023_paper.html"
+        ],
+        "perception.families": [
+          "https://openaccess.thecvf.com/content/CVPR2023/html/Zhao_High-Frequency_Stereo_Matching_Network_CVPR_2023_paper.html"
+        ],
+        "perception.scaleType": [
+          "https://openaccess.thecvf.com/content/CVPR2023/html/Zhao_High-Frequency_Stereo_Matching_Network_CVPR_2023_paper.html"
+        ]
+      }
+    },
+    "gated-stereo": {
+      "summary": "Combines time-of-flight gated intensity slices with wide-baseline stereo cues for long-range active depth estimation.",
+      "input": "Rectified stereo image pair",
+      "output": "Joint gated-active stereo depth.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Joint gated-active stereo depth.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "Paper only",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Joint gated-active stereo depth.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2305.12955"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2305.12955"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2305.12955"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2305.12955"
+        ]
+      }
+    },
+    "cgi-stereo": {
+      "summary": "Fuses multi-scale context features with lightweight 3D geometry volumes for fast, accurate stereo matching.",
+      "input": "Rectified stereo image pair",
+      "output": "Real-time stereo disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Real-time stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Code (MIT)](https://github.com/gangweiX/CGI-Stereo)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Real-time stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2301.02789"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/gangweiX/CGI-Stereo"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2301.02789"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2301.02789"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2301.02789"
+        ]
+      }
+    },
+    "temporalstereo": {
+      "summary": "Fuses coarse-to-fine single-frame cost volumes with warped temporal history for consistent video stereo depth.",
+      "input": "Synchronized video stereo streams",
+      "output": "Causal online video stereo disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Causal online video stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Multi-frame temporal sequence",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Project](https://youmi-zym.github.io/projects/TemporalStereo/) / [Code (Apache-2.0)](https://github.com/youmi-zym/TemporalStereo)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo",
+          "video"
+        ],
+        "inputSetup": [
+          "stereo",
+          "video"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Causal online video stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Temporal video stereo inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Video stereo"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2211.13755"
+        },
+        {
+          "label": "Project",
+          "url": "https://youmi-zym.github.io/projects/TemporalStereo/"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/youmi-zym/TemporalStereo"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2211.13755"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2211.13755"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2211.13755"
+        ]
+      }
+    },
+    "activezero": {
+      "summary": "Combines simulated active-stereo supervision with real temporal-IR reprojection self-supervision without real GT.",
+      "input": "Rectified stereo image pair",
+      "output": "Active-IR stereo disparity without real depth labels.",
+      "supervision": "Mixed",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Active-IR stereo disparity without real depth labels.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Project](https://www.liuisabella.com/ActiveZero/) / [Code](https://github.com/haosulab/ActiveZero)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "mixed",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Active-IR stereo disparity without real depth labels.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2112.02772"
+        },
+        {
+          "label": "Project",
+          "url": "https://www.liuisabella.com/ActiveZero/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/haosulab/ActiveZero"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2112.02772"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2112.02772"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2112.02772"
+        ]
+      }
+    },
+    "coex": {
+      "summary": "Excites 3D correlation cost volumes with lightweight top-k disparity selection for real-time stereo matching.",
+      "input": "Rectified stereo image pair",
+      "output": "Real-time stereo disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Real-time stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Code (GPL-3.0)](https://github.com/antabangun/coex)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Real-time stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2108.05773"
+        },
+        {
+          "label": "Code (GPL-3.0)",
+          "url": "https://github.com/antabangun/coex"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2108.05773"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2108.05773"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2108.05773"
+        ]
+      }
+    },
+    "cfnet": {
+      "summary": "Adaptively adjusts pixel-wise disparity search ranges via fused multi-scale cost volumes and variance estimation.",
+      "input": "Rectified stereo image pair",
+      "output": "Domain-generalizable stereo disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Domain-generalizable stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Code (MIT)](https://github.com/gallenszl/CFNet)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Domain-generalizable stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2104.04314"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/gallenszl/CFNet"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2104.04314"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2104.04314"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2104.04314"
+        ]
+      }
+    },
+    "pcw-net": {
+      "summary": "Builds domain-invariant multi-scale combination and warping cost volumes for strong cross-dataset stereo transfer.",
+      "input": "Rectified stereo image pair",
+      "output": "Cross-domain stereo disparity.",
+      "supervision": "Supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Cross-domain stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "[Code (MIT)](https://github.com/gallenszl/PCWNet)",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Cross-domain stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2006.12797"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/gallenszl/PCWNet"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2006.12797"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/2006.12797"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/2006.12797"
+        ]
+      }
+    },
+    "activestereonet": {
+      "summary": "Pioneers self-supervised active-stereo matching using window-normalized local contrast loss and invalidation.",
+      "input": "Rectified stereo image pair",
+      "output": "Self-supervised active IR stereo disparity.",
+      "supervision": "Self-supervised",
+      "robotEvidence": "Capture-processing reference; no closed-loop policy claimed",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "target": "Stereo depth estimation",
+      "outputRepresentation": "Self-supervised active IR stereo disparity.",
+      "coordinateFrame": "Reference camera",
+      "scale": "Metric depth conversion requires calibrated focal length and stereo baseline.",
+      "temporal": "Per stereo pair",
+      "evaluation": "Standard stereo benchmarks (Middlebury, KITTI, ETH3D, or domain sets)",
+      "policyInput": "Not a policy-learning method",
+      "implementation": "Paper only",
+      "limitations": "Predicted stereo depth is not a measured RGB-D stream; accurate intrinsics and baseline are required for metric scale.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "self-supervised",
+      "verified": "2026-12-07",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Self-supervised active IR stereo disparity.",
+        "scaleSource": "Known intrinsics and calibrated stereo baseline.",
+        "calibration": "Calibrated stereo extrinsics and intrinsics required for metric conversion.",
+        "temporal": "Independent pair inference",
+        "captureRelevance": "Stereo depth estimation reference for calibrated robotics or egocentric stereo rigs.",
+        "limitations": "Calibrated stereo baseline required for metric 3D reconstruction.",
+        "systemType": "Stereo matching"
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/1807.06009"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/1807.06009"
+        ],
+        "perception.families": [
+          "https://arxiv.org/abs/1807.06009"
+        ],
+        "perception.scaleType": [
+          "https://arxiv.org/abs/1807.06009"
+        ]
+      }
     }
   }
 }
