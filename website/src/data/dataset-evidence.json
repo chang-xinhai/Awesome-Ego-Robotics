@@ -19675,6 +19675,143 @@
           "https://arxiv.org/abs/2411.18025"
         ]
       }
+    },
+    "egohome": {
+      "observations": "Household egocentric RGB video clips.",
+      "labels": "12K+ temporal segments (subtasks, per-hand actions, per-hand captions) and 400K+ hand bounding boxes.",
+      "recordedSignals": [
+        "Vision"
+      ],
+      "formats": [
+        "Annotations",
+        "Video"
+      ],
+      "annotationType": "human",
+      "dataRole": "egocentric",
+      "access": "Public download",
+      "reportedScale": {
+        "clips": 137,
+        "hours": 2,
+        "annotations": 412000,
+        "scope": "~2 hours, 400K+ hand boxes, 12K temporal segments"
+      },
+      "tasks": [
+        "Temporal action segmentation",
+        "Hand localization",
+        "Per-hand captioning"
+      ],
+      "name": "EgoHome",
+      "summary": "137 household egocentric clips (~2 hours) with synchronized subtask boundaries, >400K hand bounding boxes, per-hand actions, and per-hand captions.",
+      "bodyCoverage": "Hands",
+      "limitations": "MIT-licensed benchmark harness and HuggingFace dataset PerceptronAI/EgoHome verified.",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.08218"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2612.08218v1"
+        },
+        {
+          "label": "Official code",
+          "url": "https://github.com/perceptron-ai-inc/egohome_public_release"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/PerceptronAI/EgoHome"
+        }
+      ],
+      "verified": "2026-12-08",
+      "fieldSources": {
+        "name": [
+          "https://arxiv.org/html/2612.08218v1"
+        ],
+        "summary": [
+          "https://arxiv.org/html/2612.08218v1"
+        ],
+        "observations": [
+          "https://arxiv.org/html/2612.08218v1"
+        ],
+        "labels": [
+          "https://arxiv.org/html/2612.08218v1"
+        ],
+        "recordedSignals": [
+          "https://arxiv.org/html/2612.08218v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2612.08218v1"
+        ],
+        "access": [
+          "https://arxiv.org/html/2612.08218v1"
+        ],
+        "reportedScale": [
+          "https://arxiv.org/html/2612.08218v1"
+        ]
+      }
+    },
+    "robo-emg": {
+      "observations": "Robot camera observations paired with 8-channel human teleoperator surface EMG.",
+      "labels": "Demonstrated robot action trajectories across 35 manipulation tasks.",
+      "recordedSignals": [
+        "Vision",
+        "EMG",
+        "State"
+      ],
+      "formats": [],
+      "annotationType": "measured",
+      "dataRole": "mixed",
+      "access": "Not verified",
+      "reportedScale": {
+        "episodes": 5500,
+        "tasks": 35,
+        "scope": "5,500 teleoperated demonstrations across 35 real and simulated tasks"
+      },
+      "tasks": [
+        "EMG-supervised VLA learning",
+        "Robot manipulation under occlusion"
+      ],
+      "name": "Robo-EMG",
+      "summary": "5,500 human-teleoperated manipulation demonstrations across 35 real and simulated tasks pairing 8-channel upper-limb EMG with observations and actions.",
+      "bodyCoverage": "Hands",
+      "limitations": "No public dataset download or repository verified at review.",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.39508"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2611.39508v1"
+        }
+      ],
+      "verified": "2026-12-08",
+      "fieldSources": {
+        "name": [
+          "https://arxiv.org/html/2611.39508v1"
+        ],
+        "summary": [
+          "https://arxiv.org/html/2611.39508v1"
+        ],
+        "observations": [
+          "https://arxiv.org/html/2611.39508v1"
+        ],
+        "labels": [
+          "https://arxiv.org/html/2611.39508v1"
+        ],
+        "recordedSignals": [
+          "https://arxiv.org/html/2611.39508v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2611.39508v1"
+        ],
+        "access": [
+          "https://arxiv.org/html/2611.39508v1"
+        ],
+        "reportedScale": [
+          "https://arxiv.org/html/2611.39508v1"
+        ]
+      }
     }
   }
 }

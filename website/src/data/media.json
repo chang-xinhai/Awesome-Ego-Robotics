@@ -20368,5 +20368,610 @@
     "imagePage": "https://arxiv.org/html/1807.06009v1#S2.F2",
     "imageAlt": "ActiveStereoNet self-supervised active stereo network architecture",
     "imageType": "Depth / correspondence method"
+  },
+  {
+    "id": "semg-rsi",
+    "name": "sEMG-RSI",
+    "summary": "Maps design choices for stateless 3D hand pose decoding from wrist sEMG across 2,278 experiments on Track 4 of the NeurIPS 2026 EEG/EMG challenge.",
+    "signals": [
+      "EMG"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/semg-rsi-cover-20261208.webp",
+    "credit": "sEMG-RSI authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/pdf/2612.08903#page=4",
+    "imagePage": "https://arxiv.org/pdf/2612.08903#page=4",
+    "imageAlt": "Human-governed recursive self-improvement harness for wrist sEMG-to-pose decoding (Figure 1, page 4)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "diffanchor",
+    "name": "DiffAnchor",
+    "summary": "Performs generative denoising over discrete 3D hand structural anchors rather than Gaussian joint coordinates for monocular 3D hand pose recovery.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/diffanchor-cover-20261208.webp",
+    "credit": "DiffAnchor authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.32513v1/figone6.png",
+    "imagePage": "https://arxiv.org/html/2611.32513v1#S1.F1",
+    "imageAlt": "Fig. 1: The main idea of DiffAnchor. (a) A diffusion model with the diffusion process qq and the reverse process pθp_{\\theta}. (b) Diffusion model for image generation task. (c) Our anchor-to-joint paradigm with the deno",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "re-jepa",
+    "name": "Re-JEPA",
+    "summary": "Couples latent JEPA target prediction with amplitude-phase signal reconstruction and gated state decoding for continuous sEMG hand pose tracking.",
+    "signals": [
+      "EMG"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/re-jepa-cover-20261208.webp",
+    "credit": "Re-JEPA authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.27299v2/assets/figure1.png",
+    "imagePage": "https://arxiv.org/html/2611.27299v2#S1.F1",
+    "imageAlt": "Figure 1: Three self-supervised paths and their supervision spaces. Left: (a) reconstruction learning supervises the recovery of masked observations in signal space; (b) JEPA matches continuous target representations com",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "johan",
+    "name": "JoHan",
+    "summary": "Jointly generates aligned 2D image-plane hand tracks and 3D MANO hand motion conditioned on monocular video features under severe occlusion.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/johan-cover-20261208.webp",
+    "credit": "JoHan authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2610.10512v1/JoHan_teaser.png",
+    "imagePage": "https://arxiv.org/html/2610.10512v1#S1.F1",
+    "imageAlt": "Figure 1: Joint motion generation and qualitative comparisons. Left: prior methods typically use per-frame pose estimates to condition or initialize global motion sequence reconstruction. JoHan jointly generates local 2D",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "evformer",
+    "name": "EVFormer",
+    "summary": "Fuses an egocentric RGB image with 200 ms of bilateral wrist sEMG via sequential bidirectional cross-attention to regress 44 bimanual joint angles.",
+    "signals": [
+      "Vision",
+      "EMG"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/evformer-cover-20261208.webp",
+    "credit": "EVFormer authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/pdf/2610.06970#page=2",
+    "imagePage": "https://arxiv.org/pdf/2610.06970#page=2",
+    "imageAlt": "EVFormer vision-EMG bidirectional bimanual hand pose estimation schematic (Figure 1, page 2)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "eformer",
+    "name": "EFormer",
+    "summary": "Augments a frozen sEMG tracking backbone with high-rate event features via locally time-aligned cross-attention and causal RoPE refinement.",
+    "signals": [
+      "EMG"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/eformer-cover-20261208.webp",
+    "credit": "EFormer authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/pdf/2609.38932#page=4",
+    "imagePage": "https://arxiv.org/pdf/2609.38932#page=4",
+    "imageAlt": "EFormer feature-correction architecture for continuous sEMG tracking (Figure 1, page 4)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "fhtp",
+    "name": "Functional Hand Type Prior",
+    "summary": "Leverages a grasp-function hand taxonomy as a semantic prior to jointly refine egocentric 3D hand pose and recognize manipulation actions.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/fhtp-cover-20261208.webp",
+    "credit": "Functional Hand Type Prior authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2609.34149v1/figure1_final.png",
+    "imagePage": "https://arxiv.org/html/2609.34149v1#S1.F1",
+    "imageAlt": "Figure 1: Examples of actions and corresponding hand types from the FPHA dataset [15]. While each action shares the goal of opening objects, the specific interactions between hands and each object are different. Further,",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "wrist-pressure-hand",
+    "name": "Beyond Gestures",
+    "summary": "Estimates full articulated 3D hand pose and finger contact forces in real time solely from four wrist-worn capacitive pressure arrays.",
+    "signals": [
+      "Tactile"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/wrist-pressure-hand-cover-20261208.webp",
+    "credit": "Beyond Gestures authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2609.16518v1/figures/teaser/1-spatula.jpg",
+    "imagePage": "https://arxiv.org/html/2609.16518v1#S0.F1",
+    "imageAlt": "Figure 1. Five frames from our end-to-end system running in real time. The user wears a wristband with four pressure-sensor arrays. The display behind the user shows, from bottom to top, the raw wristband pressure heatma",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "transhands",
+    "name": "TransHands",
+    "summary": "Adapts large-scale pretrained full-body 2D-to-3D human motion encoders to lift monocular 2D hand skeletons into 3D hand poses.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/transhands-cover-20261208.webp",
+    "credit": "TransHands authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2608.22341v1/img/framework.png",
+    "imagePage": "https://arxiv.org/html/2608.22341v1#S0.F1",
+    "imageAlt": "Figure 1: Framework Overview. TransHands bridges the domain gap between body and hand motion through a backbone-agnostic transfer learning strategy. We leverage (I) Body Motion Pre-training to capture spatio-temporal pri",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "hand-visibility-detector",
+    "name": "Hand Visibility Detector",
+    "summary": "Predicts per-joint occlusion/visibility masks for hands in cluttered or self-occluded scenes to filter unreliable 3D pose predictions.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/hand-visibility-detector-cover-20261208.webp",
+    "credit": "Hand Visibility Detector authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2608.11574v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2608.11574v1#S1.F1",
+    "imageAlt": "Figure 1: Overview of Hand Visibility Detector. Our model estimates per-joint visibility as a confidence score in [0,1][0,1]. Red indicates invisible joints, and green indicates visible joints.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "oasis-hand",
+    "name": "OASIS",
+    "summary": "Reconstructs animatable 3D Gaussian hand avatars from a single occluded image via visibility-conditioned point-image attention.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/oasis-hand-cover-20261208.webp",
+    "credit": "OASIS authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2607.29633v1/images/teaser.jpg",
+    "imagePage": "https://arxiv.org/html/2607.29633v1#S0.F1",
+    "imageAlt": "Figure 1. We introduce OASIS, a 3DGS-based one-shot hand avatar reconstruction model with efficient adaptation (∼\\sim5 minutes) and real-time rendering (∼\\sim390 FPS). We showcase a gallery of one-shot hand avatars that",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "exo2egopose",
+    "name": "Exo2EgoPose",
+    "summary": "Transfers exocentric hand demonstrations with global-to-local vision-language modulation to forecast future egocentric 3D hand poses.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/exo2egopose-cover-20261208.webp",
+    "credit": "Exo2EgoPose authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2607.15890v2/Fig_1_v4.png",
+    "imagePage": "https://arxiv.org/html/2607.15890v2#S1.F1",
+    "imageAlt": "Figure 1. Schematic of the VL-EHPF task and ideology of the proposed Exo2EgoPose Framework.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "hand-4dgs",
+    "name": "Hand-4DGS",
+    "summary": "Feed-forward predictor reconstructing dynamic 4D bimanual Gaussian hand geometry and appearance directly from monocular egocentric video.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/hand-4dgs-cover-20261208.webp",
+    "credit": "Hand-4DGS authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2606.19156v2/overview_compressed.png",
+    "imagePage": "https://arxiv.org/html/2606.19156v2#S2.F2",
+    "imageAlt": "Figure 2: Framework Overview. (a) Given an input sequence, a pretrained image encoder extracts per-frame visual tokens, which are processed by temporal convolution layers for hand pose, translation, and vertex embedding",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "stablehand",
+    "name": "StableHand",
+    "summary": "Uses quality-aware flow matching conditioned on visual and camera-pose cues to recover smooth world-space dual-hand trajectories under heavy occlusion.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/stablehand-cover-20261208.webp",
+    "credit": "StableHand authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2605.18553v2/teaser_v8.png",
+    "imagePage": "https://arxiv.org/html/2605.18553v2#S0.F1",
+    "imageAlt": "Figure 1: StableHand recovers world space dual-hand motion from egocentric video. We introduce StableHand, a quality-aware flow-matching framework driven by a per-component (wrist and fingers), per-hand quality signal 𝐪∈",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "egomax3d",
+    "name": "EgoMax3D",
+    "summary": "Estimates full-body 3D pose from head-mounted multi-view fisheye cameras and detects and corrects high-uncertainty joints from visual evidence.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/egomax3d-cover-20261208.webp",
+    "credit": "EgoMax3D authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.09386v1/figures/Overview_v6.png",
+    "imagePage": "https://arxiv.org/html/2612.09386v1#S1.F2",
+    "imageAlt": "Figure 2: Overview of EgoMax3D. The multi-view fisheye frames are encoded into image features by \\scriptsize1⃝, from which \\scriptsize2⃝ regresses the body pose with a per-joint uncertainty UU and a P-Label. The same fra",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "teamegowam",
+    "name": "TeamEgoWAM",
+    "summary": "Shared multi-agent egocentric world-action model jointly forecasting future 3D human actions, camera trajectories, and latent/video observations.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/teamegowam-cover-20261208.webp",
+    "credit": "TeamEgoWAM authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.08637v1/schematic.png",
+    "imagePage": "https://arxiv.org/html/2612.08637v1#S1.F2",
+    "imageAlt": "Figure 2: The overall framework of TeamEgoWAM. (1) Observe. Each agent provides five history frames of egocentric RGB, 3D action (body joints and camera pose). Depth Anything 3 [28] and SAM 3 [7] lift the observed frames",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "cadence-hmr",
+    "name": "CADENCE",
+    "summary": "Combines a shared visual encoder and kinematic-aware temporal refinement to recover smooth whole-body SMPL-X meshes without oversmoothing fine hand motion.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/cadence-hmr-cover-20261208.webp",
+    "credit": "CADENCE authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.26783v2/cadence_architecture.png",
+    "imagePage": "https://arxiv.org/html/2611.26783v2#S3.F1",
+    "imageAlt": "Figure 1: CADENCE overview. The shared visual encoder and structured decoder estimate per-frame SMPL-X parameters with iterative spatial feedback. High-resolution hand crops reuse the encoder with hand-specific LoRA adap",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "egohmp",
+    "name": "EgoHMP",
+    "summary": "Replaces explicit gaze hardware with egocentric visual-head-motion alignment and contact-aware diffusion to forecast 3D scene-grounded human motion.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/egohmp-cover-20261208.webp",
+    "credit": "EgoHMP authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.13654v1/EgoMotion_teaser.png",
+    "imagePage": "https://arxiv.org/html/2611.13654v1#S0.F1",
+    "imageAlt": "Figure 1: EgoHMP captures human intent through synergistic egocentric observations and head motions, and reveals interaction concepts by combining the scene and human interaction regions, thereby envisioning the interact",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "hoi-gpt",
+    "name": "HOI-GPT",
+    "summary": "Uses a multimodal reasoning agent to diagnose contact states, initialized poses, and occlusion failures and orchestrate 4D hand-object reconstruction.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/hoi-gpt-cover-20261208.webp",
+    "credit": "HOI-GPT authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.11062v1/method_overview.png",
+    "imagePage": "https://arxiv.org/html/2612.11062v1#S0.F1",
+    "imageAlt": "Figure 2: Overview of HOI-GPT. A multimodal agent analyzes the initialized hand–object sequence, selects anchor-level geometric edits, and reviews their outcomes through execution feedback. Accepted anchors guide hand-co",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "physgenhoi",
+    "name": "PhysGenHOI",
+    "summary": "Generates physics-verified 3D object states and fitted hand motion in simulation to condition and reward physically plausible HOI video generation.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/physgenhoi-cover-20261208.webp",
+    "credit": "PhysGenHOI authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.02329v2/framework_fig.png",
+    "imagePage": "https://arxiv.org/html/2612.02329v2#S0.F1",
+    "imageAlt": "Figure 2: PhysGenHOI. The input is a text description of a hand–object interaction, a physical condition, and a first-frame image. The Physics Agent reasons about the physics, models the scene in a simulator, and writes",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "nism",
+    "name": "NiSM",
+    "summary": "Estimates per-finger contact forces during grasping using only a thumb-mounted IMU and single-channel wrist EMG via neuro-inspired gating.",
+    "signals": [
+      "IMU",
+      "EMG"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/nism-cover-20261208.webp",
+    "credit": "NiSM authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.39611v1/figures/nips_system_design_v1.png",
+    "imagePage": "https://arxiv.org/html/2611.39611v1#S2.F1",
+    "imageAlt": "Figure 1: Minimalist Ring-Watch system for finger force sensing.(a) Hand interaction during grasping. (b–c) Custom ring with embedded IMU. (d) Watch with integrated EMG sensor. (e) Full setup with ground-truth force sens",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "lynnreal-hand",
+    "name": "LynnReal-Hand",
+    "summary": "Streaming bidirectional interactive world model generating coherent first-person visual consequences driven by continuous 3D hand control signals.",
+    "signals": [
+      "Vision",
+      "State"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/lynnreal-hand-cover-20261208.webp",
+    "credit": "LynnReal-Hand authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.21479v2/overview.png",
+    "imagePage": "https://arxiv.org/html/2611.21479v2#S0.F1",
+    "imageAlt": "Figure 2: Overview of LynnReal-Hand. Stage I learns a hand-aware bidirectional model; Stage II adapts it to few-step causal generation with clean history; Stage III distills self-rollouts using high-noise video and backg",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "graze",
+    "name": "GRAZE",
+    "summary": "Synthesizes hand-object approaching and grasping motion on unseen 3D objects directly from human gaze rays using GeoGaze geometric encodings on HOT3D.",
+    "signals": [
+      "Gaze",
+      "State"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/graze-cover-20261208.webp",
+    "credit": "GRAZE authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.21104v1/overview_v7.png",
+    "imagePage": "https://arxiv.org/html/2611.21104v1#S3.F2",
+    "imageAlt": "Figure 2: GRAZE overview. (a) For one recorded gaze ray, expressed in the initial object frame, GeoGaze scores each BPS basis point by ray closeness grayg^{\\mathrm{ray}} and displacement alignment gdirg^{\\mathrm{dir}}, b",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "toucheworld",
+    "name": "TouchéWorld",
+    "summary": "Causal autoregressive world model jointly conditioned on camera pose and 3D hand motion using completed EgoSuite annotations for online exploration.",
+    "signals": [
+      "Vision",
+      "State"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/toucheworld-cover-20261208.webp",
+    "credit": "TouchéWorld authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.06061v1/sec/img/First.png",
+    "imagePage": "https://arxiv.org/html/2611.06061v1#S0.F1",
+    "imageAlt": "Figure 1: From camera-guided exploration to continuous hand–world interaction. Camera control allows users to navigate generated environments, while hand motion provides a fine-grained action channel for interacting with",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "golf-show3d",
+    "name": "GOLF",
+    "summary": "First-place HANDS@ECCV 2026 SHOW3D solution combining global DINOv3 context, local hand/object tokens, and Plucker-ray geometry from calibrated ego stereo.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/golf-show3d-cover-20261208.webp",
+    "credit": "GOLF authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2609.08607v2/figures/golf_architecture.png",
+    "imagePage": "https://arxiv.org/html/2609.08607v2#S1.F1",
+    "imageAlt": "Figure 1: Overview of GOLF. A shared LoRA-adapted DINOv3 encoder processes synchronized headset views. The locator predicts square hand/object regions, and the FieldTransformer decodes 42 joint vectors from global tokens",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "harmohoi",
+    "name": "HarmoHOI",
+    "summary": "Jointly harmonizes 2D multi-view appearance consistency and physically plausible 3D hand-object motion via hybrid curriculum learning.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/harmohoi-cover-20261208.webp",
+    "credit": "HarmoHOI authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2607.17097v2/fig/teaser2.png",
+    "imagePage": "https://arxiv.org/html/2607.17097v2#S0.F1",
+    "imageAlt": "Figure 1. Our HarmoHOI jointly models the consistency between 2D visual appearance and 3D motion, and learns the synchronization of multi-view epipolar geometry. Consequently, it can not only generate a single-view HOI v",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "get-a-grip",
+    "name": "Get a Grip",
+    "summary": "Defines and solves Hand-Object Stable Grasp Reconstruction (HO-SGR) over holding intervals in egocentric EPIC-KITCHENS and ARCTIC videos.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/get-a-grip-cover-20261208.webp",
+    "credit": "Get a Grip authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2312.15719v2/figures/teaser_landscape.png",
+    "imagePage": "https://arxiv.org/html/2312.15719v2#S1.F1",
+    "imageAlt": "Figure 1: Two stable grasp sequences from EPIC-Grasps for a bottle (left) and bowl (right). We show sample frames (top) and reconstructions (bottom). Right: for each reconstruction, we show the rotated view, along with t",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "hear-the-contact",
+    "name": "Hear the Contact",
+    "summary": "Uses human hand motion together with recorded contact sound and a learned differentiable acoustic world model to optimize dexterous robot hand trajectories.",
+    "signals": [
+      "Vision",
+      "Audio"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/hear-the-contact-cover-20261208.webp",
+    "credit": "Hear the Contact authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.09437v1/fig_setup.jpg",
+    "imagePage": "https://arxiv.org/html/2612.09437v1#S3.F1",
+    "imageAlt": "Fig. 1: The station of the demonstrations, which the simulation models: the 7-DoF arm with the dexterous hand (left), one stereo camera above the arm’s base and one across the table, the audio recorder on the tripod at t",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "hoc2r",
+    "name": "HOC2R",
+    "summary": "Combines frozen DINOv3 and SAM 2.1 with learned association and contact heads to extract count-aware or two-finger contact trajectories from human video.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/hoc2r-cover-20261208.webp",
+    "credit": "HOC2R authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.08920v1/figures/figure_2/bright/inference_proposals.png",
+    "imagePage": "https://arxiv.org/html/2611.08920v1#S3.F1",
+    "imageAlt": "Figure 2: HOC2R inference architecture. Shared outputs comprise contact-region proposal boxes, per-box touch scores, an enclosing-region contact-count prediction, and a whole-image contact-likelihood heatmap. Count-aware",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "embody-locomanip",
+    "name": "EMBODY",
+    "summary": "Converts single casual egocentric human demonstrations into physically feasible whole-body humanoid loco-manipulation behaviors validated on real robots.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/embody-locomanip-cover-20261208.webp",
+    "credit": "EMBODY authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.10702v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.10702v1#S1.F1",
+    "imageAlt": "Fig. 1: From one egocentric recording to a real humanoid pushing a cart. From smart-glasses video alone (top), EMBODY reconstructs the wearer’s motion and the cart’s 3D model and trajectory at real-world scale, then opti",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "conact",
+    "name": "ConAct",
+    "summary": "Represents manipulation actions via extracted 3D finger-object contact points and trajectories from egocentric human videos for multi-fingered robot policies.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/conact-cover-20261208.webp",
+    "credit": "ConAct authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.09925v1/fig1-overview.png",
+    "imagePage": "https://arxiv.org/html/2612.09925v1#S1.F1",
+    "imageAlt": "Figure 1: ConAct. (Left) We learn from egocentric human videos, i.e., a large pretraining corpus and our own demonstrations. (Middle) From each video, we extract the 3D points of the hands and the objects together with a",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "ego2multi",
+    "name": "Ego2Multi",
+    "summary": "Captures head-mounted RGB-D human demonstrations and bridges viewpoint and embodiment gaps for zero-shot multi-view robot manipulation policies.",
+    "signals": [
+      "Vision",
+      "Depth"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/ego2multi-cover-20261208.webp",
+    "credit": "Ego2Multi authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.09895v1/framework.png",
+    "imagePage": "https://arxiv.org/html/2612.09895v1#S2.F2",
+    "imageAlt": "Fig. 2: Ego2Multi framework. Post-training (top) pairs recorded egocentric frames and calibrated MuJoCo side views with shared ICT in marker frame MM to supervise flow-matching action prediction. Zero-shot deployment (bo",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "dexwam",
+    "name": "DexWAM",
+    "summary": "Pretrains a general dexterous world-action model across 50,000+ hours of curated, retargeted egocentric human demonstrations for real robot control.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/dexwam-cover-20261208.webp",
+    "credit": "DexWAM authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.09718v1/dataset.png",
+    "imagePage": "https://arxiv.org/html/2612.09718v1#S0.F1",
+    "imageAlt": "Figure 2: Distribution analysis of pre-training dataset. We present the distribution and frequencies of representative manipulation skills in the pre-training dataset, highlighting its coverage of a wide range of dextero",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "soundmimic",
+    "name": "SoundMimic",
+    "summary": "Feedback policy tracking unseen human hand motion and recorded contact acoustics via a differentiable acoustic world model for millisecond dexterous taps.",
+    "signals": [
+      "Vision",
+      "Audio"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/soundmimic-cover-20261208.webp",
+    "credit": "SoundMimic authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.09444v1/fig_setup.jpg",
+    "imagePage": "https://arxiv.org/html/2612.09444v1#S3.F1",
+    "imageAlt": "Fig. 1: The recording station: the arm with the hand (left), one stereo camera on the post above the arm’s base and one on a tripod across the table, the audio recorder on a tripod (right), and on the cloth over the foam",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "jev-wam",
+    "name": "JEV-WAM",
+    "summary": "Encodes uncalibrated bare-hand human ego demonstrations and robot trajectories into unified EGO virtual-gripper sequences for closed-loop in-context imitation.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/jev-wam-cover-20261208.webp",
+    "credit": "JEV-WAM authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.09104v1/fig1_teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.09104v1#S0.F1",
+    "imageAlt": "Figure 1: Overview of JEV-WAM. Left: given bare-hand demonstrations and no paired human-robot data, JEV-WAM outperforms video-prompted world action models post-trained on up to 240 pairs (top), and retains most of its su",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "dexfit",
+    "name": "DexFIT",
+    "summary": "16-DoF mechanically isomorphic wearable glove with fingertip tactile sensing transferring proportional human contact forces directly to a robot hand.",
+    "signals": [
+      "Tactile",
+      "State"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/dexfit-cover-20261208.webp",
+    "credit": "DexFIT authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.10136v1/figure_1_final.png",
+    "imagePage": "https://arxiv.org/html/2612.10136v1#S1.F1",
+    "imageAlt": "Fig. 1: The DexFIT system enables real-time contact force transfer via a kinematically isomorphic glove during data collection and achieves stable autonomous manipulation by integrating a Diffusion Policy with adaptive f",
+    "imageType": "Published author figure",
+    "form": "Glove",
+    "coverage": "Hands",
+    "tracking": "16-DoF mechanically isomorphic joint encoders and fingertip tactile arrays"
+  },
+  {
+    "id": "handumi",
+    "name": "HandUMI",
+    "summary": "Modular USD 557 hand-worn parallel-jaw capture interface with Quest/PICO tracking and swappable robot fingertips retargeted to seven bimanual arms.",
+    "signals": [
+      "Vision",
+      "State"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/handumi-cover-20261208.webp",
+    "credit": "HandUMI authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.22146v1/figures/handumi_overview.png",
+    "imagePage": "https://arxiv.org/html/2611.22146v1#S1.F1",
+    "imageAlt": "Figure 1: HandUMI. Left: robot-free capture with the hand-worn device (fisheye camera, servo encoder, swappable fingertips) tracked by PICO 4 Ultra or Meta Quest controllers. Right: recorded trajectories retargeted in si",
+    "imageType": "Published author figure",
+    "form": "Glove",
+    "coverage": "Hands",
+    "tracking": "Quest 3S / PICO controller pose tracking and gripper aperture encoders"
+  },
+  {
+    "id": "egohome",
+    "name": "EgoHome",
+    "summary": "137 household egocentric clips (~2 hours) with synchronized subtask boundaries, >400K hand bounding boxes, per-hand actions, and per-hand captions.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/egohome-cover-20261208.webp",
+    "credit": "EgoHome authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.08218v1/figures/annotation_types_red_colander.png",
+    "imagePage": "https://arxiv.org/html/2612.08218v1#S3.F1",
+    "imageAlt": "Figure 1: Four synchronized annotation types. The panels show the same frame from a sink-cleaning clip in EgoHome with hand boxes (top left), the current subtask (top right), categorical hand actions (bottom left), and f",
+    "imageType": "Published author figure",
+    "coverage": "Hands"
+  },
+  {
+    "id": "robo-emg",
+    "name": "Robo-EMG",
+    "summary": "5,500 human-teleoperated manipulation demonstrations across 35 real and simulated tasks pairing 8-channel upper-limb EMG with observations and actions.",
+    "signals": [
+      "Vision",
+      "EMG",
+      "State"
+    ],
+    "reviewed": "2026-12-08",
+    "image": "images/catalog/robo-emg-cover-20261208.webp",
+    "credit": "Robo-EMG authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.39508v1/sec/figures/robo_emg_fig1_final.png",
+    "imagePage": "https://arxiv.org/html/2611.39508v1#S1.F1",
+    "imageAlt": "Figure 1: Overview of Robo-EMG. (a) We collect 5,500 human-teleoperated demonstrations paired with eight-channel EMG: 4,500 real-world and 1,000 simulated trajectories. (b) Temporally aligned EMG embeddings provide auxil",
+    "imageType": "Published author figure",
+    "coverage": "Hands"
   }
 ]

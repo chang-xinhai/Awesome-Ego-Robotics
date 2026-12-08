@@ -22204,6 +22204,771 @@
           "url": "https://mks0601.github.io/ReInterHand/"
         }
       ]
+    },
+    "semg-rsi": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "No public code or checkpoints linked at review.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.08903"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2612.08903v1"
+        }
+      ]
+    },
+    "diffanchor": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "No public code or weights linked at review.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.32513"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2611.32513v1"
+        }
+      ]
+    },
+    "re-jepa": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "No public code or checkpoints linked at review.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.27299"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2611.27299v2"
+        }
+      ]
+    },
+    "johan": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "No public code or weights linked at review.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2610.10512"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2610.10512v1"
+        }
+      ]
+    },
+    "evformer": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "No standalone method repository linked.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2610.06970"
+        }
+      ]
+    },
+    "eformer": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "No public code or weights linked at review.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.38932"
+        }
+      ]
+    },
+    "fhtp": {
+      "status": "unknown",
+      "availability": "Published paper and project page",
+      "softwareStatus": "Project page online; source repository not linked.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.34149"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2609.34149v1"
+        },
+        {
+          "label": "Official project",
+          "url": "https://kuai-lab.github.io/bmvc2023fhtp"
+        }
+      ]
+    },
+    "wrist-pressure-hand": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Proprietary research hardware; no public release verified.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.16518"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2609.16518v1"
+        }
+      ]
+    },
+    "transhands": {
+      "status": "partial",
+      "availability": "Research code",
+      "softwareStatus": "Public repository verified with training, config, and source modules (custom LICENSE).",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2608.22341"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2608.22341v1"
+        },
+        {
+          "label": "Official code",
+          "url": "https://github.com/picciolimilo/TransHands"
+        }
+      ]
+    },
+    "hand-visibility-detector": {
+      "status": "partial",
+      "availability": "Research code",
+      "softwareStatus": "Public Python demo and inference repository verified (122 stars; no LICENSE file).",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2608.11574"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2608.11574v1"
+        },
+        {
+          "label": "Official code",
+          "url": "https://github.com/ryhara/hand_visibility_detector"
+        }
+      ]
+    },
+    "oasis-hand": {
+      "status": "open",
+      "availability": "Open-source code (Apache-2.0)",
+      "softwareStatus": "Apache-2.0 repository with LHM module, configs, engine, and example data.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2607.29633"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2607.29633v1"
+        },
+        {
+          "label": "Official code",
+          "url": "https://github.com/ivyyy77/OASIS"
+        }
+      ],
+      "commercial": true
+    },
+    "exo2egopose": {
+      "status": "unknown",
+      "availability": "Accepted paper (code repo placeholder)",
+      "softwareStatus": "GitHub repository verified as README-only placeholder at review.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2607.15890"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2607.15890v2"
+        },
+        {
+          "label": "Repository placeholder",
+          "url": "https://github.com/ZhaofengSHI/Exo2EgoPose"
+        }
+      ]
+    },
+    "hand-4dgs": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "No public code repository linked at review.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2606.19156"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2606.19156v2"
+        }
+      ]
+    },
+    "stablehand": {
+      "status": "partial",
+      "availability": "Research code and project page",
+      "softwareStatus": "Public GitHub code verified (64 stars, data loaders, diffusion modules, demo script).",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2605.18553"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2605.18553v2"
+        },
+        {
+          "label": "Official project",
+          "url": "https://huajian-zeng.github.io/projects/stablehand/"
+        },
+        {
+          "label": "Official code",
+          "url": "https://github.com/huajian-zeng/stablehand"
+        }
+      ]
+    },
+    "egomax3d": {
+      "status": "unknown",
+      "availability": "Research paper and project page",
+      "softwareStatus": "Project page verified; code not linked at review.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.09386"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2612.09386v1"
+        },
+        {
+          "label": "Official project",
+          "url": "https://dongludeeplearning.github.io/EgoMax3D.html"
+        }
+      ]
+    },
+    "teamegowam": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Code stated to release upon publication; not yet linked.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.08637"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2612.08637v1"
+        }
+      ]
+    },
+    "cadence-hmr": {
+      "status": "partial",
+      "availability": "Research code and project page",
+      "softwareStatus": "Public GitHub code verified (demo, eval, cadence modules).",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.26783"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2611.26783v2"
+        },
+        {
+          "label": "Official project",
+          "url": "https://keniel123.github.io/cadence"
+        },
+        {
+          "label": "Official code",
+          "url": "https://github.com/keniel123/cadence"
+        }
+      ]
+    },
+    "egohmp": {
+      "status": "partial",
+      "availability": "Research code",
+      "softwareStatus": "Public GitHub code verified (EgoHMP-main module, assets).",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.13654"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2611.13654v1"
+        },
+        {
+          "label": "Official code",
+          "url": "https://github.com/zhaoxinv587/EgoHMP"
+        }
+      ]
+    },
+    "hoi-gpt": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "No public code repository linked at review.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.11062"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2612.11062v1"
+        }
+      ]
+    },
+    "physgenhoi": {
+      "status": "unknown",
+      "availability": "Research paper and project page",
+      "softwareStatus": "Project page verified; standalone source code not linked.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.02329"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2612.02329v2"
+        },
+        {
+          "label": "Official project",
+          "url": "https://binzhuxie.github.io/PhysGenHOI/"
+        }
+      ]
+    },
+    "nism": {
+      "status": "open",
+      "availability": "Open-source code (MIT)",
+      "softwareStatus": "MIT-licensed repository verified with evaluation scripts and baselines.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.39611"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2611.39611v1"
+        },
+        {
+          "label": "Official code",
+          "url": "https://github.com/3525starmoon-glitch/NiSM"
+        }
+      ],
+      "commercial": true
+    },
+    "lynnreal-hand": {
+      "status": "partial",
+      "availability": "Public code and HuggingFace checkpoints",
+      "softwareStatus": "GitHub repository (278 stars) and HuggingFace Base/Fast checkpoints verified.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.21479"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2611.21479v2"
+        },
+        {
+          "label": "Official code",
+          "url": "https://github.com/LynnReal-AI/LynnReal"
+        },
+        {
+          "label": "Model weights",
+          "url": "https://huggingface.co/shaohao011/LynnReal-Hand-Base-1.0"
+        }
+      ]
+    },
+    "graze": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "No public code or benchmark download verified at review.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.21104"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2611.21104v1"
+        }
+      ]
+    },
+    "toucheworld": {
+      "status": "partial",
+      "availability": "Public code, weights, and ToucheBench dataset",
+      "softwareStatus": "Verified GitHub code, HuggingFace model YJAYJA/ToucheWorld, and dataset ToucheBench.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.06061"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2611.06061v1"
+        },
+        {
+          "label": "Official project",
+          "url": "https://haoyangjang.github.io/toucheworld/"
+        },
+        {
+          "label": "Official code",
+          "url": "https://github.com/yjainqdc/ToucheWorld/"
+        },
+        {
+          "label": "Model checkpoint",
+          "url": "https://huggingface.co/YJAYJA/ToucheWorld"
+        },
+        {
+          "label": "ToucheBench dataset",
+          "url": "https://huggingface.co/datasets/YJAYJA/ToucheBench"
+        }
+      ]
+    },
+    "golf-show3d": {
+      "status": "open",
+      "availability": "Open-source code (Apache-2.0)",
+      "softwareStatus": "Apache-2.0 GitHub repo verified with configs, assets, NOTICE, and CITATION.cff.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.08607"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2609.08607v2"
+        },
+        {
+          "label": "Official code",
+          "url": "https://github.com/JIIOV-Embodied/GOLF"
+        }
+      ],
+      "commercial": true
+    },
+    "harmohoi": {
+      "status": "unknown",
+      "availability": "Research paper and project page",
+      "softwareStatus": "Project webpage verified; source code not linked.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2607.17097"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2607.17097v2"
+        },
+        {
+          "label": "Official project",
+          "url": "https://droliven.github.io/HarmoHOI_project"
+        }
+      ]
+    },
+    "get-a-grip": {
+      "status": "unknown",
+      "availability": "Research paper and project page",
+      "softwareStatus": "Project page online; code repository not verified.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2312.15719"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2312.15719v2"
+        },
+        {
+          "label": "Official project",
+          "url": "https://zhifanzhu.github.io/getagrip"
+        }
+      ]
+    },
+    "hear-the-contact": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "No public code or hardware dataset linked at review.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.09437"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2612.09437v1"
+        }
+      ]
+    },
+    "hoc2r": {
+      "status": "partial",
+      "availability": "Research code and dataset repo",
+      "softwareStatus": "Verified GitHub code repo with workflow/checkpoints/examples and HOC2R-Dataset repo.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.08920"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2611.08920v1"
+        },
+        {
+          "label": "Official code",
+          "url": "https://github.com/liszzzzt/HOC2R"
+        },
+        {
+          "label": "Dataset repository",
+          "url": "https://github.com/liszzzzt/HOC2R-Dataset"
+        }
+      ]
+    },
+    "embody-locomanip": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "No public code verified at review.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.10702"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2612.10702v1"
+        }
+      ]
+    },
+    "conact": {
+      "status": "unknown",
+      "availability": "Research paper and project page",
+      "softwareStatus": "Project webpage verified; code repository not yet linked.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.09925"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2612.09925v1"
+        },
+        {
+          "label": "Official project",
+          "url": "https://beomjun02.github.io/conact"
+        }
+      ]
+    },
+    "ego2multi": {
+      "status": "partial",
+      "availability": "Research code",
+      "softwareStatus": "Verified GitHub repository with ego2multi, engine, and hardware folders.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.09895"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2612.09895v1"
+        },
+        {
+          "label": "Official code",
+          "url": "https://github.com/LogSSim/Ego2Multi"
+        }
+      ]
+    },
+    "dexwam": {
+      "status": "partial",
+      "availability": "Open-source code (MIT) and project page",
+      "softwareStatus": "MIT-licensed GitHub code and project page verified; 50K-hour checkpoints not linked yet.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.09718"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2612.09718v1"
+        },
+        {
+          "label": "Official project",
+          "url": "https://zhaorw02.github.io/DexWAM"
+        },
+        {
+          "label": "Official code",
+          "url": "https://github.com/zhaorw02/DexWAM"
+        }
+      ]
+    },
+    "soundmimic": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "No public code or checkpoints linked at review.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.09444"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2612.09444v1"
+        }
+      ]
+    },
+    "jev-wam": {
+      "status": "open",
+      "availability": "Open-source code (Apache-2.0), weights, and dataset",
+      "softwareStatus": "Apache-2.0 GitHub code plus HuggingFace model wenqqqq/JEV-WAM and dataset verified.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.09104"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2612.09104v1"
+        },
+        {
+          "label": "Official project",
+          "url": "https://primorlee.github.io/JEV-WAM/"
+        },
+        {
+          "label": "Official code",
+          "url": "https://github.com/primorLee/JEV-WAM"
+        },
+        {
+          "label": "Model weights",
+          "url": "https://huggingface.co/wenqqqq/JEV-WAM"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/wenqqqq/JEV-WAM"
+        }
+      ],
+      "commercial": true
+    },
+    "dexfit": {
+      "status": "unknown",
+      "availability": "Published paper and project page",
+      "softwareStatus": "Project page online; hardware/CAD release not linked at review.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.10136"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2612.10136v1"
+        },
+        {
+          "label": "Official project",
+          "url": "https://jaylee00.github.io/Dex-FIT/"
+        }
+      ]
+    },
+    "handumi": {
+      "status": "partial",
+      "availability": "HuggingFace assets (Apache-2.0 claimed in paper)",
+      "softwareStatus": "HuggingFace organization murobotics verified (HTTP 200); paper states Apache-2.0 hardware and software release.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.22146"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2611.22146v1"
+        },
+        {
+          "label": "HuggingFace organization",
+          "url": "https://huggingface.co/murobotics"
+        }
+      ]
+    },
+    "egohome": {
+      "status": "open",
+      "availability": "Open-source evaluator (MIT) and HuggingFace dataset",
+      "softwareStatus": "MIT-licensed benchmark harness and HuggingFace dataset PerceptronAI/EgoHome verified.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.08218"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2612.08218v1"
+        },
+        {
+          "label": "Official code",
+          "url": "https://github.com/perceptron-ai-inc/egohome_public_release"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/PerceptronAI/EgoHome"
+        }
+      ],
+      "commercial": true
+    },
+    "robo-emg": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "No public dataset download or repository verified at review.",
+      "verified": "2026-12-08",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.39508"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2611.39508v1"
+        }
+      ]
     }
   }
 }

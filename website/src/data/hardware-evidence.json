@@ -5443,6 +5443,80 @@
         }
       ],
       "verified": "2026-11-30"
+    },
+    "dexfit": {
+      "interface": "dexfit",
+      "interfaceForms": [
+        "Glove"
+      ],
+      "poseTracking": "Direct joint-to-joint 16-DoF kinematically isomorphic angle measurement",
+      "vision": "Vision-free diffusion policy / external setup",
+      "tactile": {
+        "status": "yes",
+        "detail": "Integrated magnetic fingertip tactile sensors on operator glove and robot hand"
+      },
+      "forceTorque": {
+        "status": "yes",
+        "detail": "Proportional contact force generation and adaptive force control"
+      },
+      "bodyCoverage": "Hands",
+      "observationSignals": [
+        "Tactile",
+        "State"
+      ],
+      "captureComponents": "16-DoF wearable kinematically isomorphic glove with integrated fingertip tactile sensing",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.10136"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2612.10136v1"
+        },
+        {
+          "label": "Official project",
+          "url": "https://jaylee00.github.io/Dex-FIT/"
+        }
+      ],
+      "verified": "2026-12-08"
+    },
+    "handumi": {
+      "interface": "handumi",
+      "interfaceForms": [
+        "Glove"
+      ],
+      "poseTracking": "Quest 3S / PICO controller 6-DoF wrist tracking plus finger-aperture encoder",
+      "vision": "Optional wrist stereo camera (ZED Mini) and headset cameras",
+      "tactile": {
+        "status": "unknown",
+        "detail": "Not reported"
+      },
+      "forceTorque": {
+        "status": "unknown",
+        "detail": "Not reported"
+      },
+      "bodyCoverage": "Hands",
+      "observationSignals": [
+        "Vision",
+        "State"
+      ],
+      "captureComponents": "Hand-worn parallel-jaw interface with swappable fingertips, encoder, and VR controller mount",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.22146"
+        },
+        {
+          "label": "Paper HTML",
+          "url": "https://arxiv.org/html/2611.22146v1"
+        },
+        {
+          "label": "HuggingFace organization",
+          "url": "https://huggingface.co/murobotics"
+        }
+      ],
+      "verified": "2026-12-08"
     }
   }
 }
