@@ -22969,6 +22969,1034 @@
           "url": "https://arxiv.org/html/2611.39508v1"
         }
       ]
+    },
+    "egocentric-slam-capture-replay": {
+      "status": "unknown",
+      "availability": "Research study",
+      "softwareStatus": "No public replay harness or code link found in arXiv preprint at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.08049"
+        }
+      ]
+    },
+    "diff3r": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Project page published; no public code or checkpoint repository linked at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.15485v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://cvlab-kaist.github.io/DiFF3R"
+        }
+      ]
+    },
+    "loft": {
+      "status": "open",
+      "availability": "Open-source method",
+      "softwareStatus": "Apache-2.0 code repository with model, inference scripts and Hugging Face weights released.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.12494v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://horizonrobotics.github.io/robot_lab/loft"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/HorizonRobotics/LoFT"
+        },
+        {
+          "label": "Weights",
+          "url": "https://huggingface.co/Svithjod/LoFT"
+        }
+      ]
+    },
+    "loopvim": {
+      "status": "partial",
+      "availability": "Research method / tool",
+      "softwareStatus": "Primary repository is Apache-2.0 with VGGT-derived modules and optional non-commercial evaluation checkpoint terms.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.11715v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://rover-xingyu.github.io/LoopViM"
+        },
+        {
+          "label": "Code (Apache-2.0, mixed third-party)",
+          "url": "https://github.com/Inception3D/LoopViM"
+        },
+        {
+          "label": "Weights",
+          "url": "https://huggingface.co/Inception3D/LoopViM"
+        }
+      ]
+    },
+    "loopmap": {
+      "status": "partial",
+      "availability": "Research method / tool",
+      "softwareStatus": "Public Python package, SLAM/SfM demos and Hugging Face weights released under FAIR Noncommercial Research License.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.10865"
+        },
+        {
+          "label": "Project",
+          "url": "https://facebookresearch.github.io/loopmap/"
+        },
+        {
+          "label": "Code (FAIR Noncommercial)",
+          "url": "https://github.com/facebookresearch/loopmap"
+        },
+        {
+          "label": "Weights",
+          "url": "https://huggingface.co/facebook/loopmap"
+        }
+      ]
+    },
+    "vsurf": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Project page published; companion GitHub repository currently holds README and visual assets only.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.10398v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://v-surf.github.io/"
+        }
+      ]
+    },
+    "loopt3": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Project page published; linked MIT GitHub repository currently holds README and LICENSE only.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.03196v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://michigan-traffic-lab.github.io/LoopT3"
+        }
+      ]
+    },
+    "rev3r": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Theory and native input-correction study; no public code release verified at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.00823v1"
+        }
+      ]
+    },
+    "keystone-sfm": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Project page listed; source repository link not yet released at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.39121v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://keystone-refine.github.io/"
+        }
+      ]
+    },
+    "loopvggt": {
+      "status": "open",
+      "availability": "Open-source method",
+      "softwareStatus": "MIT-licensed inference repository, ETH3D evaluation scripts and Hugging Face weights released.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.38227"
+        },
+        {
+          "label": "Project",
+          "url": "https://visionary-laboratory.github.io/LoopVGGT/"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/Visionary-Laboratory/LoopVGGT"
+        },
+        {
+          "label": "Weights",
+          "url": "https://huggingface.co/yifei-liu/LoopVGGT"
+        }
+      ]
+    },
+    "approx-looped-3r": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Empirical intervention and acceleration study; no public code release found at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.33948v1"
+        }
+      ]
+    },
+    "foundsurface": {
+      "status": "partial",
+      "availability": "Research method / tool",
+      "softwareStatus": "Public GitHub inference code released with custom license file (NOASSERTION in GitHub API).",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.34128v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://vlar-group.github.io/FoundSurface.html"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/vLAR-group/FoundSurface"
+        }
+      ]
+    },
+    "vg3r": {
+      "status": "open",
+      "availability": "Open-source method",
+      "softwareStatus": "MIT-licensed repository with demo, eval scripts and Hugging Face weights released.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.28520v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://kth-rpl.github.io/VG3R/"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/KTH-RPL/VG3R"
+        },
+        {
+          "label": "Weights",
+          "url": "https://huggingface.co/Jingong/VG3R"
+        }
+      ]
+    },
+    "sgar": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Preprint without public source code or checkpoint release verified at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.26493v1"
+        }
+      ]
+    },
+    "solv3r": {
+      "status": "open",
+      "availability": "Open-source method",
+      "softwareStatus": "Apache-2.0 codebase released with demo, examples and multi-regime evaluation scripts.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.02857v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://ubc-vision.github.io/solv3r/"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/ubc-vision/solv3r"
+        }
+      ]
+    },
+    "memwin": {
+      "status": "partial",
+      "availability": "Research method / tool",
+      "softwareStatus": "MIT inference wrapper and long-video HOT3D/ADT benchmarks released; upstream 4D backbone checkpoints keep separate terms.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.10626v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://flopwise.github.io/memwin/"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/FlopWise/memwin"
+        }
+      ]
+    },
+    "hist3r": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Project page published; official implementation repository not linked at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.12011v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://kennethyangg.github.io/HIST3R/"
+        }
+      ]
+    },
+    "mamba3r": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Preprint without public code or model weights verified at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.04221v1"
+        }
+      ]
+    },
+    "scenebound": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Preprint evaluated across four released streaming models; standalone script release not verified.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.00756"
+        }
+      ]
+    },
+    "hip3r": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Technical report and project page published; code repository not released at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2610.31635v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://kkakkkka.github.io/HiP3R"
+        }
+      ]
+    },
+    "longaussian": {
+      "status": "partial",
+      "availability": "Research method / tool",
+      "softwareStatus": "Public GitHub code and Hugging Face stage-2b weights released; license header NOASSERTION/NOTICE (mixed LoGeR/third-party).",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2610.23250v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://abearkeeper.github.io/LonGaussian.github.io/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/hustvl/LonGaussian"
+        },
+        {
+          "label": "Weights",
+          "url": "https://huggingface.co/abkp/LonGaussian"
+        }
+      ]
+    },
+    "smore-memory": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Preprint only; no public implementation verified at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2610.19674v1"
+        }
+      ]
+    },
+    "bat3r": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Preprint without public source code link verified at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2610.16330v1"
+        }
+      ]
+    },
+    "slot3r": {
+      "status": "partial",
+      "availability": "Research method / tool",
+      "softwareStatus": "Source code and evaluation suite released under CC BY-NC-SA 4.0 noncommercial license.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2610.12282v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://ashleyxyz.github.io/Slot-3R/"
+        },
+        {
+          "label": "Code (CC BY-NC-SA 4.0)",
+          "url": "https://github.com/Westlake-AGI-Lab/Slot3R"
+        }
+      ]
+    },
+    "closer": {
+      "status": "partial",
+      "availability": "Research method / tool",
+      "softwareStatus": "Public GitHub code, demo_viser.py and eval scripts released without SPDX LICENSE file; builds on LoGeR checkpoints.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2610.01927v1"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/MoyangLi00/CLoSeR"
+        }
+      ]
+    },
+    "on-the-fly3r": {
+      "status": "partial",
+      "availability": "Research method / tool",
+      "softwareStatus": "Public GitHub code linked for online feed-forward UAV reconstruction; license status not verified via API check.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2609.00923v1"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Sh1nZzz/On_the_Fly3R"
+        }
+      ]
+    },
+    "scale-slam": {
+      "status": "partial",
+      "availability": "Research method / tool",
+      "softwareStatus": "MIT codebase (run_slam.py, scale_slam/) released; relies on upstream GFM checkpoints under their own terms.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.14392v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://cjchoe-kr.github.io/SCALE"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/cjchoe-kr/SCALE"
+        }
+      ]
+    },
+    "pokevio": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "No public code repository released at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.12970v1"
+        }
+      ]
+    },
+    "flowplanar-slam": {
+      "status": "open",
+      "availability": "Open-source method",
+      "softwareStatus": "Apache-2.0 codebase released with run.py, src, configs and environment setup.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.11255"
+        },
+        {
+          "label": "Project",
+          "url": "https://machineperceptionlab.github.io/FlowPlanar-SLAM-Project"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/MachinePerceptionLab/FlowPlanar-SLAM"
+        }
+      ]
+    },
+    "structrecon": {
+      "status": "partial",
+      "availability": "Research method / tool",
+      "softwareStatus": "Public GitHub code (run.py, src/, visualizer.py) released; no SPDX LICENSE file detected.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.10577v1"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/mihoutao-liu/StructRecon"
+        }
+      ]
+    },
+    "on3r": {
+      "status": "open",
+      "availability": "Open-source method",
+      "softwareStatus": "MIT-licensed repository released with demo.py, ACE-derived regressor and RoMa/MoGe integrations.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.07286v1"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/ludvigdillen/ON3R"
+        }
+      ]
+    },
+    "usgloc": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Preprint only; no public code repository found at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.01170v1"
+        }
+      ]
+    },
+    "cadence-slam": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Preprint only; no public codebase released at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.34549v1"
+        }
+      ]
+    },
+    "merloc": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Preprint only; no public code release found at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.34932v1"
+        }
+      ]
+    },
+    "inrast": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Research preprint and technical blog published; CUDA/code source release not yet posted.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.10725"
+        },
+        {
+          "label": "Blog",
+          "url": "https://haichuan.evenrobot.com/blog/inrast/"
+        }
+      ]
+    },
+    "initfree-sfm": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Linked GitHub repo (simonwebertum/initfree-sfm) currently holds README and docs only.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.31516v1"
+        }
+      ]
+    },
+    "deep-ba": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Project page published; code repository not yet posted at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.18256v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://cphjsn.github.io/deep-ba/"
+        }
+      ]
+    },
+    "v3dsam": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Submitted to IEEE RA-L; no public implementation verified at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.12452v1"
+        }
+      ]
+    },
+    "dpgs-slam": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Preprint only; no public repository release verified at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.12038v1"
+        }
+      ]
+    },
+    "dash-slam": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Preprint only; no public source release found at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.10239v1"
+        }
+      ]
+    },
+    "scale-anchor-slam": {
+      "status": "partial",
+      "availability": "Research method / tool",
+      "softwareStatus": "BSD-2-Clause SLAM code released with main_realtime.py and evals; depends on external VGGT/SALAD weights.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.06308v1"
+        },
+        {
+          "label": "Code (BSD-2-Clause)",
+          "url": "https://github.com/ziyijin81-afk/scale-anchor-slam"
+        }
+      ]
+    },
+    "unigs-slam": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Project page and demonstrations published; repository code not linked at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.02051v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://3dagentworld.github.io/UniGS-SLAM/"
+        }
+      ]
+    },
+    "spade-slam": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Linked GitHub repository (JulianPSchmitt/Spade-SLAM) currently contains README placeholder only.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.01937v1"
+        }
+      ]
+    },
+    "pow3r-slam": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Project page and demonstrations published; public GitHub codebase not released at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.38054"
+        },
+        {
+          "label": "Project",
+          "url": "https://chriskolios.github.io/Pow3R-SLAM/"
+        }
+      ]
+    },
+    "unisim-slam": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "ECCV 2026 project page published; source code not verified as released.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2608.01706"
+        },
+        {
+          "label": "Project",
+          "url": "https://vision3d-lab.github.io/unisim-slam/"
+        }
+      ]
+    },
+    "scf-nio": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Preprint only; no public repository found at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.37687v1"
+        }
+      ]
+    },
+    "atosek": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Preprint only; no public code release linked at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.15245v1"
+        }
+      ]
+    },
+    "uniio": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Preprint only; no public code link found at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.15125v1"
+        }
+      ]
+    },
+    "seal-vio": {
+      "status": "open",
+      "availability": "Open-source method",
+      "softwareStatus": "AGPL-3.0 GitHub repository released with SEAL_HybVIO, SEAL_Optical_Flow and SEAL_VINS_Mono.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.14425v1"
+        },
+        {
+          "label": "Code (AGPL-3.0)",
+          "url": "https://github.com/Mad-PCLs/SEAL"
+        }
+      ]
+    },
+    "wolf-vo": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Referenced GitHub URL (Hyunho111/WOLF) returned HTTP 404 at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.14306v1"
+        }
+      ]
+    },
+    "aeris-slam": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Preprint only; no public implementation verified at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.13533v1"
+        }
+      ]
+    },
+    "tsdf-stereo-verify": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Authors note code and metrics are included as arXiv ancillary files; no external repository verified.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.11133v1"
+        }
+      ]
+    },
+    "one-vio": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "BSD-3-Clause repository (rvp-group/one-vio) currently holds LICENSE, README and docs only while code release is prepared.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.12068v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://rvp-group.github.io/one-vio/"
+        }
+      ]
+    },
+    "omnisvin": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Project page and underwater demonstrations live; linked code download not yet separated on GitHub.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.06509"
+        },
+        {
+          "label": "Project",
+          "url": "https://omnisvin.github.io/"
+        }
+      ]
+    },
+    "orthoslam": {
+      "status": "open",
+      "availability": "Open-source method",
+      "softwareStatus": "BSD-3-Clause repository released with orthoslam package, baselines, configs and dataset scripts.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.04261"
+        },
+        {
+          "label": "Project",
+          "url": "https://tum-vision.github.io/OrthoSLAM/"
+        },
+        {
+          "label": "Code (BSD-3-Clause)",
+          "url": "https://github.com/tum-vision/OrthoSLAM"
+        }
+      ]
+    },
+    "airleg": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Preprint only (listed project URL returned HTTP 404 at review).",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.32523v1"
+        }
+      ]
+    },
+    "sqrtvins-360": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Challenge technical report (2nd Place SLAM at Hilti-Trimble ICRA 2026); solver code not released separately.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.20568v1"
+        }
+      ]
+    },
+    "observer-vio": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Lab site linked; standalone solver release not separated at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.20098v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://sberkane.github.io/vio-lab/"
+        }
+      ]
+    },
+    "reflection-stereo-vio": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Preprint only; no public implementation found at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.05938v1"
+        }
+      ]
+    },
+    "livio": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Published in IEEE Sensors Journal; public source code not linked in paper at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.08793"
+        }
+      ]
+    },
+    "uc-slam": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Preprint only; no public codebase released at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2612.05393v1"
+        }
+      ]
+    },
+    "lp-lil": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Preprint only; no public code repository found at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.41363v1"
+        }
+      ]
+    },
+    "fast-livo-rs": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Accepted to IEEE RA-L; public GitHub release not linked yet in arXiv text at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.40722v1"
+        }
+      ]
+    },
+    "dalio": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Preprint only; no public code repository verified at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.40511v1"
+        }
+      ]
+    },
+    "sdf-ba": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Preprint only; no public implementation linked at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.38137v1"
+        }
+      ]
+    },
+    "instant-livo": {
+      "status": "partial",
+      "availability": "Research method / tool",
+      "softwareStatus": "Public GitHub code released with Instant-LIVO and rpg_vikit modules; no SPDX LICENSE file verified.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.27633"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Faker-0714/Instant-LIVO"
+        }
+      ]
+    },
+    "gemor-gs": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Preprint only; no public repository verified at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.13528v1"
+        }
+      ]
+    },
+    "free-livo": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "Preprint only; no public codebase link found at review.",
+      "verified": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.07463v1"
+        }
+      ]
     }
   }
 }

@@ -20973,5 +20973,1057 @@
     "imageAlt": "Figure 1: Overview of Robo-EMG. (a) We collect 5,500 human-teleoperated demonstrations paired with eight-channel EMG: 4,500 real-world and 1,000 simulated trajectories. (b) Temporally aligned EMG embeddings provide auxil",
     "imageType": "Published author figure",
     "coverage": "Hands"
+  },
+  {
+    "id": "egocentric-slam-capture-replay",
+    "name": "Egocentric SLAM Capture Replay",
+    "summary": "Replays 1,700+ head-worn capture runs across Monado SLAM and Aria Digital Twin to isolate how camera count, FOV, frame rate, IMU noise and clock sync affect OKVIS2, Basalt and OpenVINS.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/egocentric-slam-capture-replay-cover-20261210.webp",
+    "credit": "FPV Labs; third-party rights retained",
+    "imageSource": "https://arxiv.org/pdf/2612.08049",
+    "imagePage": "https://arxiv.org/abs/2612.08049",
+    "imageAlt": "Fig. 1: Specification sensitivity under OKVIS2, OpenVINS and Basalt across camera count, offsets, frame rate, gyro noise and angular resolution.",
+    "imageType": "Paper figure capture"
+  },
+  {
+    "id": "diff3r",
+    "name": "DiFF3R",
+    "summary": "Performs cross-view feature completion inside a feed-forward 3D foundation model to inpaint static scene geometry occluded by dynamic distractors.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/diff3r-cover-20261210.webp",
+    "credit": "KAIST; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.15485v1/Fig3_overview.png",
+    "imagePage": "https://arxiv.org/html/2612.15485v1",
+    "imageAlt": "DiFF3R overview showing cross-view feature completion removing dynamic distractors in feed-forward 3D reconstruction.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "loft",
+    "name": "LoFT",
+    "summary": "Two-loop geometry foundation transformer alternating local temporal-window feature aggregation with global keyframe propagation across video frames.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/loft-cover-20261210.webp",
+    "credit": "Horizon Robotics; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.12494v1/LoFT_teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.12494v1",
+    "imageAlt": "LoFT qualitative video geometry and camera trajectory reconstruction teaser.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "loopvim",
+    "name": "LoopViM",
+    "summary": "Maintains a compact recurrent visual working memory co-updated with dense tokens across transformer loops, trading test-time compute for geometric coherence.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/loopvim-cover-20261210.webp",
+    "credit": "Westlake University; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.11715v2/figures/qualitative_teaser_web.png",
+    "imagePage": "https://arxiv.org/html/2612.11715v2",
+    "imageAlt": "LoopViM recurrent reasoning presets progressively closing a circular trajectory compared against single-pass baselines.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "loopmap",
+    "name": "LoopMap",
+    "summary": "Loops a feedforward reconstruction transformer with re-injected image encodings as a latent optimizer, propagating pose information across long view graphs up to 18K views.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/loopmap-cover-20261210.webp",
+    "credit": "Meta Reality Labs; third-party rights retained",
+    "imageSource": "https://facebookresearch.github.io/loopmap/assets/teaser_lamar_vggt.png",
+    "imagePage": "https://facebookresearch.github.io/loopmap/",
+    "imageAlt": "LoopMap KITTI 00 and LaMAR LIN trajectory accuracy improving across K=1, K=4 and K=32 iterations.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "vsurf",
+    "name": "VSurf",
+    "summary": "Replaces redundant per-view pointmaps with structured latent scene states to predict coherent surfaces and normals from unposed RGB images.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/vsurf-cover-20261210.webp",
+    "credit": "HKUST; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.10398v2/framework.png",
+    "imagePage": "https://arxiv.org/html/2612.10398v2",
+    "imageAlt": "VSurf framework diagram showing structured scene states for coherent surface learning.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "loopt3",
+    "name": "LoopT³",
+    "summary": "Loops a linear-time test-time training block as a learned optimizer that renders intermediate 3D Gaussians and feeds rendering residuals back for iterative refinement.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/loopt3-cover-20261210.webp",
+    "credit": "University of Michigan; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.03196v1/nn_structure.png",
+    "imagePage": "https://arxiv.org/html/2612.03196v1",
+    "imageAlt": "LoopT3 recurrent test-time training neural optimizer architecture for feed-forward 3DGS refinement.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "rev3r",
+    "name": "Rev3R",
+    "summary": "Analyzes and certifies bounded input corrections on frozen feed-forward 3D models to align their camera, depth and pointmap predictions in a shared world frame.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/rev3r-cover-20261210.webp",
+    "credit": "Shenzhen University; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.00823v2/fig1_real_geometry.png",
+    "imagePage": "https://arxiv.org/html/2612.00823v2",
+    "imageAlt": "Rev3R geometric analysis of cross-head disagreement in frozen feed-forward 3D models.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "keystone-sfm",
+    "name": "Keystone",
+    "summary": "Demonstrates that proper two-stage geometric correspondence refinement converges disparate feed-forward initializations (VGGT, Pi3X, Solv3R, COLMAP) to 81-94% AUC@3 deg on ETH3D.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/keystone-sfm-cover-20261210.webp",
+    "credit": "Czech Technical University in Prague; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.39121v1/failure_cameras.png",
+    "imagePage": "https://arxiv.org/html/2611.39121v1",
+    "imageAlt": "Keystone refinement converging initializations across distorted and uncalibrated captures.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "loopvggt",
+    "name": "LoopVGGT",
+    "summary": "Applies training-free recurrent looping and model adapters inside pretrained Vision Geometry Grounded Transformers to boost pose AUC and reconstruction completeness.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/loopvggt-cover-20261210.webp",
+    "credit": "Shanghai Artificial Intelligence Laboratory; third-party rights retained",
+    "imageSource": "https://visionary-laboratory.github.io/LoopVGGT/assets/method.png",
+    "imagePage": "https://visionary-laboratory.github.io/LoopVGGT/",
+    "imageAlt": "LoopVGGT architecture diagram illustrating training-free recurrent looping inside vision geometry transformers.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "approx-looped-3r",
+    "name": "Approximating Looped 3R",
+    "summary": "Quantifies error propagation across recurrent steps of looped multi-view transformers and accelerates inference via selective token/block approximation.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/approx-looped-3r-cover-20261210.webp",
+    "credit": "Shanghai Ocean University; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.33948v1/teaser_integrated.png",
+    "imagePage": "https://arxiv.org/html/2611.33948v1",
+    "imageAlt": "Error attenuation and selective acceleration across recurrent steps of looped multi-view reconstruction transformers.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "foundsurface",
+    "name": "FoundSurface",
+    "summary": "Unifies feed-forward pointmaps with ray-based distance fields and analytical normals to reconstruct continuous meshes directly from unposed views.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/foundsurface-cover-20261210.webp",
+    "credit": "vLAR Group; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.34128v1/new_openfig.png",
+    "imagePage": "https://arxiv.org/html/2611.34128v1",
+    "imageAlt": "FoundSurface feed-forward continuous surface reconstruction from unposed images.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "vg3r",
+    "name": "VG3R",
+    "summary": "Adapts a pretrained video generation backbone into a fast single-step feed-forward 3D reconstructor jointly predicting cameras and dense point maps.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/vg3r-cover-20261210.webp",
+    "credit": "Concordia University; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.28520v1/vg3r_teaser.png",
+    "imagePage": "https://arxiv.org/html/2611.28520v1",
+    "imageAlt": "VG3R reconstructing camera poses and dense 3D scene geometry via adapted video generation priors.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "sgar",
+    "name": "SGAR",
+    "summary": "Prunes quadratic global attention in feed-forward 3D transformers using geometry-guided sparse attention patterns derived from covisible view structure.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/sgar-cover-20261210.webp",
+    "credit": "EPFL; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.26493v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2611.26493v1",
+    "imageAlt": "SGAR sparse geometry-guided attention scaling feed-forward 3D reconstruction.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "solv3r",
+    "name": "Solv3R",
+    "summary": "Trains a looped 3D transformer that takes an existing scene estimate plus new observations and iteratively refines poses and geometry across offline, incremental and online modes.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/solv3r-cover-20261210.webp",
+    "credit": "University of British Columbia; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.02857v2/intro_incremental.png",
+    "imagePage": "https://arxiv.org/html/2611.02857v2",
+    "imageAlt": "Solv3R supporting offline, incremental and online multi-view looped reconstruction.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "memwin",
+    "name": "MemWin",
+    "summary": "Training-free online window memory keeping the query frame and keyframe cache in bounded GPU memory so 4D foundation models track consistently over 2000+ frames.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/memwin-cover-20261210.webp",
+    "credit": "University of Illinois at Urbana-Champaign; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.10626v1/gallery.png",
+    "imagePage": "https://arxiv.org/html/2612.10626v1",
+    "imageAlt": "MemWin long-video 4D point trajectory reconstruction gallery across egocentric and dynamic benchmarks.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "hist3r",
+    "name": "HIST3R",
+    "summary": "Decomposes recurrent state updates in streaming 3D reconstruction and rectifies drift against historical context across long RGB sequences.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/hist3r-cover-20261210.webp",
+    "credit": "National Taiwan University; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.12011v1/HIST3R_fig1_final_compressed.png",
+    "imagePage": "https://arxiv.org/html/2611.12011v1",
+    "imageAlt": "HIST3R state decomposition and historical rectification reducing drift in streaming 3D reconstruction.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "mamba3r",
+    "name": "Mamba3R",
+    "summary": "Compresses long-sequence streaming 3D context into a fixed-capacity Mamba state-space memory adapter to sustain linear-time reconstruction.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/mamba3r-cover-20261210.webp",
+    "credit": "Shanghai Jiao Tong University; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.04221v2/Mamba3r_OV.png",
+    "imagePage": "https://arxiv.org/html/2611.04221v2",
+    "imageAlt": "Mamba3R fixed-capacity selective state memory architecture for long-sequence streaming 3D reconstruction.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "scenebound",
+    "name": "SceneBound",
+    "summary": "Writes streaming keyframes only beyond a pose radius from existing keys and closes submaps upon revisiting first frames, capping memory growth across 9+ passes.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/scenebound-cover-20261210.webp",
+    "credit": "HKUST; third-party rights retained",
+    "imageSource": "https://arxiv.org/pdf/2611.00756",
+    "imagePage": "https://arxiv.org/abs/2611.00756",
+    "imageAlt": "Fig. 1: SceneBound bounding GPU memory and ATE drift over nine revisit passes in a room.",
+    "imageType": "Paper figure capture"
+  },
+  {
+    "id": "hip3r",
+    "name": "HiP3R",
+    "summary": "Constructs training-free hierarchical pose graphs atop pretrained feed-forward 3D models to reconcile overlapping submaps and long-horizon loops.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/hip3r-cover-20261210.webp",
+    "credit": "Nanyang Technological University; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2610.31635v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2610.31635v1",
+    "imageAlt": "HiP3R hierarchical pose-graph alignment for long-horizon 3D reconstruction.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "longaussian",
+    "name": "LonGaussian",
+    "summary": "Fuses feed-forward point tracking with Gaussian primitive merging to build non-redundant, photorealistic 3DGS maps over long RGB videos.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/longaussian-cover-20261210.webp",
+    "credit": "Huazhong University of Science and Technology; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2610.23250v1/applications.png",
+    "imagePage": "https://arxiv.org/html/2610.23250v1",
+    "imageAlt": "LonGaussian long-context feed-forward 3D Gaussian reconstruction applications.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "smore-memory",
+    "name": "SMoRe",
+    "summary": "Maintains a structured external scaffold memory outside frozen 3D transformers so revisited observations revise past geometry and reduce drift.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/smore-memory-cover-20261210.webp",
+    "credit": "Nanyang Technological University; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2610.19674v1/images/fig1_new.png",
+    "imagePage": "https://arxiv.org/html/2610.19674v1",
+    "imageAlt": "SMoRe scaffold memory architecture revising historical geometry upon revisit.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "bat3r",
+    "name": "BAT3R",
+    "summary": "Applies Bayesian uncertainty weighting during online hidden-state updates of streaming 3D transformers to resist degenerate or blurry input frames.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/bat3r-cover-20261210.webp",
+    "credit": "University of Macau; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2610.16330v1/prefix.png",
+    "imagePage": "https://arxiv.org/html/2610.16330v1",
+    "imageAlt": "BAT3R Bayesian adaptive hidden-state update shielding streaming 3D reconstruction from outlier frames.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "slot3r",
+    "name": "Slot3R",
+    "summary": "Organizes 3D streaming context into fixed-capacity set-associative spatial memory slots that selectively store and overwrite local scene observations.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/slot3r-cover-20261210.webp",
+    "credit": "Westlake University; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2610.12282v1/Slot3R_teaser.png",
+    "imagePage": "https://arxiv.org/html/2610.12282v1",
+    "imageAlt": "Slot3R set-associative spatial memory slots maintaining consistent streaming 3D reconstruction.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "closer",
+    "name": "CLoSeR",
+    "summary": "Couples long-context streaming transformer chunks (LoGeR) with visual place recognition and global SE(3) pose-graph loop closure.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/closer-cover-20261210.webp",
+    "credit": "ETH Zurich; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2610.01927v1/pipeline.png",
+    "imagePage": "https://arxiv.org/html/2610.01927v1",
+    "imageAlt": "CLoSeR architecture integrating SE(3) loop closure into long-context streaming 3D reconstruction.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "on-the-fly3r",
+    "name": "On-the-Fly3R",
+    "summary": "Enables training-free online feed-forward 3R reconstruction on weakly ordered UAV streams using image retrieval and retry-based incremental registration.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/on-the-fly3r-cover-20261210.webp",
+    "credit": "Wuhan University; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2609.00923v1/figs/pipline.jpg",
+    "imagePage": "https://arxiv.org/html/2609.00923v1",
+    "imageAlt": "On-the-Fly3R retrieval-and-retry online feed-forward 3D reconstruction pipeline.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "scale-slam",
+    "name": "SCALE",
+    "summary": "Formulates contamination-agnostic Sim(3) loop closure for geometric foundation-model SLAM so false visual loops cannot corrupt scale drift correction.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/scale-slam-cover-20261210.webp",
+    "credit": "KAIST; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.14392v1/fig1.png",
+    "imagePage": "https://arxiv.org/html/2612.14392v1",
+    "imageAlt": "SCALE contamination-agnostic Sim(3) loop closure eliminating scale drift under repetitive visual loops.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "pokevio",
+    "name": "PokeVIO",
+    "summary": "Binarizes neural patch tracking to 1-bit weights/activations while tuning match confidences end-to-end inside a differentiable visual-inertial bundle adjustment layer.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/pokevio-cover-20261210.webp",
+    "credit": "The University of Tokyo; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.12970v1/framework7_ib.png",
+    "imagePage": "https://arxiv.org/html/2612.12970v1",
+    "imageAlt": "PokeVIO 1-bit binarized patch visual frontend coupled with differentiable visual-inertial optimization.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "flowplanar-slam",
+    "name": "FlowPlanar-SLAM",
+    "summary": "Combines deep optical-flow correspondence priors with per-pixel planar 2D Gaussian surfels for monocular RGB tracking, depth refinement and photorealistic mapping.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/flowplanar-slam-cover-20261210.webp",
+    "credit": "Wayne State University; third-party rights retained",
+    "imageSource": "https://machineperceptionlab.github.io/FlowPlanar-SLAM-Project/images/overview.png",
+    "imagePage": "https://machineperceptionlab.github.io/FlowPlanar-SLAM-Project",
+    "imageAlt": "FlowPlanar-SLAM overview combining deep flow depth optimization with per-pixel planar Gaussian mapping.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "structrecon",
+    "name": "StructRecon",
+    "summary": "Online neural mapper introducing uncertainty-aware bidirectional arbitration over blocked dual-scale tri-planes to resolve clashes between structural priors and live RGB-D.",
+    "signals": [
+      "Vision",
+      "Depth"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/structrecon-cover-20261210.webp",
+    "credit": "University of Electronic Science and Technology of China; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.10577v1/system_architecture.png",
+    "imagePage": "https://arxiv.org/html/2612.10577v1",
+    "imageAlt": "StructRecon online neural mapping pipeline with uncertainty-aware bidirectional arbitration.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "on3r",
+    "name": "ON3R",
+    "summary": "Rapidly trains an online neural 3D coordinate regressor from sparse matches over K posed reference views, then solves query 6-DoF pose via P3P-RANSAC and BA.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/on3r-cover-20261210.webp",
+    "credit": "Lund University; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.07286v1/teaser_final_v3.png",
+    "imagePage": "https://arxiv.org/html/2612.07286v1",
+    "imageAlt": "ON3R sparse-view online neural 3D scene coordinate regression for 6-DoF localization.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "usgloc",
+    "name": "USGLoc",
+    "summary": "Unifies semantic 3D Gaussian Splatting relocalization with evidential uncertainty estimation so downstream state filters receive reliable pose covariances.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/usgloc-cover-20261210.webp",
+    "credit": "Japan Advanced Institute of Science and Technology; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.01170v1/fig1_teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.01170v1",
+    "imageAlt": "USGLoc uncertainty-aware camera localization over 3D evidential semantic Gaussian splatting maps.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "cadence-slam",
+    "name": "CADENCE",
+    "summary": "Collaboratively aligns multi-phone Gaussian splat maps by decoupling cross-device matching from robust world-consistent map fusion under noisy consumer capture.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/cadence-slam-cover-20261210.webp",
+    "credit": "BRAC University; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.34549v1/figures/fig_teaser.png",
+    "imagePage": "https://arxiv.org/html/2611.34549v1",
+    "imageAlt": "CADENCE collaborative multi-phone sensor-grounded Gaussian SLAM teaser.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "merloc",
+    "name": "MERLoc",
+    "summary": "Indexes a pre-scanned 3DGS scene into a functional reference memory sorted by onboard pose retrieval to localize reliably past moving people and altered furniture.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/merloc-cover-20261210.webp",
+    "credit": "ETH Zurich; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.34932v2/gauss_loc_overview_figure.png",
+    "imagePage": "https://arxiv.org/html/2611.34932v1",
+    "imageAlt": "MERLoc localizing a robot past moving people using pose-based retrieval over 3DGS reference memory.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "inrast",
+    "name": "InRaST",
+    "summary": "Replaces slow first-order backward passes in 3DGS-SLAM tracking with an in-rasterizer second-order Levenberg-Marquardt solver in GPU registers, accelerating SLAM up to 4.3x.",
+    "signals": [
+      "Vision",
+      "Depth"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/inrast-cover-20261210.webp",
+    "credit": "InRaST authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/pdf/2612.10725",
+    "imagePage": "https://arxiv.org/abs/2612.10725",
+    "imageAlt": "Fig. 1: InRaST Replica and TUM RGB-D SLAM speed, ATE and rendering comparisons.",
+    "imageType": "Paper figure capture"
+  },
+  {
+    "id": "initfree-sfm",
+    "name": "InitFree-SfM",
+    "summary": "Combines learned pairwise correspondences and monocular metric depth priors with SE(3) reprojection refinement to converge SfM bundle adjustment from cold random initialization.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/initfree-sfm-cover-20261210.webp",
+    "credit": "University of Oxford; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.31516v1/images/reconstruction_comparison_sparse.png",
+    "imagePage": "https://arxiv.org/html/2611.31516v1",
+    "imageAlt": "InitFree-SfM qualitative comparison on ETH3D sparse image sets from random initialization.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "deep-ba",
+    "name": "DeepBA",
+    "summary": "Amortizes nonlinear bundle adjustment into a weight-shared GNN operating over a match view graph to iteratively refine poses, intrinsics and depths from a cold start.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/deep-ba-cover-20261210.webp",
+    "credit": "Technical University of Munich; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.18256v1/figures/qual_grid_lf.png",
+    "imagePage": "https://arxiv.org/html/2611.18256v1",
+    "imageAlt": "DeepBA qualitative multi-view camera pose and 3D point cloud recovery across benchmarks.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "v3dsam",
+    "name": "V3DSAM",
+    "summary": "Pairs feed-forward dense visual SLAM with dual-scale semantic-geometric loop verification and geometry-anchored persistent 3D instance mapping.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/v3dsam-cover-20261210.webp",
+    "credit": "Information Engineering University; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.12452v1/figures/fig1.png",
+    "imagePage": "https://arxiv.org/html/2611.12452v1",
+    "imageAlt": "V3DSAM open-set persistent 3D instance mapping and semantic-geometric loop verification overview.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "dpgs-slam",
+    "name": "DPGS-SLAM",
+    "summary": "Tracks moving objects with optical-flow/SAM2 masks, completes occluded static backgrounds asynchronously with a LoRA diffusion prior, and optimizes provenance-aware 3DGS SLAM.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/dpgs-slam-cover-20261210.webp",
+    "credit": "Waseda University; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.12038v2/overall.png",
+    "imagePage": "https://arxiv.org/html/2611.12038v2",
+    "imageAlt": "DPGS-SLAM system overview combining motion mask generation, asynchronous diffusion inpainting and 3DGS SLAM.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "dash-slam",
+    "name": "DASH-SLAM",
+    "summary": "Couples foundation metric depth scale propagation with uncalibrated visual SLAM to recover metric trajectories and dense geometry without camera calibration.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/dash-slam-cover-20261210.webp",
+    "credit": "Polytechnique Montréal; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.10239v1/figures/lab_map.png",
+    "imagePage": "https://arxiv.org/html/2611.10239v1",
+    "imageAlt": "DASH-SLAM calibration-free metric monocular SLAM reconstruction.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "scale-anchor-slam",
+    "name": "Scale-Anchor VGGT-SLAM",
+    "summary": "Extends VGGT-SLAM 2.0 with SALAD root-submap scale anchoring and short-sequence loop closure to curb scale drift across uncalibrated monocular trajectories.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/scale-anchor-slam-cover-20261210.webp",
+    "credit": "Anyverse Dynamics; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.06308v1/scale_anchor_motivation_a.png",
+    "imagePage": "https://arxiv.org/html/2611.06308v1",
+    "imageAlt": "Scale Anchoring VGGT-SLAM preventing submap scale drift via fixed-root semantic loop constraints.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "unigs-slam",
+    "name": "UniGS-SLAM",
+    "summary": "Unifies monocular 3D Gaussian SLAM with foundation depth geometry priors and revisable open-vocabulary voxel semantic fusion.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/unigs-slam-cover-20261210.webp",
+    "credit": "Shanghai Jiao Tong University; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.02051v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2611.02051v1",
+    "imageAlt": "UniGS-SLAM monocular Gaussian SLAM reconstructing geometry and open-vocabulary 3D semantics.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "spade-slam",
+    "name": "Spade-SLAM",
+    "summary": "Anchors dense self-supervised optical-flow/depth visual SLAM on verified sparse geometric correspondences to stabilize long-horizon monocular tracking.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/spade-slam-cover-20261210.webp",
+    "credit": "Technical University of Munich; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.01937v1/pipelin.png",
+    "imagePage": "https://arxiv.org/html/2611.01937v1",
+    "imageAlt": "Spade-SLAM architecture coupling sparse geometric anchors with dense self-supervised tracking.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "pow3r-slam",
+    "name": "Pow3R-SLAM",
+    "summary": "Conditions feed-forward 3D reconstruction priors on live RGB-D measurements to perform real-time metric dense SLAM even under missing depth pixels.",
+    "signals": [
+      "Vision",
+      "Depth"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/pow3r-slam-cover-20261210.webp",
+    "credit": "Toronto Metropolitan University; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2609.38054v1/fig_qual_ds.png",
+    "imagePage": "https://chriskolios.github.io/Pow3R-SLAM/",
+    "imageAlt": "Pow3R-SLAM real-time dense RGB-D reconstruction fueled by feed-forward 3D priors.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "unisim-slam",
+    "name": "UniSim-SLAM",
+    "summary": "Couples low-latency two-view feed-forward tracking with multi-view geometric inference inside a unified Sim(3) factor-graph backend.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/unisim-slam-cover-20261210.webp",
+    "credit": "Ulsan National Institute of Science and Technology; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2608.01706v1/teasure_final_v4.png",
+    "imagePage": "https://vision3d-lab.github.io/unisim-slam/",
+    "imageAlt": "UniSim-SLAM feed-forward SLAM with unified two-view and multi-view Sim(3) factor graph.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "scf-nio",
+    "name": "SCF-NIO",
+    "summary": "Maps overlapping IMU windows into a gravity-aligned shared canonical coordinate frame for drift-reduced temporal neural inertial odometry.",
+    "signals": [
+      "IMU"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/scf-nio-cover-20261210.webp",
+    "credit": "Beijing Institute of Technology; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.37687v1/scf-nio_exp_euler.png",
+    "imagePage": "https://arxiv.org/html/2611.37687v1",
+    "imageAlt": "SCF-NIO shared canonical frame neural inertial odometry results.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "atosek",
+    "name": "Atosek",
+    "summary": "Tracks anonymous active-LED constellations in head-mounted cameras via early-pruned P3P hypotheses tightly fused with IMU measurements for sub-centimeter XR/robot tracking.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/atosek-cover-20261210.webp",
+    "credit": "Technical University of Munich; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.15245v1/00002.png",
+    "imagePage": "https://arxiv.org/html/2612.15245v1",
+    "imageAlt": "Atosek sub-centimeter visual-inertial tracking of handheld LED constellation controllers.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "uniio",
+    "name": "UniIO",
+    "summary": "Pretrains a unified inertial encoder via masked IMU sequence reconstruction across unlabeled multi-platform data before fine-tuning one cross-platform velocity head.",
+    "signals": [
+      "IMU"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/uniio-cover-20261210.webp",
+    "credit": "The Hong Kong University of Science and Technology (Guangzhou); third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.15125v1/img/Concept.png",
+    "imagePage": "https://arxiv.org/html/2612.15125v1",
+    "imageAlt": "UniIO self-supervised cross-platform inertial odometry pretraining concept.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "seal-vio",
+    "name": "SEAL",
+    "summary": "Replaces binary frame readout with delay-based single-event pixel codes to detect and track keypoints directly in-sensor for ultra-low-power VINS-Mono/HybVIO localization.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/seal-vio-cover-20261210.webp",
+    "credit": "University of Michigan; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.14425v1/vio_pipeline.png",
+    "imagePage": "https://arxiv.org/html/2612.14425v1",
+    "imageAlt": "SEAL single-event in-sensor keypoint extraction feeding real-time VIO estimation.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "wolf-vo",
+    "name": "WOLF",
+    "summary": "Estimates traversed ground-plane normals from visual foundation depth priors to lift 2D wheel-odometry increments into SE(3) alongside monocular visual odometry.",
+    "signals": [
+      "Vision",
+      "Wheel"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/wolf-vo-cover-20261210.webp",
+    "credit": "Seoul National University; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.14306v1/first.png",
+    "imagePage": "https://arxiv.org/html/2612.14306v1",
+    "imageAlt": "WOLF reducing vertical drift by lifting wheel odometry with foundation-model ground surface normals.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "aeris-slam",
+    "name": "AERIS-SLAM",
+    "summary": "Suppresses projected active-emitter IR dot lock-on during feature tracking in active stereo cameras so sparse SLAM operates reliably in zero-lux dark environments.",
+    "signals": [
+      "Vision",
+      "Depth"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/aeris-slam-cover-20261210.webp",
+    "credit": "University of Manchester; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.13533v1/figures/ir_office.png",
+    "imagePage": "https://arxiv.org/html/2612.13533v1",
+    "imageAlt": "AERIS-SLAM tracking in dark rooms while rejecting static projector IR dot patterns.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "tsdf-stereo-verify",
+    "name": "TSDF Stereo Verification",
+    "summary": "Applies multi-view surface-disk bounds and support-aware free-space gating at TSDF zero-crossings to eliminate premature surface hits in passive-stereo SLAM maps.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/tsdf-stereo-verify-cover-20261210.webp",
+    "credit": "TSDF Stereo Verification authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.11133v1/figures/pipeline-drawio.png",
+    "imagePage": "https://arxiv.org/html/2612.11133v1",
+    "imageAlt": "TSDF Surface Verification in Stereo SLAM visibility filtering and zero-crossing verification pipeline.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "one-vio",
+    "name": "One-VIO",
+    "summary": "Starts from raw uncalibrated images of any lens (>180 deg) and IMU streams, estimating intrinsics, camera-IMU extrinsics and metric 6-DoF VIO trajectories online.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/one-vio-cover-20261210.webp",
+    "credit": "Sapienza University of Rome; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.12068v1/overview_square.png",
+    "imagePage": "https://arxiv.org/html/2612.12068v1",
+    "imageAlt": "One-VIO calibration-free online intrinsics, extrinsics and metric VIO overview.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "omnisvin",
+    "name": "OmniSVIn",
+    "summary": "Processes native opposing dual-fisheye streams via a double-sphere model with cross-camera loop closure and deferred landmark promotion for omnidirectional VI-SLAM.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/omnisvin-cover-20261210.webp",
+    "credit": "University of Delaware; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.06509v1/figures/vlcsnap-2026-09-12-21h26m51s538.png",
+    "imagePage": "https://omnisvin.github.io/",
+    "imageAlt": "OmniSVIn omnidirectional dual-fisheye underwater visual-inertial SLAM deployment.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "orthoslam",
+    "name": "OrthoSLAM",
+    "summary": "Sliding-window bundle adjustment (OrthoBA) that aligns live UAV video features against 2D orthophotos and onboard inertial sensors to localize in 6-DoF without surface models.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/orthoslam-cover-20261210.webp",
+    "credit": "Technical University of Munich; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.04261v2/orthoslam-teaser.png",
+    "imagePage": "https://tum-vision.github.io/OrthoSLAM/",
+    "imageAlt": "OrthoSLAM estimating georeferenced aerial poses and landmark heights without a digital surface model.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "airleg",
+    "name": "AirLeg",
+    "summary": "Mutually trains stereo visual-inertial SLAM and a Transformer leg-odometry network online so quadruped robots resist slip, snow sinkage and visual darkness on Jetson Orin.",
+    "signals": [
+      "Vision",
+      "IMU",
+      "State"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/airleg-cover-20261210.webp",
+    "credit": "Nanyang Technological University; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.32523v1/leg_odom_network_v3.png",
+    "imagePage": "https://arxiv.org/html/2611.32523v1",
+    "imageAlt": "AirLeg self-supervised visual-inertial-leg transformer SLAM architecture.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "sqrtvins-360",
+    "name": "sqrtVINS-360",
+    "summary": "Combines low-light enhancement and dynamic masking with SuperPoint+ELSED+LightGlue tracking on a square-root VINS frontend and GTSAM backend (2nd Place Hilti-Trimble 2026).",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/sqrtvins-360-cover-20261210.webp",
+    "credit": "Inha University; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.20568v1/pipeline.png",
+    "imagePage": "https://arxiv.org/html/2611.20568v1",
+    "imageAlt": "sqrtVINS-360 dual-fisheye preprocessing, square-root VINS odometry and GTSAM backend pipeline.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "observer-vio",
+    "name": "Geometric Flow-VIO",
+    "summary": "Establishes a depth-free homogeneous bearing-rate optical-flow innovation directly inside a Riccati geometric observer on gravity-augmented SE_3(3) for monocular VIO.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/observer-vio-cover-20261210.webp",
+    "credit": "CNRS; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.20098v1/scenario_vio.png",
+    "imagePage": "https://arxiv.org/html/2611.20098v1",
+    "imageAlt": "Geometric observer VIO formulation driven by depth-free optical-flow bearing constraints.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "reflection-stereo-vio",
+    "name": "Reflection-Robust Stereo VIO",
+    "summary": "Maintains a Kalman-filtered local ground-plane height estimate to detect and discard virtual stereo landmarks reflected beneath specular indoor floors.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/reflection-stereo-vio-cover-20261210.webp",
+    "credit": "KAIST; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.05938v1/page1_viofigure.png",
+    "imagePage": "https://arxiv.org/html/2611.05938v1",
+    "imageAlt": "Reflection-Robust Stereo VIO filtering virtual reflected landmarks beneath polished indoor floors.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "livio",
+    "name": "LIVIO",
+    "summary": "Synergizes a midpoint-integrated IESKF NDT LiDAR-inertial odometry subsystem with a nonlinear factor-graph visual-inertial subsystem incorporating feature velocity constraints.",
+    "signals": [
+      "LiDAR",
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/livio-cover-20261210.webp",
+    "credit": "Tsinghua University; third-party rights retained",
+    "imageSource": "https://arxiv.org/pdf/2612.08793",
+    "imagePage": "https://arxiv.org/abs/2612.08793",
+    "imageAlt": "Fig. 1: LIVIO IESKF LiDAR-inertial subsystem coupled with factor-graph visual-inertial optimization.",
+    "imageType": "Paper figure capture"
+  },
+  {
+    "id": "uc-slam",
+    "name": "UC-SLAM",
+    "summary": "Fuses 4D mmWave radar Doppler velocity with LiDAR plane constraints via unified snow rejection and residual-only radar plane refinement under severe weather.",
+    "signals": [
+      "LiDAR",
+      "Radar",
+      "IMU"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/uc-slam-cover-20261210.webp",
+    "credit": "Northwest University; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.05393v1/xuettu.png",
+    "imagePage": "https://arxiv.org/html/2612.05393v1",
+    "imageAlt": "UC-SLAM adverse weather scenarios fusing 4D mmWave radar and LiDAR.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "lp-lil",
+    "name": "LP-LIL",
+    "summary": "Fuses IMU and scan-to-map constraints in an IESKF, switching to LIO during unmapped detours and re-anchoring via landmark-pair global relocalization upon return.",
+    "signals": [
+      "LiDAR",
+      "IMU"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/lp-lil-cover-20261210.webp",
+    "credit": "Wuhan University; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.41363v1/lp_traverse.png",
+    "imagePage": "https://arxiv.org/html/2611.41363v1",
+    "imageAlt": "LP-LIL seamless localization across prior-map, boundary and off-map traverses.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "fast-livo-rs",
+    "name": "FAST-LIVO-RS",
+    "summary": "Extends FAST-LIVO with adaptive IMU state cloning inside a sequential ESIKF to model row-by-row rolling-shutter camera exposure for distortion-free direct photometric alignment.",
+    "signals": [
+      "LiDAR",
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/fast-livo-rs-cover-20261210.webp",
+    "credit": "The University of Hong Kong; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.40722v3/system_new.png",
+    "imagePage": "https://arxiv.org/html/2611.40722v3",
+    "imageAlt": "FAST-LIVO-RS system architecture with rolling-shutter state augmentation in ESIKF.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "dalio",
+    "name": "DALIO",
+    "summary": "Selects scan points on demand according to environmental observability, suppresses noise along degenerate directions, and accelerates kNN via octree Anchor Point MultiMaps.",
+    "signals": [
+      "LiDAR",
+      "IMU"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/dalio-cover-20261210.webp",
+    "credit": "The University of Hong Kong; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.40511v2/fly.png",
+    "imagePage": "https://arxiv.org/html/2611.40511v2",
+    "imageAlt": "DALIO fast autonomous UAV flight and indoor/outdoor multi-resolution mapping.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "sdf-ba",
+    "name": "SDF-BA",
+    "summary": "Formulates continuous geometric bundle adjustment that jointly optimizes LiDAR trajectory poses and global TSDF surface values from raw range measurements.",
+    "signals": [
+      "LiDAR"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/sdf-ba-cover-20261210.webp",
+    "credit": "The University of Edinburgh; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.38137v1/nc20_map_comparison.png",
+    "imagePage": "https://arxiv.org/html/2611.38137v1",
+    "imageAlt": "SDF-BA continuous signed distance field surface accuracy on Newer College 2020.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "instant-livo",
+    "name": "Instant-LIVO",
+    "summary": "Combines a spatial-hashed OctVox geometric map with an adaptive single-reference-frame visual map and Schmidt covariance updates for lightweight real-time LIVO.",
+    "signals": [
+      "LiDAR",
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/instant-livo-cover-20261210.webp",
+    "credit": "South China Agricultural University; third-party rights retained",
+    "imageSource": "https://arxiv.org/pdf/2611.27633",
+    "imagePage": "https://arxiv.org/abs/2611.27633",
+    "imageAlt": "Fig. 1: Instant-LIVO system architecture with OctVox map and Schmidt single-reference visual fusion.",
+    "imageType": "Paper figure capture"
+  },
+  {
+    "id": "gemor-gs",
+    "name": "GEMOR-GS",
+    "summary": "Refines global sensor extrinsics online within a LiDAR-inertial-visual 3DGS SLAM framework while supporting fast camera relocalization inside the Gaussian map.",
+    "signals": [
+      "LiDAR",
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/gemor-gs-cover-20261210.webp",
+    "credit": "Nanchang University; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.13528v1/fig_system_overview.png",
+    "imagePage": "https://arxiv.org/html/2611.13528v1",
+    "imageAlt": "GEMOR-GS LiDAR-inertial-visual 3D Gaussian splatting SLAM overview.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "free-livo",
+    "name": "FREE-LIVO",
+    "summary": "Enables tightly coupled LIVO without rigid LiDAR-camera extrinsics or hardware time synchronization by upsampling LiDAR intensity scans via Conditional Rectified Flow for visual-LiDAR factor matching.",
+    "signals": [
+      "LiDAR",
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-10",
+    "image": "images/catalog/free-livo-cover-20261210.webp",
+    "credit": "Toyohashi University of Technology; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.07463v1/top.png",
+    "imagePage": "https://arxiv.org/html/2611.07463v1",
+    "imageAlt": "FREE-LIVO tracking physically decoupled handheld LiDAR and camera in separate hands.",
+    "imageType": "Published author figure"
   }
 ]
