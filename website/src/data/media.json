@@ -22025,5 +22025,1077 @@
     "imagePage": "https://arxiv.org/html/2611.07463v1",
     "imageAlt": "FREE-LIVO tracking physically decoupled handheld LiDAR and camera in separate hands.",
     "imageType": "Published author figure"
+  },
+  {
+    "id": "grace-camera-agnostic-3r",
+    "name": "GRACE",
+    "summary": "Unifies feed-forward 3D pointmap and pose reconstruction across pinhole, fisheye, and equirectangular cameras via angular ray parameterization.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Antigravity Tech; third-party rights retained",
+    "image": "images/catalog/grace-camera-agnostic-3r-cover-20261211.webp",
+    "imageSource": "https://antigravity-tech.github.io/GRACE/assets/img/fig1.webp",
+    "imagePage": "https://antigravity-tech.github.io/GRACE/",
+    "imageAlt": "GRACE camera-agnostic 3D reconstruction across pinhole, fisheye and equirectangular cameras",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "fast-3d-gaussian-raytracing",
+    "name": "Fast Wide-Angle 3DGRT",
+    "summary": "Accelerates volumetric 3D Gaussian ray tracing on wide-angle and non-central fisheye rigs via hit-count regularization and compact bounding envelopes.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Université Laval; third-party rights retained",
+    "image": "images/catalog/fast-3d-gaussian-raytracing-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2611.40342v1/figures/fishchips_workshop_view.png",
+    "imagePage": "https://arxiv.org/html/2611.40342v1#S3.F7",
+    "imageAlt": "Wide-angle 3D Gaussian ray tracing reconstruction on a Fish&Chips workshop scene",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "anycam4d",
+    "name": "AnyCam4D",
+    "summary": "Trains dynamic 4D Gaussian splatting directly on unrectified wide-angle and fisheye videos through ray-based covariance conditioning and rendering.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "UNED; third-party rights retained",
+    "image": "images/catalog/anycam4d-cover-20261211.webp",
+    "imageSource": "https://sascha-kirch.github.io/anycam4d/media/method.png",
+    "imagePage": "https://sascha-kirch.github.io/anycam4d/",
+    "imageAlt": "AnyCam4D ray-based 4D Gaussian rendering architecture for arbitrary cameras",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "gofish",
+    "name": "GOFish",
+    "summary": "Unifies full 200-degree+ fisheye Gaussian splatting and tetrahedral mesh extraction without FoV cropping via exact unit-sphere ray evaluation.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Amazon; third-party rights retained",
+    "image": "images/catalog/gofish-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2610.37818v1/figures/fig3/fiord_kitchen_fisheye_gs.jpg",
+    "imagePage": "https://arxiv.org/html/2610.37818v1#S4.F4",
+    "imageAlt": "GOFish qualitative full-FoV fisheye Gaussian splatting rendering across indoor scenes",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "heterogeneous-nvs-3r",
+    "name": "Heterogeneous Camera NVS",
+    "summary": "Combines hybrid relative ray and camera positional encodings to enable zero-shot feed-forward novel view synthesis across pinhole, fisheye, and panoramic views.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Monash University; third-party rights retained",
+    "image": "images/catalog/heterogeneous-nvs-3r-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2610.03522v1/method.png",
+    "imagePage": "https://arxiv.org/html/2610.03522v1#S3.F1",
+    "imageAlt": "Figure 1 : Comparison of camera encoding methods. Existing methods encode absolute rays, center-level relations, or raw image coordinates, leaving projection-dependent token ray st",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "decoupling-spherical-depth",
+    "name": "Decoupled Spherical 360 Depth",
+    "summary": "Decouples global spherical Fibonacci-lattice reasoning from local dense pixel decoding to reduce equirectangular boundary and pole distortion in 360-degree depth.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Beijing Jiaotong University; third-party rights retained",
+    "image": "images/catalog/decoupling-spherical-depth-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2609.38856v1/framework.png",
+    "imagePage": "https://arxiv.org/html/2609.38856v1#S3.F1",
+    "imageAlt": "Figure 1: Overview of the proposed framework. (a) FSG and SCC refine multi-scale ERP features before ERP–cubemap fusion. (b) FSG samples features onto Fibonacci nodes, aggregates l",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "sccm",
+    "name": "SCCM",
+    "summary": "Introduces yaw-periodic spherical rotary embeddings and tangent-plane attention bias for dense feature matching across equirectangular and panoramic pairs.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Kakao Mobility Corp.; third-party rights retained",
+    "image": "images/catalog/sccm-cover-20261211.webp",
+    "imageSource": "https://gandanlee.github.io/sccm/static/images/pipeline.png",
+    "imagePage": "https://gandanlee.github.io/sccm/",
+    "imageAlt": "SCCM pipeline combining yaw-periodic RoPE and tangent-plane attention bias for ERP matching",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "meow-3d",
+    "name": "MEOW",
+    "summary": "Reconstructs metric pointmaps and camera poses in one forward pass from uncalibrated mixed perspective, fisheye, and panoramic inputs.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "China Mobile Research Institute; third-party rights retained",
+    "image": "images/catalog/meow-3d-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2609.35658v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2609.35658v1#S0.F1",
+    "imageAlt": "Figure 1: MEOW reconstructs a shared 3D scene from mixed-camera images in one forward pass without supplied camera calibration or camera-type labels. Left: Lenscope generates mixed",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "rigor-3d",
+    "name": "RIGOR",
+    "summary": "Enforces rig-informed multi-view geometric consistency over frozen feed-forward perspective predictors to reconstruct 360-degree camera-rig scenes.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "ETH Zürich; third-party rights retained",
+    "image": "images/catalog/rigor-3d-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2609.13504v2/teaser.png",
+    "imagePage": "https://arxiv.org/html/2609.13504v2#fig1",
+    "imageAlt": "Figure 1 : Conceptual illustration of the RIGOR principle, providing consistency constraints for local and global reconstruction.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "conegaussian",
+    "name": "ConeGaussian",
+    "summary": "Models pixels as cones along inverse central camera rays to deliver anti-aliased multi-scale Gaussian ray tracing on pinhole and fisheye optics.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "INSAIT; third-party rights retained",
+    "image": "images/catalog/conegaussian-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2609.13397v1/teaser_v2.png",
+    "imagePage": "https://arxiv.org/html/2609.13397v1#S1.F1",
+    "imageAlt": "Figure 1: ConeGaussian suppresses aliasing at 1 8 \\tfrac{1}{8} minification and preserves detail at × 8 \\times 8 magnification for both pinhole and fisheye cameras.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "swept-omni-stereo",
+    "name": "Swept-Volume Omni Stereo",
+    "summary": "Constructs visibility-aware swept feature volumes and matching-response filtering for wide-baseline multi-fisheye omnidirectional drone stereo depth.",
+    "signals": [
+      "Vision",
+      "Stereo"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "UVify; third-party rights retained",
+    "image": "images/catalog/swept-omni-stereo-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2607.11097v1/introduction.png",
+    "imagePage": "https://arxiv.org/html/2607.11097v1#S1.F1",
+    "imageAlt": "Fig. 1 : From top: four wide field-of-view (FoV) fisheye input images and our multi-camera equipped drone, followed by inverse-depth prediction, confidence prediction, and surface ",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "raytun3r",
+    "name": "RayTun3R",
+    "summary": "Adapts frozen 3D foundation models to 110-200 degree fisheye cameras using 10,752 trainable positional-encoding residual parameters optimized online.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Technical University of Munich; third-party rights retained",
+    "image": "images/catalog/raytun3r-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2607.02711v1/x1.png",
+    "imagePage": "https://arxiv.org/html/2607.02711v1#S1.F1",
+    "imageAlt": "Figure 1 : RayTun3R overview. The figure shows fisheye input, the original and adapted positional encodings, the frozen 3D foundation model, and the resulting geometry before and a",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "unitrisplat",
+    "name": "UniTriSplat",
+    "summary": "Maps pinhole, fisheye, and equirectangular inputs onto uniform HEALPix spherical grids for distortion-free CUDA-accelerated 3D Gaussian splatting.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "HKUST; third-party rights retained",
+    "image": "images/catalog/unitrisplat-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2606.29794v1/small/Pipeline.png",
+    "imagePage": "https://arxiv.org/html/2606.29794v1",
+    "imageAlt": "UniTriSplat: A Unified 3D Gaussian Splatting Framework with Uniform Spherical Rasterization for Universal Cameras official figure",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "spherical-erp-stereo",
+    "name": "Spherical-to-ERP Stereo",
+    "summary": "Applies analytical spherical-to-ERP epipolar rectification so calibrated fisheye stereo pairs exhibit strict 1D epipolar disparities compatible with off-the-shelf optical flow estimators.",
+    "signals": [
+      "Vision",
+      "Stereo"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Coburg University of Applied Sciences; third-party rights retained",
+    "image": "images/catalog/spherical-erp-stereo-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/abs/2606.24847",
+    "imagePage": "https://arxiv.org/abs/2606.24847",
+    "imageAlt": "Spherical-to-ERP epipolar rectification restoring single-axis 360 stereo disparity",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "sphere-depth",
+    "name": "Sphere-Depth",
+    "summary": "Evaluates monocular 360-degree depth estimators under controlled pitch/roll camera rotations, showing up to 74 percent error sensitivity to non-upright sensor mounts.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "University of Palermo; third-party rights retained",
+    "image": "images/catalog/sphere-depth-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2604.23432v1/equi_depth.png",
+    "imagePage": "https://arxiv.org/html/2604.23432v1#S3.F2",
+    "imageAlt": "Sphere-Depth equirectangular depth map across varying spherical camera orientations",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "fishrope",
+    "name": "FishRoPE",
+    "summary": "Adapts frozen vision foundation models with LoRA and Kannala-Brandt spherical rotary position embeddings (FishRoPE) so self-attention and BEV cross-attention operate on angular ray distances.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Qualcomm Technologies, Inc.; third-party rights retained",
+    "image": "images/catalog/fishrope-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/abs/2604.10391",
+    "imagePage": "https://arxiv.org/abs/2604.10391",
+    "imageAlt": "FishRoPE DINOv2 LoRA and projective rotary position embedding architecture",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "directfisheye-gs",
+    "name": "DirectFisheye-GS",
+    "summary": "Projects 3D Gaussians natively under spherical fisheye geometry without rectilinear warping, stabilizing extreme-distortion optimization with cross-view joint optimization.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Tsinghua University; third-party rights retained",
+    "image": "images/catalog/directfisheye-gs-cover-20261211.webp",
+    "imageSource": "https://yzxqh.github.io/DirectFisheye-GS/static/images/cross-view-joint.jpg",
+    "imagePage": "https://yzxqh.github.io/DirectFisheye-GS/",
+    "imageAlt": "DirectFisheye-GS native fisheye Gaussian splatting and cross-view optimization",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "pfgs360",
+    "name": "PFGS360",
+    "summary": "Reconstructs 360-degree omnidirectional 3D Gaussian splats from unposed panoramic video frames using consistent monocular depth priors and spherical correspondence alignment.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "UCAS; third-party rights retained",
+    "image": "images/catalog/pfgs360-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2603.23324v1/fig.3.1-overview.png",
+    "imagePage": "https://arxiv.org/html/2603.23324v1#S3.F2",
+    "imageAlt": "Figure 2 : An overview of our PFGS360 framework. (a) The PFGS360 model first predicts the monocular depth map of the initial panoramic frame. (b) The omnidirectional 3DGS is then i",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "cam3r",
+    "name": "CAM3R",
+    "summary": "Recovers dense 3D pointmaps and intrinsic camera rays from uncalibrated pinhole, fisheye, and panoramic pairs via a dual-stream Shared Ray Module and Shape Module.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Johns Hopkins University; third-party rights retained",
+    "image": "images/catalog/cam3r-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2603.22631v1/teaser_image_corrected.jpg",
+    "imagePage": "https://arxiv.org/html/2603.22631v1#S0.F1",
+    "imageAlt": "Figure 1 : CAM3R provides a robust, feed-forward 3D reconstruction for two-view and multi-view scenarios across disparate optical manifolds, including pinhole, fisheye and panorami",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "fullcircle-360",
+    "name": "FullCircle",
+    "summary": "Reconstructs 3D scenes directly from dual back-to-back fisheye 360 camera captures without equirectangular stitching artifacts, avoiding pose/stitching corruption in 3DGS.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Simon Fraser University; third-party rights retained",
+    "image": "images/catalog/fullcircle-360-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2603.22572v1/fig/teaser_v8.png",
+    "imagePage": "https://arxiv.org/html/2603.22572v1#S1.F1",
+    "imageAlt": "Figure 1 : Teaser – With 360 ∘ cameras we can recover 3D scenes far more effectively than with traditional perspective cameras, resulting in substantial gains in novel view synthes",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "panovggt",
+    "name": "PanoVGGT",
+    "summary": "Adapts permutation-equivariant feed-forward multi-view transformers with spherical-aware positional encoding and SO(3) augmentation for 360-degree depth, pointmaps, and pose.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Cornell University; third-party rights retained",
+    "image": "images/catalog/panovggt-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2603.17571v1/pggtpipeline13.png",
+    "imagePage": "https://arxiv.org/html/2603.17571v1#S4.F2",
+    "imageAlt": "Figure 2 : Overview of the proposed PanoVGGT framework. Given one or multiple panoramic images, PanoVGGT extracts spherical patch tokens using a ViT backbone, augments them via S ​",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "spherical-gof",
+    "name": "Spherical-GOF",
+    "summary": "Extends Gaussian Opacity Fields onto unit-sphere tangent spaces for geometry-accurate omnidirectional view synthesis and surface extraction.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Hunan University; third-party rights retained",
+    "image": "images/catalog/spherical-gof-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2603.08503v1/figs/EgoNeRF_depth_1.jpg",
+    "imagePage": "https://arxiv.org/html/2603.08503v1#S3.F1",
+    "imageAlt": "Fig. 1 : Qualitative comparison on OmniBlender [ 13 ] . We show RGB renderings and geometry-related outputs for representative scenes. Compared to projection-based panoramic 3DGS b",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "wid3r",
+    "name": "Wid3R",
+    "summary": "Conditions feed-forward multi-view transformers on camera-model tokens and spherical harmonic ray embeddings for calibration-free wide-FoV, fisheye, and 360-degree 3D reconstruction.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "University of Maryland, College Park; third-party rights retained",
+    "image": "images/catalog/wid3r-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2602.05321v1/figure_teaser.png",
+    "imagePage": "https://arxiv.org/html/2602.05321v1#S0.F1",
+    "imageAlt": "Figure 1 : Wid3R reconstructs wide field-of-view images in a feed-forward manner, supporting challenging camera models such as fisheye and 360 ∘ cameras. It demonstrates strong rob",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "fisheye-stereo-range-error",
+    "name": "Fisheye Stereo Range Error",
+    "summary": "Derives closed-form analytical depth and radial range error bounds for fisheye versus pinhole stereo pairs across incidence angles and baseline geometries.",
+    "signals": [
+      "Vision",
+      "Stereo"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "NODAR Inc.; third-party rights retained",
+    "image": "images/catalog/fisheye-stereo-range-error-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2602.02973v1/figures/fisheye-stereo-infographic.jpg",
+    "imagePage": "https://arxiv.org/html/2602.02973v1#S2.F1",
+    "imageAlt": "Figure 1: Stereo vision cameras. The dashed light rays correspond to the pinhole camera model and the solid light rays correspond to the fisheye camera model. The depth and range e",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "cross360",
+    "name": "Cross360",
+    "summary": "Combines equirectangular and tangent-patch multi-scale projections via Cross-Projection Feature Alignment and attention-based progressive decoding for 360-degree monocular depth.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Victoria University of Wellington; third-party rights retained",
+    "image": "images/catalog/cross360-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2601.17271v1/f1.png",
+    "imagePage": "https://arxiv.org/html/2601.17271v1#S2.F1",
+    "imageAlt": "Fig. 1: Framework Overview: Cross360 estimates 360° depth through three main components: an ERP-based feature encoder, Cross Projection Feature Alignment (CPFA), and Progressive Fe",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "unified-spherical-frontend",
+    "name": "Unified Spherical Frontend",
+    "summary": "Resamples arbitrary pinhole, fisheye, and catadioptric images onto uniform icosahedral spherical meshes using camera lens ray normals to achieve zero-shot SO(3)-equivariant transfer.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Carnegie Mellon University; third-party rights retained",
+    "image": "images/catalog/unified-spherical-frontend-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2511.18174v1/Unified_Spherical_Representation.png",
+    "imagePage": "https://arxiv.org/html/2511.18174v1#S1.F1",
+    "imageAlt": "Figure 1 : Unified Spherical Representation. From any camera to any architecture: a unified spherical pipeline for modern vision.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "pfdepth",
+    "name": "PFDepth",
+    "summary": "Formulates heterogeneous pinhole-fisheye joint depth estimation in surround-view perception rigs by transferring narrow-FoV detail and wide-FoV spatial consistency.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Shanghai Jiao Tong University; third-party rights retained",
+    "image": "images/catalog/pfdepth-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2509.26008v1/figs/teaser-min.png",
+    "imagePage": "https://arxiv.org/html/2509.26008v1#S0.F1",
+    "imageAlt": "Figure 1 . We propose the first heterogeneous P inhole- F isheye Depth Estimation network ( PFDepth ) for joint optimization. By harnessing the complementary geometries of wide-FoV",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "3dgeer",
+    "name": "3DGEER",
+    "summary": "Eliminates linear/UT EWA approximation artifacts via exact ray-Gaussian particle envelopes and spatial culling for fast generic-camera and fisheye Gaussian rendering.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Bosch Research; third-party rights retained",
+    "image": "images/catalog/3dgeer-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2505.24053v2/final_figs/fig-asso-compare.png",
+    "imagePage": "https://arxiv.org/html/2505.24053v2#S1.F1",
+    "imageAlt": "Figure 1: Linear Approximation Error in Ray-Particle Association. ( Left ) Grid-line artifacts caused by inaccurate UT association. ( Right ) Diagram illustrating our association a",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "attention-on-the-sphere",
+    "name": "Attention on the Sphere",
+    "summary": "Generalizes global and neighborhood Transformer self-attention directly onto spherical manifolds via Haar quadrature and geodesic distance disks in torch-harmonics.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "NVIDIA; third-party rights retained",
+    "image": "images/catalog/attention-on-the-sphere-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/abs/2505.11157",
+    "imagePage": "https://arxiv.org/abs/2505.11157",
+    "imageAlt": "Illustration of the continuous spherical Transformer encoder-decoder and neighborhood attention architecture",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "sc-omnigs",
+    "name": "SC-OmniGS",
+    "summary": "Jointly optimizes a differentiable omnidirectional camera model, camera poses, and 3D Gaussians without prior calibration or SfM pose initialization.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "HKUST; third-party rights retained",
+    "image": "images/catalog/sc-omnigs-cover-20261211.webp",
+    "imageSource": "https://chenyingshu.github.io/sc-omnigs/assets/teaser.jpg",
+    "imagePage": "https://chenyingshu.github.io/sc-omnigs/",
+    "imageAlt": "SC-OmniGS self-calibrating omnidirectional Gaussian splatting teaser",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "3dgut",
+    "name": "3DGUT",
+    "summary": "Replaces affine EWA projection with Unscented Transform sigma-point projection inside tiled Gaussian rasterization, supporting fisheye lenses, rolling shutter, and secondary ray effects.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "NVIDIA; third-party rights retained",
+    "image": "images/catalog/3dgut-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2412.12507v1/ut_explain.png",
+    "imagePage": "https://arxiv.org/html/2412.12507v1",
+    "imageAlt": "3DGUT: Enabling Distorted Cameras and Secondary Rays in Gaussian Splatting official figure",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "fisheyedepth",
+    "name": "FisheyeDepth",
+    "summary": "Learns metric-scale self-supervised monocular fisheye depth from unrectified fisheye sequences coupled with robot odometry scale supervision.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "HKUST (Guangzhou); third-party rights retained",
+    "image": "images/catalog/fisheyedepth-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2409.15054v1/fig/framework916.png",
+    "imagePage": "https://arxiv.org/html/2409.15054v1#S3.F1",
+    "imageAlt": "Fig. 1: Structure of the FisheyeDepth model. (1) We introduce a fisheye camera model during training to reduce projection distortion. (2) Real-scale poses from the robot are incorp",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "fisheye-gs",
+    "name": "Fisheye-GS",
+    "summary": "Derives an equidistant fisheye projection and Jacobian as an extensible CUDA module for 3D Gaussian Splatting, reconstructing native fisheye scenes without rectilinear cropping.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Shanghai AI Laboratory; third-party rights retained",
+    "image": "images/catalog/fisheye-gs-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2409.04751v1/Fig/teaser.png",
+    "imagePage": "https://arxiv.org/html/2409.04751v1#S1.F1",
+    "imageAlt": "Figure 1 : Our Fisheye-GS. We have directly trained our 3DGS [ 13 ] model from images captured from fisheye cameras without undistortion to pinhole cameras. We then integrate our F",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "omni-stereo-candidate",
+    "name": "GI-Candidate Omni Stereo",
+    "summary": "Replaces uniform inverse-depth sweeps with geometry-informed distance candidates derived from disparity error statistics so lightweight multi-fisheye stereo adapts across variable baselines without retraining.",
+    "signals": [
+      "Vision",
+      "Stereo"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Carnegie Mellon University; third-party rights retained",
+    "image": "images/catalog/omni-stereo-candidate-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2405.05355v1/figures/architecture_overview.png",
+    "imagePage": "https://arxiv.org/html/2405.05355v1#S2.F2",
+    "imageAlt": "Fig. 2: Model Overview. The model takes three fisheye images as input during training and performs learned feature extraction with a shared feature extractor, builds a cost volume ",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "ray-scr",
+    "name": "Ray-SCR",
+    "summary": "Enables visual relocalization across mismatched pinhole, fisheye, and 360-degree cameras via ray-aligned feature descriptors and angular-error training in scene coordinate regression.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Stony Brook University; third-party rights retained",
+    "image": "images/catalog/ray-scr-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2611.03098v1/Figures/teaser_2.png",
+    "imagePage": "https://arxiv.org/html/2611.03098v1#S0.F1",
+    "imageAlt": "Figure 1 : Cross-camera localization with Ray-SCR. A scene mapped from panoramic images is queried using pinhole, fisheye, and 360 ∘ 360^{\\circ} cameras with substantially differen",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "omnivloc",
+    "name": "OmniVLoc",
+    "summary": "Represents scenes as a topo-metric panoramic landmark graph for resilient 6-DoF visual relocalization of omnidirectional cameras without full 3D point triangulation.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Shenzhen University; third-party rights retained",
+    "image": "images/catalog/omnivloc-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2610.27522v1/cover_fig.png",
+    "imagePage": "https://arxiv.org/html/2610.27522v1#S1.F1",
+    "imageAlt": "Fig. 1: Comparison between our topo-metric map and traditional 3D feature map. Traditional 3D mapping relies on multi-view triangulation and suffers from geometric degeneracy and c",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "mvp-slam",
+    "name": "MVP-SLAM",
+    "summary": "Combines opposite-facing Kannala-Brandt fisheye VIO, plane/wall segmentation, and architectural CAD floorplan priors inside an online tightly coupled factor graph.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "University of Luxembourg; third-party rights retained",
+    "image": "images/catalog/mvp-slam-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2609.39596v1/draft_MVP-SLAM-Figure2-20_cropped.png",
+    "imagePage": "https://arxiv.org/html/2609.39596v1#S1.F2",
+    "imageAlt": "Fig. 2 : System architecture of MVP-SLAM. Sensor and floor-plan inputs (left) feed a three-module pipeline whose optimized state is fed back into the SLAM system as persistent plan",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "panogs-slam",
+    "name": "PanoGS-SLAM",
+    "summary": "Performs real-time camera tracking and dense spherical 3D Gaussian mapping directly from monocular 360-degree equirectangular video.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Zhejiang University; third-party rights retained",
+    "image": "images/catalog/panogs-slam-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2609.17387v1/teaser_version3.png",
+    "imagePage": "https://arxiv.org/html/2609.17387v1#S1.F1",
+    "imageAlt": "Fig. 1: PanoGS-SLAM takes monocular panoramic input and performs differentiable rendering and pose optimization directly in the spherical domain. The large FoV provides strong cons",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "mfvins",
+    "name": "MFVINS",
+    "summary": "Extends multi-camera VIO to arbitrary multi-fisheye rigs with distortion-aware feature filtering, dynamic FoV adjustment, and fisheye-depth-assisted initialization.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Jeonbuk National University; third-party rights retained",
+    "image": "images/catalog/mfvins-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2609.08626v1/fig1.png",
+    "imagePage": "https://arxiv.org/html/2609.08626v1#S3.F1",
+    "imageAlt": "Figure 1: Framework of the proposed Multiple Fisheye Visual Inertial Systems (MFVINS). The upgraded modules are highlighted in red.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "parallax-aware-uav-panorama",
+    "name": "Parallax-Aware UAV Panorama",
+    "summary": "Pairs a four-fisheye airframe-integrated capture rig with parallax-aware real-time onboard ERP formation and visual-inertial state estimation evaluation.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Beihang University; third-party rights retained",
+    "image": "images/catalog/parallax-aware-uav-panorama-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2609.02319v2/Fig1_Teaser.png",
+    "imagePage": "https://arxiv.org/html/2609.02319v2#S1.F1",
+    "imageAlt": "Fig. 1: Concept of the parallax-aware onboard panoramic perception platform. Four synchronized fisheye streams are formed onboard into a continuous ERP stream that provides a commo",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "orbit-plus-plus",
+    "name": "ORBIT++",
+    "summary": "Benchmarks Structure-from-Motion and camera pose estimation in dynamic scenes using stabilized 360-degree video cropped across diverse camera fields of view and trajectories.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Google DeepMind; third-party rights retained",
+    "image": "images/catalog/orbit-plus-plus-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2608.22039v1/assets/example_videos.jpg",
+    "imagePage": "https://arxiv.org/html/2608.22039v1#S3.F4",
+    "imageAlt": "Figure 4 : Example benchmark videos. Our benchmark video clips show a diversity of scenes with varying degrees of dynamic object presence, reprojected to different rotation pattern",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "sphere-vio",
+    "name": "Sphere-VIO",
+    "summary": "Unifies mixed fisheye and pinhole multi-camera streams onto a spherical epipolar representation with hybrid feature tracking and spherical bearing-vector MSCKF estimation.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "HKUST (Guangzhou); third-party rights retained",
+    "image": "images/catalog/sphere-vio-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2606.29910v1/pictures/new_overview_pipeline_v3.jpg",
+    "imagePage": "https://arxiv.org/html/2606.29910v1#S2.F1",
+    "imageAlt": "Fig. 1 : Overview of the Sphere-VIO Framework. The orange module implements the USPM for multi-camera-to-spherical mapping, the blue module realizes the HOFA procedure with epipola",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "odgs-slam",
+    "name": "ODGS-SLAM",
+    "summary": "Performs equirectangular Gaussian splatting SLAM for both panoramic RGB and RGB-D streams with latitude-aware weighting and spherical camera pose optimization.",
+    "signals": [
+      "Vision",
+      "Depth"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "University of Innsbruck; third-party rights retained",
+    "image": "images/catalog/odgs-slam-cover-20261211.webp",
+    "imageSource": "https://odgs-slam.github.io/data/system-overview.webp",
+    "imagePage": "https://odgs-slam.github.io/",
+    "imageAlt": "ODGS-SLAM equirectangular Gaussian splatting SLAM overview",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "panoair",
+    "name": "PanoAir",
+    "summary": "Couples spherical panoramic loop closing and tight visual-inertial optimization alongside a cross-time RTK-grounded panoramic UAV dataset.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Sun Yat-sen University; third-party rights retained",
+    "image": "images/catalog/panoair-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2604.00852v1/dataset_plot3.png",
+    "imagePage": "https://arxiv.org/html/2604.00852v1#S2.F1",
+    "imageAlt": "Fig. 1: Overview of the proposed dataset. A panoramic camera is mounted on a UAV to collect panoramic-IMU data, with ground-truth trajectories recorded using an RTK ground station ",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "multi-lvi-sam",
+    "name": "Multi-LVI-SAM",
+    "summary": "Extends tightly coupled LiDAR-visual-inertial odometry to arbitrary multi-fisheye camera rigs by projecting spherical panoramic features against LiDAR depth.",
+    "signals": [
+      "Vision",
+      "LiDAR",
+      "IMU"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Tongji University; third-party rights retained",
+    "image": "images/catalog/multi-lvi-sam-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2509.05740v1/system.png",
+    "imagePage": "https://arxiv.org/html/2509.05740v1#S3.F1",
+    "imageAlt": "Fig. 1: Overview of the proposed system.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "mcoo-slam",
+    "name": "MCOO-SLAM",
+    "summary": "Constructs an omnidirectional multi-camera object-level SLAM system fusing spherical geometric tracking, open-vocabulary semantics, and omnidirectional object-graph loop closure.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Beijing Institute of Technology; third-party rights retained",
+    "image": "images/catalog/mcoo-slam-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2506.15402v1/Figures/Fig2.jpg",
+    "imagePage": "https://arxiv.org/html/2506.15402v1#S1.F2",
+    "imageAlt": "Fig. 2: Framework of the proposed MCOO-SLAM system, which mainly consists of three parts: multi-camera object-level odometry, omnidirectional loop-closing, and hierarchical scene u",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "bamf-slam",
+    "name": "BAMF-SLAM",
+    "summary": "Integrates recurrent optical-flow bundle adjustment into a multi-fisheye visual-inertial SLAM backend for robust indoor/outdoor tracking.",
+    "signals": [
+      "Vision",
+      "IMU"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "University of Stuttgart; third-party rights retained",
+    "image": "images/catalog/bamf-slam-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2306.01173v1/pipeline.png",
+    "imagePage": "https://arxiv.org/html/2306.01173v1#S4.F3",
+    "imageAlt": "Fig. 3: Overview of the proposed system.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "raycal",
+    "name": "RayCal",
+    "summary": "Recovers generic central and non-central pixel-to-ray maps directly from wild handheld video without checkerboards using learned dense tracking and bundle-adjusted ray fields.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Carnegie Mellon University; third-party rights retained",
+    "image": "images/catalog/raycal-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2612.16551v1/architecture-clear-isolated.png",
+    "imagePage": "https://arxiv.org/html/2612.16551v1#S1.F2",
+    "imageAlt": "Figure 2 : RayCal. A pretrained correspondence frontend tracks the input video, and bundle adjustment jointly recovers the ray map, camera poses, and 3D landmarks. In the inner loo",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "fisheye-polarization-calib",
+    "name": "Fisheye Polarization Calibration",
+    "summary": "Jointly calibrates Mueller-matrix lens retardance/diattenuation and polarizer angle errors of fisheye polarization cameras in the wild using natural skylight patterns.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Beihang University; third-party rights retained",
+    "image": "images/catalog/fisheye-polarization-calib-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2611.08911v1/overview2.png",
+    "imagePage": "https://arxiv.org/html/2611.08911v1#S1.F2",
+    "imageAlt": "Fig. 2: Overview of the proposed sky-based joint calibration framework. (a) Sky observations are filtered and paired using fixed geometric correspondences. (b) A shared eight-param",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "radial-homography-calib",
+    "name": "Radial Distortion Homography",
+    "summary": "Derives minimal solvers that jointly estimate planar homographies and one-parameter radial fisheye distortion from as few as two affine-covariant feature matches.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Ericsson Research; third-party rights retained",
+    "image": "images/catalog/radial-homography-calib-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2611.04822v1/figures/grossmunster_2d.png",
+    "imagePage": "https://arxiv.org/html/2611.04822v1#S5.F5",
+    "imageAlt": "Figure 5: Grossmünster Church: ( Left: ) Location of extracted SIFT correspondences (blue) of a fisheye-distorted input image. ( Right :) Corresponding 3D points (red) showing the ",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "co-calib",
+    "name": "CO-Calib",
+    "summary": "Improves multi-fisheye intrinsic/extrinsic calibration under high radial distortion (180-240 deg) via adaptive distortion-aware corner detection and Schur-based frame observability scoring.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "HKUST; third-party rights retained",
+    "image": "images/catalog/co-calib-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2607.05777v1/Fig/01_native_recall_heatmap_1x4_half.png",
+    "imagePage": "https://arxiv.org/html/2607.05777v1#S3.F1",
+    "imageAlt": "Fig. 1: Recall degradation of the geometry-based detector in fisheye images. The recall rate decreases as the FoV increases.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "incarpose",
+    "name": "InCaRPose",
+    "summary": "Estimates single-shot 6-DoF relative extrinsics between distorted wide-angle/fisheye cabin cameras via synthetic-to-real transfer without calibration targets.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "University of Wuppertal; third-party rights retained",
+    "image": "images/catalog/incarpose-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2604.03814v1/images/image_header_tight.png",
+    "imagePage": "https://arxiv.org/html/2604.03814v1#S1.F1",
+    "imageAlt": "Figure 1 : Our InCaRPose predicts the relative camera pose between a reference and a target view (shown as camera frustums). Trained exclusively on synthetic images, the model gene",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "fisheye-calib-adapter",
+    "name": "Fisheye-Calib-Adapter",
+    "summary": "Converts calibration parameters across Kannala-Brandt, Double Sphere, Unified Camera Model, Scaramuzza polynomial, and OpenCV fisheye models via closed-form initialization and nonlinear refinement.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "StradVision; third-party rights retained",
+    "image": "images/catalog/fisheye-calib-adapter-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2407.12405v2/figure2.png",
+    "imagePage": "https://arxiv.org/html/2407.12405v2#S3.F1",
+    "imageAlt": "Fig. 1: System overview",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "tsr-ego",
+    "name": "TSR-Ego",
+    "summary": "Recovers full-body 3D pose from head-mounted stereo fisheye video by combining causal temporal feature mixing with projection-guided stereo deformable cross-attention.",
+    "signals": [
+      "Vision",
+      "Stereo"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "UTSA; third-party rights retained",
+    "image": "images/catalog/tsr-ego-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2607.09169v1/TSR-Ego.png",
+    "imagePage": "https://arxiv.org/html/2607.09169v1#S3.F1",
+    "imageAlt": "Figure 1 : Overview of TSR-Ego. A causal stereo window is encoded by a shared visual backbone, temporally enriched by the proposed TFM, and decoded by a single-stage causal stereo ",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "fisheye-pose-projection",
+    "name": "Fisheye 3D HPE Projections",
+    "summary": "Systematically benchmarks camera projection models (rectilinear, cylindrical, equirectangular, stereographic, spherical) for 3D human pose estimation under extreme fisheye distortion and introduces the FISHnCHIPS dataset.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "RWTH Aachen University; third-party rights retained",
+    "image": "images/catalog/fisheye-pose-projection-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2506.19747v1/figures/dataset_images/samples.png",
+    "imagePage": "https://arxiv.org/html/2506.19747v1#S1.F1",
+    "imageAlt": "Fig. 1 : Sample images from our FISHnCHIPS dataset, crops and predicted poses under heavy fisheye distortion. Color legend: Ground truth Predictions",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "fish2mesh",
+    "name": "Fish2Mesh",
+    "summary": "Recovers full 3D SMPL body shape and pose directly from downward-facing monocular fisheye head-mounted imagery using ego-position-embedded Swin Transformer blocks.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Santa Clara University; third-party rights retained",
+    "image": "images/catalog/fish2mesh-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2503.06089v1/fig/frame.png",
+    "imagePage": "https://arxiv.org/html/2503.06089v1#S2.F2",
+    "imageAlt": "Architecture of the Fish2Mesh Transformer model for 3D human mesh recovery from egocentric fisheye vision",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "fisheyevit-mocap",
+    "name": "FisheyeViT MoCap",
+    "summary": "Introduces FisheyeViT to extract patch-level features on undistorted/raw egocentric fisheye patches together with a diffusion motion refiner for whole-body and hand capture.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "MPI Informatics; third-party rights retained",
+    "image": "images/catalog/fisheyevit-mocap-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2311.16495v1/method_pixel_aligned_crop.png",
+    "imagePage": "https://arxiv.org/html/2311.16495v1#S2.F2",
+    "imageAlt": "Figure 2 : Overview of our whole-body motion capture pipeline. We first use FisheyeViT to undistort the input image and generate image feature tokens ( 3.1.1 ). Next, we use a 1D c",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "robopose-umi-error",
+    "name": "UMI Tracking Error Study",
+    "summary": "Quantifies how SLAM, ArUco, Quest, iPhone, and Vive pose noise affect UMI imitation policies on fisheye wrist rigs across controlled translation/rotation perturbations.",
+    "signals": [
+      "Vision",
+      "State"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Shanghai Jiao Tong University; third-party rights retained",
+    "image": "images/catalog/robopose-umi-error-cover-20261211.webp",
+    "imageSource": "https://lihongcs.github.io/robopose/media/overview.webp",
+    "imagePage": "https://lihongcs.github.io/robopose/",
+    "imageAlt": "Empirical evaluation of pose tracking error impact on UMI manipulation policies",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "rolo-panoramic",
+    "name": "ROLO",
+    "summary": "Performs ERP-native open-vocabulary referring segmentation across full 360-degree panoramas so mobile robots locate and orient toward named targets in a single panoramic observation.",
+    "signals": [
+      "Vision",
+      "Language"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Hunan University; third-party rights retained",
+    "image": "images/catalog/rolo-panoramic-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2612.04024v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.04024v1#S1.F1",
+    "imageAlt": "Fig. 1 : Overview of Robot Only Looks Once (ROLO) for open-vocabulary panoramic referring segmentation and embodied inspection. Left: Limited field-of-view sensing may require addi",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "fuseye",
+    "name": "FUSEye",
+    "summary": "Adapts frozen COCO-pretrained YOLO detectors to distorted native fisheye robotics imagery via overlapping crop tiling and zero-initialized residual adapters.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Hunan University; third-party rights retained",
+    "image": "images/catalog/fuseye-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2610.02799v1/2.png",
+    "imagePage": "https://arxiv.org/html/2610.02799v1#S3.F1",
+    "imageAlt": "Fig. 1: Overall architecture of FUSEye. FUSEye adapts a COCO-pretrained detector to fisheye imagery while keeping its backbone weights frozen. It combines overlapping-view inferenc",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "fisheye-vla",
+    "name": "Fisheye-VLA",
+    "summary": "Replaces multi-camera front+wrist rigs with a single fisheye camera by feeding the policy a global resized fisheye view alongside two end-effector-projected rectilinear crops.",
+    "signals": [
+      "Vision",
+      "State",
+      "Language"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "CUHK; third-party rights retained",
+    "image": "images/catalog/fisheye-vla-cover-20261211.webp",
+    "imageSource": "https://fisheyevla.github.io/static/images/pipeline.png",
+    "imagePage": "https://fisheyevla.github.io",
+    "imageAlt": "Fisheye-VLA architecture extracting global context and dynamic focal crops from a single fisheye stream",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "spot-teleop",
+    "name": "SPOT",
+    "summary": "Couples binocular wide-FoV fisheye streaming and torso/locomotion pose decoupling for immersive long-horizon humanoid mobile manipulation teleoperation.",
+    "signals": [
+      "Vision",
+      "Stereo",
+      "State"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "UMass Amherst; third-party rights retained",
+    "image": "images/catalog/spot-teleop-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2609.07933v1/pipeline.png",
+    "imagePage": "https://arxiv.org/html/2609.07933v1#S3.F3",
+    "imageAlt": "Figure 3: Overview of the system architecture.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "omnidp",
+    "name": "OmniDP",
+    "summary": "Integrates 360-degree omnidirectional perception into diffusion-based humanoid whole-body manipulation policies for tasks involving out-of-FOV targets and large workspaces.",
+    "signals": [
+      "Vision",
+      "LiDAR",
+      "State"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Tsinghua University; third-party rights retained",
+    "image": "images/catalog/omnidp-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2603.05355v1/teaser3.png",
+    "imagePage": "https://arxiv.org/html/2603.05355v1#S1.F1",
+    "imageAlt": "Fig. 1 : Omni-Manip. (a) The narrow field of view of RGB-D cameras prevents perception of objects outside visual range, causing task failures and collisions in space-constrained en",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "robo-fisheye",
+    "name": "Rethinking Wrist Fisheye",
+    "summary": "Systematically evaluates how fisheye FoV and radial distortion affect spatial localization, cross-scene generalization, and UMI manipulation policy transfer in simulation and on real robots.",
+    "signals": [
+      "Vision",
+      "State"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Shanghai Jiao Tong University; third-party rights retained",
+    "image": "images/catalog/robo-fisheye-cover-20261211.webp",
+    "imageSource": "https://robo-fisheye.github.io/static/images/figure1.png",
+    "imagePage": "https://robo-fisheye.github.io/",
+    "imageAlt": "Empirical analysis of wrist fisheye camera properties in robotic manipulation",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "panorama-embodied-survey",
+    "name": "PANORAMA Survey",
+    "summary": "Surveys omnidirectional and fisheye sensing, distortion-aware representation learning, SLAM/navigation, and human-robot 360-degree perception for embodied AI.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "HKUST (Guangzhou); third-party rights retained",
+    "image": "images/catalog/panorama-embodied-survey-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2509.12989v1/Figure3.png",
+    "imagePage": "https://arxiv.org/html/2509.12989v1#Sx3.F2",
+    "imageAlt": "Figure 2: The overview of the system architecture.",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "vr180-stereo-dataset",
+    "name": "Stereo VR180 Dataset",
+    "summary": "Provides camera-native dual-fisheye and calibrated half-equirectangular stereo VR180 video clips with lens intrinsics across 41 real scene categories.",
+    "signals": [
+      "Vision",
+      "Stereo"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Independent Researcher; third-party rights retained",
+    "image": "images/catalog/vr180-stereo-dataset-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2610.10607v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2610.10607v1#S0.F1",
+    "imageAlt": "Figure 1. Top: one stereo sample as released, in native fisheye and half-equirectangular (half-EQ) form for both eyes. Bottom: half-EQ left-eye frames from eight of the 41 scene ty",
+    "imageType": "Dataset example",
+    "coverage": "Scene / camera",
+    "datasetName": "Stereo VR180 Dataset",
+    "datasetSummary": "Provides camera-native dual-fisheye and calibrated half-equirectangular stereo VR180 video clips with lens intrinsics across 41 real scene categories.",
+    "datasetImage": "images/catalog/vr180-stereo-dataset-cover-20261211.webp",
+    "datasetImageSource": "https://arxiv.org/html/2610.10607v1/teaser.png",
+    "datasetImagePage": "https://arxiv.org/html/2610.10607v1#S0.F1",
+    "datasetImageAlt": "Figure 1. Top: one stereo sample as released, in native fisheye and half-equirectangular (half-EQ) form for both eyes. Bottom: half-EQ left-eye frames from eight of the 41 scene ty",
+    "datasetImageType": "Dataset example",
+    "datasetImageCredit": "Independent Researcher; third-party rights retained"
+  },
+  {
+    "id": "ob3d-dataset",
+    "name": "OB3D",
+    "summary": "Synthetic Blender 360-degree benchmark delivering omnidirectional RGB, exact depth maps, surface normals, poses, and OpenMVG sparse point clouds across indoor and outdoor scenes.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Tohoku University; third-party rights retained",
+    "image": "images/catalog/ob3d-dataset-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2505.20126v1/data-generation-pipeline.png",
+    "imagePage": "https://arxiv.org/html/2505.20126v1#S3.F2",
+    "imageAlt": "Figure 2: Pipeline of creating OB3D: RGB images (omnidirectional images), depth maps, normal maps, camera parameters for each image, and sparse 3D point cloud obtained using OpenMV",
+    "imageType": "Dataset example",
+    "coverage": "Scene / camera",
+    "datasetName": "OB3D",
+    "datasetSummary": "Synthetic Blender 360-degree benchmark delivering omnidirectional RGB, exact depth maps, surface normals, poses, and OpenMVG sparse point clouds across indoor and outdoor scenes.",
+    "datasetImage": "images/catalog/ob3d-dataset-cover-20261211.webp",
+    "datasetImageSource": "https://arxiv.org/html/2505.20126v1/data-generation-pipeline.png",
+    "datasetImagePage": "https://arxiv.org/html/2505.20126v1#S3.F2",
+    "datasetImageAlt": "Figure 2: Pipeline of creating OB3D: RGB images (omnidirectional images), depth maps, normal maps, camera parameters for each image, and sparse 3D point cloud obtained using OpenMV",
+    "datasetImageType": "Dataset example",
+    "datasetImageCredit": "Tohoku University; third-party rights retained"
+  },
+  {
+    "id": "fiord-dataset",
+    "name": "FIORD",
+    "summary": "Combines native dual-fisheye camera sequences with registered Faro terrestrial LiDAR ground-truth scans across real indoor and outdoor architectural scenes.",
+    "signals": [
+      "Vision",
+      "LiDAR"
+    ],
+    "reviewed": "2026-12-11",
+    "credit": "Tampere University; third-party rights retained",
+    "image": "images/catalog/fiord-dataset-cover-20261211.webp",
+    "imageSource": "https://arxiv.org/html/2504.01732v1/Fig1_iimg1.png",
+    "imagePage": "https://arxiv.org/html/2504.01732v1#S0.F1",
+    "imageAlt": "Figure 1 : Example data capture setup. The top image shows an example placement of camera in one of our scenes (depicted as its dense point cloud from Faro scanner), while the bott",
+    "imageType": "Dataset example",
+    "coverage": "Scene / camera",
+    "datasetName": "FIORD",
+    "datasetSummary": "Combines native dual-fisheye camera sequences with registered Faro terrestrial LiDAR ground-truth scans across real indoor and outdoor architectural scenes.",
+    "datasetImage": "images/catalog/fiord-dataset-cover-20261211.webp",
+    "datasetImageSource": "https://arxiv.org/html/2504.01732v1/Fig1_iimg1.png",
+    "datasetImagePage": "https://arxiv.org/html/2504.01732v1#S0.F1",
+    "datasetImageAlt": "Figure 1 : Example data capture setup. The top image shows an example placement of camera in one of our scenes (depicted as its dense point cloud from Faro scanner), while the bott",
+    "datasetImageType": "Dataset example",
+    "datasetImageCredit": "Tampere University; third-party rights retained"
   }
 ]

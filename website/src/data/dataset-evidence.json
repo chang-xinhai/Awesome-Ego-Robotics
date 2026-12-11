@@ -19812,6 +19812,215 @@
           "https://arxiv.org/html/2611.39508v1"
         ]
       }
+    },
+    "vr180-stereo-dataset": {
+      "reportedScale": {
+        "scenes": 41,
+        "scope": "41 distinct real-world VR180 environment categories"
+      },
+      "publicScale": {
+        "scope": "Public native-fisheye and half-EQ stereo clips hosted at lulinxuan/VR180"
+      },
+      "access": "Public download",
+      "formats": [
+        "PNG",
+        "MP4",
+        "JSON"
+      ],
+      "observations": "Left and right native camera-sensor fisheye frames alongside calibrated half-equirectangular stereo projections.",
+      "labels": "Lens calibration parameters, dual-fisheye stereo alignment, and half-EQ rectification metadata.",
+      "bodyCoverage": "Scene / camera",
+      "annotationType": "measured",
+      "dataRole": "reference",
+      "scaleType": "scenes",
+      "recordedSignals": [
+        "Vision",
+        "Stereo"
+      ],
+      "syntheticSignals": [],
+      "cameraSetup": "Professional dual-fisheye stereo VR180 camera (Blackmagic URSA Cine Immersive).",
+      "recordedStreams": "Native 8K dual-fisheye stereo pairs and 7K half-equirectangular rectified stereo views.",
+      "coordinateFrame": "Calibrated left-right spherical stereo rig frames.",
+      "calibration": "Direct manufacturer/sensor factory and fine stereo-fisheye calibration.",
+      "name": "Stereo VR180 Dataset",
+      "summary": "Provides camera-native dual-fisheye and calibrated half-equirectangular stereo VR180 video clips with lens intrinsics across 41 real scene categories.",
+      "verified": "2026-12-11",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2610.10607"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/lulinxuan/vr180-dataset-tools"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/lulinxuan/VR180"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2610.10607"
+        ],
+        "observations": [
+          "https://arxiv.org/abs/2610.10607"
+        ],
+        "labels": [
+          "https://arxiv.org/abs/2610.10607"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2610.10607"
+        ],
+        "dataRole": [
+          "https://arxiv.org/abs/2610.10607"
+        ],
+        "cameraSetup": [
+          "https://arxiv.org/abs/2610.10607"
+        ],
+        "calibration": [
+          "https://arxiv.org/abs/2610.10607"
+        ],
+        "recordedStreams": [
+          "https://arxiv.org/abs/2610.10607"
+        ]
+      }
+    },
+    "ob3d-dataset": {
+      "reportedScale": {
+        "scope": "Indoor and outdoor omnidirectional Blender scenes for 360 NVS and surface reconstruction"
+      },
+      "publicScale": {
+        "scope": "Full synthetic dataset posted on Kaggle alongside Blender rendering scripts"
+      },
+      "access": "Public download",
+      "formats": [
+        "PNG",
+        "EXR",
+        "JSON"
+      ],
+      "observations": "Rendered equirectangular 360-degree RGB views from indoor and outdoor architectural scenes.",
+      "labels": "Exact synthetic depth maps, surface normals, camera poses, and OpenMVG point clouds.",
+      "bodyCoverage": "Scene / camera",
+      "annotationType": "synthetic",
+      "dataRole": "synthetic",
+      "scaleType": "scenes",
+      "recordedSignals": [],
+      "syntheticSignals": [
+        "Vision",
+        "Depth"
+      ],
+      "cameraSetup": "Virtual equirectangular 360-degree spherical camera paths in Cycles/Blender.",
+      "recordedStreams": "360-degree RGB, synthetic depth, surface normals, and SfM poses.",
+      "coordinateFrame": "World-aligned Blender scene frame.",
+      "calibration": "Exact virtual spherical camera parameters.",
+      "name": "OB3D",
+      "summary": "Synthetic Blender 360-degree benchmark delivering omnidirectional RGB, exact depth maps, surface normals, poses, and OpenMVG sparse point clouds across indoor and outdoor scenes.",
+      "verified": "2026-12-11",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2505.20126"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/gsisaoki/Omnidirectional_Blender_3D_Dataset"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://www.kaggle.com/datasets/shintacs/ob3d-dataset"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2505.20126"
+        ],
+        "observations": [
+          "https://arxiv.org/abs/2505.20126"
+        ],
+        "labels": [
+          "https://arxiv.org/abs/2505.20126"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2505.20126"
+        ],
+        "dataRole": [
+          "https://arxiv.org/abs/2505.20126"
+        ],
+        "cameraSetup": [
+          "https://arxiv.org/abs/2505.20126"
+        ],
+        "calibration": [
+          "https://arxiv.org/abs/2505.20126"
+        ],
+        "recordedStreams": [
+          "https://arxiv.org/abs/2505.20126"
+        ]
+      }
+    },
+    "fiord-dataset": {
+      "reportedScale": {
+        "scope": "Real indoor and outdoor scenes captured with dual-fisheye cameras and Faro terrestrial laser scanner"
+      },
+      "publicScale": {
+        "scope": "Dataset release documented in SCIA 2025 paper"
+      },
+      "access": "Research release",
+      "formats": [
+        "PNG",
+        "PLY",
+        "JSON"
+      ],
+      "observations": "Native wide-angle dual-fisheye captures paired with terrestrial laser scans.",
+      "labels": "Dense registered LiDAR point clouds and fisheye camera poses.",
+      "bodyCoverage": "Scene / camera",
+      "annotationType": "measured",
+      "dataRole": "reference",
+      "scaleType": "scenes",
+      "recordedSignals": [
+        "Vision",
+        "LiDAR"
+      ],
+      "syntheticSignals": [],
+      "cameraSetup": "Insta360 One RS 1-Inch dual-fisheye camera with registered Faro Focus laser scanner.",
+      "recordedStreams": "Uncropped wide-angle fisheye images and terrestrial laser scans.",
+      "coordinateFrame": "LiDAR-aligned metric world frame.",
+      "calibration": "Joint multi-fisheye and COLMAP/LiDAR registration poses.",
+      "name": "FIORD",
+      "summary": "Combines native dual-fisheye camera sequences with registered Faro terrestrial LiDAR ground-truth scans across real indoor and outdoor architectural scenes.",
+      "verified": "2026-12-11",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2504.01732"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2504.01732"
+        ],
+        "observations": [
+          "https://arxiv.org/abs/2504.01732"
+        ],
+        "labels": [
+          "https://arxiv.org/abs/2504.01732"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2504.01732"
+        ],
+        "dataRole": [
+          "https://arxiv.org/abs/2504.01732"
+        ],
+        "cameraSetup": [
+          "https://arxiv.org/abs/2504.01732"
+        ],
+        "calibration": [
+          "https://arxiv.org/abs/2504.01732"
+        ],
+        "recordedStreams": [
+          "https://arxiv.org/abs/2504.01732"
+        ]
+      }
     }
   }
 }

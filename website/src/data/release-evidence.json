@@ -17476,18 +17476,19 @@
       ]
     },
     "fisheye3r": {
-      "status": "unknown",
-      "availability": "Research reference",
-      "softwareStatus": "Author repository lists implementation as coming soon.",
-      "verified": "2026-11-08",
+      "status": "open",
+      "availability": "Open-source research code (Apache-2.0)",
+      "softwareStatus": "Official Apache-2.0 repository (android-xr/fisheye3r) releases models, configs, data processing, evaluation, and training code.",
+      "verified": "2026-12-11",
       "evidence": [
         {
-          "label": "Official project or implementation",
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2603.28896"
+        },
+        {
+          "label": "Code (Apache-2.0)",
           "url": "https://github.com/android-xr/fisheye3r"
         }
-      ],
-      "notes": [
-        "Official repository is a placeholder with implementation coming soon; no direct Ego / UMI deployment claim."
       ]
     },
     "ceres-capture": {
@@ -23997,6 +23998,1120 @@
           "url": "https://arxiv.org/html/2611.07463v1"
         }
       ]
+    },
+    "grace-camera-agnostic-3r": {
+      "status": "unknown",
+      "availability": "Research project page",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.03061"
+        },
+        {
+          "label": "Project",
+          "url": "https://antigravity-tech.github.io/GRACE/"
+        }
+      ],
+      "notes": [
+        "Project page live; public source code and weights have not been released at verification."
+      ]
+    },
+    "fast-3d-gaussian-raytracing": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.40342"
+        }
+      ],
+      "notes": [
+        "Research paper describing hit-count-regularized 3D Gaussian ray tracing; code release not linked at verification."
+      ]
+    },
+    "anycam4d": {
+      "status": "open",
+      "availability": "Open-source code (Apache-2.0) and dataset",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.34223"
+        },
+        {
+          "label": "Project",
+          "url": "https://sascha-kirch.github.io/anycam4d/"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/sascha-kirch/anycam4d"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/sascha-kirch/dynopsis"
+        }
+      ],
+      "softwareStatus": "Official Apache-2.0 repository (sascha-kirch/anycam4d) includes training/rendering code; DynOPSIS benchmark dataset hosted on Hugging Face.",
+      "notes": [
+        "Dataset hosted at sascha-kirch/dynopsis on Hugging Face."
+      ]
+    },
+    "gofish": {
+      "status": "partial",
+      "availability": "Research code and dataset",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2610.37818"
+        },
+        {
+          "label": "Project",
+          "url": "https://3dgofish.github.io"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/tuallen/GOFish"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/AllenTu/GOFish-scenes"
+        }
+      ],
+      "softwareStatus": "Repository tuallen/GOFish releases source code under custom/mixed third-party license terms.",
+      "notes": [
+        "Scene benchmark archive published on Hugging Face (AllenTu/GOFish-scenes)."
+      ]
+    },
+    "heterogeneous-nvs-3r": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2610.03522"
+        }
+      ],
+      "notes": [
+        "NeurIPS 2026 paper on heterogeneous feed-forward NVS; public repository not released at verification."
+      ]
+    },
+    "decoupling-spherical-depth": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.38856"
+        }
+      ],
+      "notes": [
+        "Research paper; official implementation not published at verification."
+      ]
+    },
+    "sccm": {
+      "status": "open",
+      "availability": "Open-source code (MIT) and weights",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.36545"
+        },
+        {
+          "label": "Project",
+          "url": "https://gandanlee.github.io/sccm/"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/gandanlee/sccm"
+        },
+        {
+          "label": "Models",
+          "url": "https://huggingface.co/gandan-lee/sccm"
+        }
+      ],
+      "softwareStatus": "MIT repository (gandanlee/sccm) ships matcher code, configs, evaluation scripts, and Hugging Face checkpoints (gandan-lee/sccm)."
+    },
+    "meow-3d": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.35658"
+        }
+      ],
+      "notes": [
+        "Calibration-free mixed-camera reconstruction model; code and Lenscope data engine not publicly released at verification."
+      ]
+    },
+    "rigor-3d": {
+      "status": "open",
+      "availability": "Open-source code (Apache-2.0)",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.13504"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/TangentH/RIGOR"
+        }
+      ],
+      "softwareStatus": "Official Apache-2.0 repository (TangentH/RIGOR) releases rig-informed omnidirectional reconstruction code."
+    },
+    "conegaussian": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.13397"
+        }
+      ],
+      "notes": [
+        "Research paper introducing anti-aliased cone Gaussian ray tracing; repository not linked at verification."
+      ]
+    },
+    "swept-omni-stereo": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2607.11097"
+        }
+      ],
+      "notes": [
+        "Hardware and matching evaluation reported on wide-baseline UAV fisheye rig; code not publicly released."
+      ]
+    },
+    "raytun3r": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2607.02711"
+        }
+      ],
+      "notes": [
+        "Online test-time adaptation paper; code repository not published at verification."
+      ]
+    },
+    "unitrisplat": {
+      "status": "open",
+      "availability": "Open-source code (MIT)",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2606.29794"
+        },
+        {
+          "label": "Project",
+          "url": "https://yipengzhu0809.github.io/UniTriSplat/"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/yipengzhu0809/UniTriSplat"
+        }
+      ],
+      "softwareStatus": "MIT repository (yipengzhu0809/UniTriSplat) provides CUDA HEALPix Gaussian renderer and training scripts (inherits 3DGS third-party notice)."
+    },
+    "spherical-erp-stereo": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2606.24847"
+        }
+      ],
+      "notes": [
+        "Modular geometric preprocessing and optical-flow disparity study; code not publicly linked."
+      ]
+    },
+    "sphere-depth": {
+      "status": "partial",
+      "availability": "Research evaluation scripts",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2604.23432"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/sgazzeh/Sphere_depth"
+        }
+      ],
+      "softwareStatus": "GitHub repository (sgazzeh/Sphere_depth) releases orientation benchmark and plotting scripts without a root LICENSE file."
+    },
+    "fishrope": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2604.10391"
+        }
+      ],
+      "notes": [
+        "Foundation encoder adaptation paper evaluated on WoodScape and SynWoodScapes; code not publicly released."
+      ]
+    },
+    "directfisheye-gs": {
+      "status": "partial",
+      "availability": "Research code (noncommercial license)",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2604.00648"
+        },
+        {
+          "label": "Project",
+          "url": "https://yzxqh.github.io/DirectFisheye-GS/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Metaverse-AI-Lab-THU/DirectFisheye-GS"
+        }
+      ],
+      "softwareStatus": "GitHub repository (Metaverse-AI-Lab-THU/DirectFisheye-GS) releases native fisheye 3DGS code with noncommercial license restrictions."
+    },
+    "pfgs360": {
+      "status": "partial",
+      "availability": "Research source code",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2603.23324"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/zcq15/PFGS360"
+        }
+      ],
+      "softwareStatus": "Official repository (zcq15/PFGS360) provides training/evaluation scripts on OB3D and Ricoh360 without a root LICENSE file."
+    },
+    "cam3r": {
+      "status": "partial",
+      "availability": "Research code and public weights",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2603.22631"
+        },
+        {
+          "label": "Project",
+          "url": "https://nam1410.github.io/cam3r"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/nam1410/cam3r"
+        },
+        {
+          "label": "Models",
+          "url": "https://huggingface.co/gnam8991/cam3r"
+        }
+      ],
+      "softwareStatus": "Repository nam1410/cam3r provides evaluation code and NOTICE terms alongside Hugging Face weights (gnam8991/cam3r)."
+    },
+    "fullcircle-360": {
+      "status": "open",
+      "availability": "Open-source code (Apache-2.0) and dataset",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2603.22572"
+        },
+        {
+          "label": "Project",
+          "url": "https://theialab.github.io/fullcircle"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/theialab/fullcircle"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/youlenda/FullCircle"
+        }
+      ],
+      "softwareStatus": "Official Apache-2.0 codebase (theialab/fullcircle, built on 3dgrut) and casual 360 capture dataset (youlenda/FullCircle) are public."
+    },
+    "panovggt": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2603.17571"
+        }
+      ],
+      "notes": [
+        "CVPR 2026 paper; official repository not published at verification."
+      ]
+    },
+    "spherical-gof": {
+      "status": "partial",
+      "availability": "Research source code",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2603.08503"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/1170632760/Spherical-GOF"
+        }
+      ],
+      "softwareStatus": "Repository 1170632760/Spherical-GOF includes mesh extraction, rendering, and evaluation scripts under custom LICENSE.md terms."
+    },
+    "wid3r": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2602.05321"
+        }
+      ],
+      "notes": [
+        "Calibration-free wide-FOV 3R paper; code not publicly released at verification."
+      ]
+    },
+    "fisheye-stereo-range-error": {
+      "status": "unknown",
+      "availability": "Analytical paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2602.02973"
+        }
+      ],
+      "notes": [
+        "Theoretical stereo error analysis paper with closed-form derivations."
+      ]
+    },
+    "cross360": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2601.17271"
+        }
+      ],
+      "notes": [
+        "IEEE TIP 2026 monocular panoramic depth paper; code not publicly linked."
+      ]
+    },
+    "unified-spherical-frontend": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2511.18174"
+        }
+      ],
+      "notes": [
+        "CVPR 2026 spherical camera-agnostic encoder paper; repository not publicly linked at verification."
+      ]
+    },
+    "pfdepth": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2509.26008"
+        }
+      ],
+      "notes": [
+        "ACM MM 2025 heterogeneous depth paper; official repo not linked."
+      ]
+    },
+    "3dgeer": {
+      "status": "partial",
+      "availability": "Open-source AGPL-3.0 research code",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2505.24053"
+        },
+        {
+          "label": "Project",
+          "url": "https://zixunh.github.io/3d-geer"
+        },
+        {
+          "label": "Code (AGPL-3.0)",
+          "url": "https://github.com/boschresearch/3dgeer"
+        }
+      ],
+      "softwareStatus": "Bosch Research repository (boschresearch/3dgeer) releases AGPL-3.0 CUDA implementation (plus Inria 3DGS third-party terms)."
+    },
+    "attention-on-the-sphere": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2505.11157"
+        }
+      ],
+      "notes": [
+        "Spherical Transformer architecture paper built atop NVIDIA torch-harmonics."
+      ]
+    },
+    "sc-omnigs": {
+      "status": "unknown",
+      "availability": "Project page only",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2502.04734"
+        },
+        {
+          "label": "Project",
+          "url": "https://chenyingshu.github.io/sc-omnigs/"
+        }
+      ],
+      "softwareStatus": "Project page live (chenyingshu.github.io/sc-omnigs); public Python training code not hosted in site repository."
+    },
+    "3dgut": {
+      "status": "open",
+      "availability": "Open-source code (Apache-2.0)",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2412.12507"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/nv-tlabs/3dgrut"
+        }
+      ],
+      "softwareStatus": "Official Apache-2.0 repository (nv-tlabs/3dgrut) ships full 3DGUT + 3DGRT CUDA/PyTorch pipeline."
+    },
+    "fisheyedepth": {
+      "status": "partial",
+      "availability": "Research source code",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2409.15054"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/guoyangzhao/FisheyeDepth"
+        }
+      ],
+      "softwareStatus": "GitHub repository (guoyangzhao/FisheyeDepth) provides monodepth training/demo scripts and configs without a root LICENSE file."
+    },
+    "fisheye-gs": {
+      "status": "partial",
+      "availability": "Research source code",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2409.04751"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/zmliao/Fisheye-GS"
+        }
+      ],
+      "softwareStatus": "Repository zmliao/Fisheye-GS provides ScanNet++ fisheye preprocessing and CUDA renderer code without a root LICENSE file."
+    },
+    "omni-stereo-candidate": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2405.05355"
+        }
+      ],
+      "notes": [
+        "Lightweight multi-fisheye stereo baseline adaptation study; official repo not released."
+      ]
+    },
+    "ray-scr": {
+      "status": "unknown",
+      "availability": "Project page only",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.03098"
+        },
+        {
+          "label": "Project",
+          "url": "https://jaeminch0.github.io/ray-scr-generalizing-scene-coordinate-regression-across-camera-models/"
+        }
+      ],
+      "softwareStatus": "WACV 2027 project page is live; public implementation repo returned 404/pending at verification."
+    },
+    "omnivloc": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2610.27522"
+        }
+      ],
+      "notes": [
+        "Research paper; code not publicly linked at verification."
+      ]
+    },
+    "mvp-slam": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.39596"
+        }
+      ],
+      "notes": [
+        "Dual-fisheye VIO with floorplan priors evaluated on Hilti; code not released yet."
+      ]
+    },
+    "panogs-slam": {
+      "status": "unknown",
+      "availability": "Dataset placeholder repository",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.17387"
+        },
+        {
+          "label": "Dataset placeholder",
+          "url": "https://github.com/guoxf304/SynPano-Dataset"
+        }
+      ],
+      "softwareStatus": "Linked SynPano-Dataset repo currently hosts README and asset previews while full data/code upload is prepared."
+    },
+    "mfvins": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.08626"
+        }
+      ],
+      "notes": [
+        "Multi-fisheye VI-SLAM paper; official code not linked at verification."
+      ]
+    },
+    "parallax-aware-uav-panorama": {
+      "status": "open",
+      "availability": "Open-source code and hardware specs (MIT)",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.02319"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/DUNDAI1998/parallax-aware-uav-panorama"
+        }
+      ],
+      "softwareStatus": "MIT repository (DUNDAI1998/parallax-aware-uav-panorama) includes calibration, configs, hardware design, and dataset documentation."
+    },
+    "orbit-plus-plus": {
+      "status": "open",
+      "availability": "Open-source benchmark code (Apache-2.0)",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2608.22039"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/google-deepmind/orbit_sfm"
+        }
+      ],
+      "softwareStatus": "Official Apache-2.0 repo (google-deepmind/orbit_sfm) provides clip lists, camera configs, trajectory loaders, and evaluation notebooks."
+    },
+    "sphere-vio": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2606.29910"
+        }
+      ],
+      "notes": [
+        "Heterogeneous multi-camera VIO paper; repository not released yet."
+      ]
+    },
+    "odgs-slam": {
+      "status": "partial",
+      "availability": "Research code and dataset",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Spiss_ODGS-SLAM_Omnidirectional_Gaussian_Splatting_SLAM_CVPR_2026_paper.html"
+        },
+        {
+          "label": "Project",
+          "url": "https://odgs-slam.github.io/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/odgs-slam/odgs-slam"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://researchdata.uibk.ac.at/records/z6f6r-sjc65"
+        }
+      ],
+      "softwareStatus": "Official repository (odgs-slam/odgs-slam) provides CVPR 2026 code under custom license terms alongside University of Innsbruck dataset."
+    },
+    "panoair": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2604.00852"
+        }
+      ],
+      "notes": [
+        "Panoramic VI-SLAM and UAV benchmark paper; code/dataset download pending publication."
+      ]
+    },
+    "multi-lvi-sam": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2509.05740"
+        }
+      ],
+      "notes": [
+        "Multi-fisheye LiDAR-VI odometry paper; source code not linked."
+      ]
+    },
+    "mcoo-slam": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2506.15402"
+        }
+      ],
+      "notes": [
+        "Research paper; code not publicly linked at verification."
+      ]
+    },
+    "bamf-slam": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2306.01173"
+        }
+      ],
+      "notes": [
+        "ICRA 2023 multi-fisheye VI-SLAM paper without public repository."
+      ]
+    },
+    "raycal": {
+      "status": "unknown",
+      "availability": "Project page only",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.16551"
+        },
+        {
+          "label": "Project",
+          "url": "https://ray-cal.github.io/"
+        }
+      ],
+      "softwareStatus": "Official project page (ray-cal.github.io) is live; code repository pending release."
+    },
+    "fisheye-polarization-calib": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.08911"
+        }
+      ],
+      "notes": [
+        "In-the-wild skylight calibration paper; code not publicly linked."
+      ]
+    },
+    "radial-homography-calib": {
+      "status": "open",
+      "availability": "Open-source C++/Python library (MIT)",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.04822"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/marcusvaltonen/HomLib"
+        }
+      ],
+      "softwareStatus": "Official MIT library (marcusvaltonen/HomLib) implements minimal homography and radial-distortion solvers with Python bindings."
+    },
+    "co-calib": {
+      "status": "partial",
+      "availability": "Research codebase",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2607.05777"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/HKUST-Aerial-Robotics/CO-Calib"
+        }
+      ],
+      "softwareStatus": "Official HKUST Aerial Robotics repo (CO-Calib) provides C++ multi-fisheye calibration codebase under custom LICENSE terms."
+    },
+    "incarpose": {
+      "status": "partial",
+      "availability": "Research codebase",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2604.03814"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/felixstillger/InCaRPose"
+        }
+      ],
+      "softwareStatus": "Official repo (felixstillger/InCaRPose) provides training and evaluation scripts without a root LICENSE file."
+    },
+    "fisheye-calib-adapter": {
+      "status": "open",
+      "availability": "Open-source tool (MIT)",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2407.12405"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/eowjd0512/fisheye-calib-adapter"
+        }
+      ],
+      "softwareStatus": "MIT C++ library and CLI (eowjd0512/fisheye-calib-adapter) with Docker and sample datasets."
+    },
+    "tsr-ego": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2607.09169"
+        }
+      ],
+      "notes": [
+        "Evaluated on UnrealEgo2 and UnrealEgo-RW stereo fisheye benchmarks; code not publicly linked."
+      ]
+    },
+    "fisheye-pose-projection": {
+      "status": "unknown",
+      "availability": "Project page only",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2506.19747"
+        },
+        {
+          "label": "Project",
+          "url": "https://www.vision.rwth-aachen.de/fishnchips"
+        }
+      ],
+      "softwareStatus": "ICRA 2025 project page (vision.rwth-aachen.de/fishnchips) published."
+    },
+    "fish2mesh": {
+      "status": "unknown",
+      "availability": "Project page only",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2503.06089"
+        },
+        {
+          "label": "Project",
+          "url": "https://fish2mesh.github.io/"
+        }
+      ],
+      "softwareStatus": "Project page live (fish2mesh.github.io); code release pending."
+    },
+    "fisheyevit-mocap": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2311.16495"
+        }
+      ],
+      "notes": [
+        "MPI Informatics egocentric whole-body fisheye mocap method; public repo not linked."
+      ]
+    },
+    "robopose-umi-error": {
+      "status": "partial",
+      "availability": "Project page and public dataset",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.16040"
+        },
+        {
+          "label": "Project",
+          "url": "https://lihongcs.github.io/robopose/"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/lihong-cs/robopose"
+        }
+      ],
+      "softwareStatus": "Official dataset hosted on Hugging Face (lihong-cs/robopose) alongside real-world hardware study at lihongcs.github.io/robopose/."
+    },
+    "rolo-panoramic": {
+      "status": "partial",
+      "availability": "Research code (dataset gated)",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.04024"
+        },
+        {
+          "label": "Project",
+          "url": "https://cloudtenacity.github.io/ROLO"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/cloudtenacity/ROLO"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/yxyang35/OV-PRS"
+        }
+      ],
+      "softwareStatus": "Code repo cloudtenacity/ROLO published (no root LICENSE file); OV-PRS Hugging Face dataset returned 401/gated at check."
+    },
+    "fuseye": {
+      "status": "partial",
+      "availability": "Open-source AGPL-3.0 code",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2610.02799"
+        },
+        {
+          "label": "Code (AGPL-3.0)",
+          "url": "https://github.com/Su-wenya/FUSEye"
+        }
+      ],
+      "softwareStatus": "Official AGPL-3.0 repository (Su-wenya/FUSEye) releases training-light fisheye adapter modules and configs."
+    },
+    "fisheye-vla": {
+      "status": "open",
+      "availability": "Open-source code (Apache-2.0)",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.25750"
+        },
+        {
+          "label": "Project",
+          "url": "https://fisheyevla.github.io"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/FisheyeVLA/fisheye-vla"
+        }
+      ],
+      "softwareStatus": "Official Apache-2.0 repository (FisheyeVLA/fisheye-vla) releases experiments, docs, and fisheye_umi data collection stack."
+    },
+    "spot-teleop": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.07933"
+        }
+      ],
+      "notes": [
+        "Humanoid teleoperation system paper with real-robot experiments; code not publicly linked."
+      ]
+    },
+    "omnidp": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2603.05355"
+        }
+      ],
+      "notes": [
+        "Humanoid omnidirectional policy paper with real Unitree G1 trials; code not publicly linked."
+      ]
+    },
+    "robo-fisheye": {
+      "status": "unknown",
+      "availability": "Project page only",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2603.02139"
+        },
+        {
+          "label": "Project",
+          "url": "https://robo-fisheye.github.io/"
+        }
+      ],
+      "softwareStatus": "CVPR 2026 project page (robo-fisheye.github.io) published with physical and simulated ablation comparisons."
+    },
+    "panorama-embodied-survey": {
+      "status": "unknown",
+      "availability": "Survey paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2509.12989"
+        }
+      ],
+      "notes": [
+        "Comprehensive survey on omnidirectional vision in embodied AI."
+      ]
+    },
+    "vr180-stereo-dataset": {
+      "status": "open",
+      "availability": "Open-source tools (MIT) and public Hugging Face dataset",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2610.10607"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/lulinxuan/vr180-dataset-tools"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/lulinxuan/VR180"
+        }
+      ],
+      "dataStatus": "MIT toolkit (lulinxuan/vr180-dataset-tools) and public dataset lulinxuan/VR180 verified HTTP 200."
+    },
+    "ob3d-dataset": {
+      "status": "partial",
+      "availability": "Open dataset archive and Blender scripts",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2505.20126"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/gsisaoki/Omnidirectional_Blender_3D_Dataset"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://www.kaggle.com/datasets/shintacs/ob3d-dataset"
+        }
+      ],
+      "dataStatus": "Generator repo (gsisaoki/Omnidirectional_Blender_3D_Dataset) and Kaggle dataset archive are public."
+    },
+    "fiord-dataset": {
+      "status": "unknown",
+      "availability": "Research dataset paper",
+      "verified": "2026-12-11",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2504.01732"
+        }
+      ],
+      "dataStatus": "SCIA 2025 benchmark dataset evaluated in subsequent full-FoV fisheye reconstruction works such as GOFish."
     }
   }
 }

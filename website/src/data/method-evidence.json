@@ -73207,8 +73207,8 @@
       "robotEvidence": "Capture-processing reference; direct Ego / UMI robot policy deployment is not claimed.",
       "scale": "Depends on the adapted geometry backbone and inference setting",
       "temporal": "Feed-forward unordered image-set reconstruction",
-      "limitations": "Official repository is a placeholder with implementation coming soon; no direct Ego / UMI deployment claim.",
-      "implementation": "Author repository lists implementation as coming soon.",
+      "limitations": "Official repository releases Apache-2.0 source code, data processing, evaluation, and training scripts; direct Ego / UMI deployment is not claimed.",
+      "implementation": "Official Apache-2.0 repository (android-xr/fisheye3r) contains models, configs, data processing, datasets, evaluation, and training scripts.",
       "sources": [
         {
           "label": "Primary paper",
@@ -73251,7 +73251,7 @@
           "https://github.com/android-xr/fisheye3r"
         ]
       },
-      "verified": "2026-11-08",
+      "verified": "2026-12-11",
       "toolTopics": [
         "depth"
       ],
@@ -73275,7 +73275,7 @@
         "calibration": "Adapts fisheye and perspective views; camera model assumptions depend on the underlying backbone",
         "temporal": "Feed-forward multi-view reconstruction",
         "captureRelevance": "Potential wide-angle capture reference; no direct Ego / UMI validation claimed.",
-        "limitations": "Author repository has no implementation at review; metric scale not independently established."
+        "limitations": "Evaluates feed-forward multi-view fisheye geometry without direct Ego / UMI policy deployment."
       },
       "target": "Depth and spatial perception",
       "outputSpace": "unknown",
@@ -107482,6 +107482,5061 @@
         "calibration": "Calibration-free between LiDAR and camera extrinsics/sync via cross-modal generative intensity matching.",
         "captureRelevance": "Lets users carry a LiDAR and camera in separate hands (or on separate robots) while tightly fusing constraints."
       }
+    },
+    "grace-camera-agnostic-3r": {
+      "summary": "Unifies feed-forward 3D pointmap and pose reconstruction across pinhole, fisheye, and equirectangular cameras via angular ray parameterization.",
+      "input": "Multi-view pinhole, fisheye, or equirectangular RGB images with optional ray calibration.",
+      "output": "Dense 3D point maps, depth, camera rays, and relative camera poses across arbitrary camera geometries.",
+      "outputRepresentation": "Dense 3D point maps, depth, camera rays, and relative camera poses across arbitrary camera geometries.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.03061"
+        },
+        {
+          "label": "Project",
+          "url": "https://antigravity-tech.github.io/GRACE/"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.03061"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.03061"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.03061"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.03061"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.03061"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.03061"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.03061"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.03061"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.03061"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.03061"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2612.03061"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "fisheye",
+          "panoramic",
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "fisheye",
+          "erp",
+          "pinhole",
+          "general"
+        ],
+        "scaleType": [
+          "relative"
+        ],
+        "outputType": "Dense 3D point maps, depth, camera rays, and relative camera poses across arbitrary camera geometries.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Video / multi-view",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Project page live; public source code and weights have not been released at verification."
+      }
+    },
+    "fast-3d-gaussian-raytracing": {
+      "summary": "Accelerates volumetric 3D Gaussian ray tracing on wide-angle and non-central fisheye rigs via hit-count regularization and compact bounding envelopes.",
+      "input": "Calibrated multi-view wide-angle or fisheye RGB images and camera ray mappings.",
+      "output": "Ray-traced 3D Gaussian radiance field supporting wide-FoV and non-central camera novel views.",
+      "outputRepresentation": "Ray-traced 3D Gaussian radiance field supporting wide-FoV and non-central camera novel views.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.40342"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2611.40342"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2611.40342"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2611.40342"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2611.40342"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2611.40342"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2611.40342"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2611.40342"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2611.40342"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2611.40342"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2611.40342"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2611.40342"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "fisheye",
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "fisheye",
+          "general"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Ray-traced 3D Gaussian radiance field supporting wide-FoV and non-central camera novel views.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Video / multi-view",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Research paper describing hit-count-regularized 3D Gaussian ray tracing; code release not linked at verification."
+      }
+    },
+    "anycam4d": {
+      "summary": "Trains dynamic 4D Gaussian splatting directly on unrectified wide-angle and fisheye videos through ray-based covariance conditioning and rendering.",
+      "input": "Synchronized dynamic multi-view videos with pinhole, distorted, or 180-degree fisheye ray models.",
+      "output": "Spatiotemporal 4D Gaussian scene representation renderable across arbitrary camera optics.",
+      "outputRepresentation": "Spatiotemporal 4D Gaussian scene representation renderable across arbitrary camera optics.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.34223"
+        },
+        {
+          "label": "Project",
+          "url": "https://sascha-kirch.github.io/anycam4d/"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/sascha-kirch/anycam4d"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/sascha-kirch/dynopsis"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2611.34223"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2611.34223"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2611.34223"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2611.34223"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2611.34223"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2611.34223"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2611.34223"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2611.34223"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2611.34223"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2611.34223"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2611.34223"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "fisheye",
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview",
+          "video"
+        ],
+        "cameraGeometry": [
+          "fisheye",
+          "pinhole",
+          "general"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Spatiotemporal 4D Gaussian scene representation renderable across arbitrary camera optics.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Video / multi-view",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Dataset hosted at sascha-kirch/dynopsis on Hugging Face."
+      }
+    },
+    "gofish": {
+      "summary": "Unifies full 200-degree+ fisheye Gaussian splatting and tetrahedral mesh extraction without FoV cropping via exact unit-sphere ray evaluation.",
+      "input": "Calibrated full-FoV (>180 deg) fisheye multi-view images and sparse point initialization.",
+      "output": "Photorealistic full-FoV 3D Gaussian scene and aligned watertight triangle mesh.",
+      "outputRepresentation": "Photorealistic full-FoV 3D Gaussian scene and aligned watertight triangle mesh.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2610.37818"
+        },
+        {
+          "label": "Project",
+          "url": "https://3dgofish.github.io"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/tuallen/GOFish"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/AllenTu/GOFish-scenes"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2610.37818"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2610.37818"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2610.37818"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2610.37818"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2610.37818"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2610.37818"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2610.37818"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2610.37818"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2610.37818"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2610.37818"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2610.37818"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "fisheye",
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "fisheye"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Photorealistic full-FoV 3D Gaussian scene and aligned watertight triangle mesh.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Video / multi-view",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Scene benchmark archive published on Hugging Face (AllenTu/GOFish-scenes)."
+      }
+    },
+    "heterogeneous-nvs-3r": {
+      "summary": "Combines hybrid relative ray and camera positional encodings to enable zero-shot feed-forward novel view synthesis across pinhole, fisheye, and panoramic views.",
+      "input": "Multi-view RGB images captured from heterogeneous pinhole, narrow-FoV, wide-FoV, and panoramic cameras.",
+      "output": "Synthesized target-camera views from novel camera intrinsics and projection types in a single forward pass.",
+      "outputRepresentation": "Synthesized target-camera views from novel camera intrinsics and projection types in a single forward pass.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2610.03522"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2610.03522"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2610.03522"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2610.03522"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2610.03522"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2610.03522"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2610.03522"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2610.03522"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2610.03522"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2610.03522"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2610.03522"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2610.03522"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "fisheye",
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "fisheye",
+          "pinhole",
+          "general"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Synthesized target-camera views from novel camera intrinsics and projection types in a single forward pass.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Video / multi-view",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "NeurIPS 2026 paper on heterogeneous feed-forward NVS; public repository not released at verification."
+      }
+    },
+    "decoupling-spherical-depth": {
+      "summary": "Decouples global spherical Fibonacci-lattice reasoning from local dense pixel decoding to reduce equirectangular boundary and pole distortion in 360-degree depth.",
+      "input": "Single equirectangular 360-degree RGB panorama.",
+      "output": "Dense equirectangular depth map for indoor panoramic scenes.",
+      "outputRepresentation": "Dense equirectangular depth map for indoor panoramic scenes.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.38856"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2609.38856"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2609.38856"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2609.38856"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2609.38856"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2609.38856"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2609.38856"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2609.38856"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2609.38856"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2609.38856"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2609.38856"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2609.38856"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "panoramic",
+          "monocular"
+        ],
+        "inputSetup": [
+          "monocular"
+        ],
+        "cameraGeometry": [
+          "erp",
+          "spherical"
+        ],
+        "scaleType": [
+          "metric-predicted"
+        ],
+        "outputType": "Dense equirectangular depth map for indoor panoramic scenes.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Single-frame inference",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Research paper; official implementation not published at verification."
+      }
+    },
+    "sccm": {
+      "summary": "Introduces yaw-periodic spherical rotary embeddings and tangent-plane attention bias for dense feature matching across equirectangular and panoramic pairs.",
+      "input": "Unposed equirectangular or spherical wide-FoV image pair.",
+      "output": "Dense spherical pixel correspondences, certainty maps, and relative two-view geometry.",
+      "outputRepresentation": "Dense spherical pixel correspondences, certainty maps, and relative two-view geometry.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.36545"
+        },
+        {
+          "label": "Project",
+          "url": "https://gandanlee.github.io/sccm/"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/gandanlee/sccm"
+        },
+        {
+          "label": "Models",
+          "url": "https://huggingface.co/gandan-lee/sccm"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2609.36545"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2609.36545"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2609.36545"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2609.36545"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2609.36545"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2609.36545"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2609.36545"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2609.36545"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2609.36545"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2609.36545"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2609.36545"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "panoramic",
+          "fisheye",
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "erp",
+          "spherical"
+        ],
+        "scaleType": [
+          "relative"
+        ],
+        "outputType": "Dense spherical pixel correspondences, certainty maps, and relative two-view geometry.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Video / multi-view",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Refer to primary paper and official release terms."
+      }
+    },
+    "meow-3d": {
+      "summary": "Reconstructs metric pointmaps and camera poses in one forward pass from uncalibrated mixed perspective, fisheye, and panoramic inputs.",
+      "input": "Uncalibrated multi-view RGB images captured from mixed pinhole, fisheye, and panoramic cameras.",
+      "output": "Metric 3D pointmaps, ray directions, and relative camera poses.",
+      "outputRepresentation": "Metric 3D pointmaps, ray directions, and relative camera poses.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.35658"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2609.35658"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2609.35658"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2609.35658"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2609.35658"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2609.35658"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2609.35658"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2609.35658"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2609.35658"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2609.35658"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2609.35658"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2609.35658"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "fisheye",
+          "panoramic",
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "fisheye",
+          "erp",
+          "pinhole",
+          "general"
+        ],
+        "scaleType": [
+          "metric-predicted"
+        ],
+        "outputType": "Metric 3D pointmaps, ray directions, and relative camera poses.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Video / multi-view",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Calibration-free mixed-camera reconstruction model; code and Lenscope data engine not publicly released at verification."
+      }
+    },
+    "rigor-3d": {
+      "summary": "Enforces rig-informed multi-view geometric consistency over frozen feed-forward perspective predictors to reconstruct 360-degree camera-rig scenes.",
+      "input": "Unposed multi-camera omnidirectional sequences with known inter-camera rig geometry.",
+      "output": "Globally consistent omnidirectional camera poses and dense 3D scene geometry.",
+      "outputRepresentation": "Globally consistent omnidirectional camera poses and dense 3D scene geometry.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.13504"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/TangentH/RIGOR"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2609.13504"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2609.13504"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2609.13504"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2609.13504"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2609.13504"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2609.13504"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2609.13504"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2609.13504"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2609.13504"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2609.13504"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2609.13504"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "fisheye",
+          "panoramic",
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "fisheye",
+          "spherical",
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Globally consistent omnidirectional camera poses and dense 3D scene geometry.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Video / multi-view",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Refer to primary paper and official release terms."
+      }
+    },
+    "conegaussian": {
+      "summary": "Models pixels as cones along inverse central camera rays to deliver anti-aliased multi-scale Gaussian ray tracing on pinhole and fisheye optics.",
+      "input": "Calibrated pinhole or fisheye multi-view images with inverse ray mapping functions.",
+      "output": "Multi-scale anti-aliased 3D Gaussian field renderable across zoom and fisheye distortion.",
+      "outputRepresentation": "Multi-scale anti-aliased 3D Gaussian field renderable across zoom and fisheye distortion.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.13397"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2609.13397"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2609.13397"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2609.13397"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2609.13397"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2609.13397"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2609.13397"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2609.13397"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2609.13397"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2609.13397"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2609.13397"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2609.13397"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "fisheye",
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "fisheye",
+          "pinhole",
+          "general"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Multi-scale anti-aliased 3D Gaussian field renderable across zoom and fisheye distortion.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Video / multi-view",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Research paper introducing anti-aliased cone Gaussian ray tracing; repository not linked at verification."
+      }
+    },
+    "swept-omni-stereo": {
+      "summary": "Constructs visibility-aware swept feature volumes and matching-response filtering for wide-baseline multi-fisheye omnidirectional drone stereo depth.",
+      "input": "Synchronized wide-baseline four-fisheye drone camera rig images with calibration.",
+      "output": "Omnidirectional inverse-depth map, surface normals, and confidence map.",
+      "outputRepresentation": "Omnidirectional inverse-depth map, surface normals, and confidence map.",
+      "inputSignals": [
+        "Vision",
+        "Stereo"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2607.11097"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2607.11097"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2607.11097"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2607.11097"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2607.11097"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2607.11097"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2607.11097"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2607.11097"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2607.11097"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2607.11097"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2607.11097"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2607.11097"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "fisheye",
+          "panoramic",
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo",
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "fisheye",
+          "spherical"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Omnidirectional inverse-depth map, surface normals, and confidence map.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Video / multi-view",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Hardware and matching evaluation reported on wide-baseline UAV fisheye rig; code not publicly released."
+      }
+    },
+    "raytun3r": {
+      "summary": "Adapts frozen 3D foundation models to 110-200 degree fisheye cameras using 10,752 trainable positional-encoding residual parameters optimized online.",
+      "input": "Short unrectified fisheye image sequence passed into a frozen 3D foundation model.",
+      "output": "Adapted metric/relative 3D pointmaps and camera rotations without runtime overhead.",
+      "outputRepresentation": "Adapted metric/relative 3D pointmaps and camera rotations without runtime overhead.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "self-supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2607.02711"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2607.02711"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2607.02711"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2607.02711"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2607.02711"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2607.02711"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2607.02711"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2607.02711"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2607.02711"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2607.02711"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2607.02711"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2607.02711"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "fisheye",
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview",
+          "video"
+        ],
+        "cameraGeometry": [
+          "fisheye",
+          "general"
+        ],
+        "scaleType": [
+          "relative"
+        ],
+        "outputType": "Adapted metric/relative 3D pointmaps and camera rotations without runtime overhead.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Video / multi-view",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Online test-time adaptation paper; code repository not published at verification."
+      }
+    },
+    "unitrisplat": {
+      "summary": "Maps pinhole, fisheye, and equirectangular inputs onto uniform HEALPix spherical grids for distortion-free CUDA-accelerated 3D Gaussian splatting.",
+      "input": "Calibrated multi-view pinhole, fisheye, or equirectangular images mapped onto a common sphere.",
+      "output": "Unified 3D Gaussian splatting scene rendered via CUDA spherical rasterization.",
+      "outputRepresentation": "Unified 3D Gaussian splatting scene rendered via CUDA spherical rasterization.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2606.29794"
+        },
+        {
+          "label": "Project",
+          "url": "https://yipengzhu0809.github.io/UniTriSplat/"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/yipengzhu0809/UniTriSplat"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2606.29794"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2606.29794"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2606.29794"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2606.29794"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2606.29794"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2606.29794"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2606.29794"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2606.29794"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2606.29794"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2606.29794"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2606.29794"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "fisheye",
+          "panoramic",
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "fisheye",
+          "erp",
+          "spherical",
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Unified 3D Gaussian splatting scene rendered via CUDA spherical rasterization.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Video / multi-view",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Refer to primary paper and official release terms."
+      }
+    },
+    "spherical-erp-stereo": {
+      "summary": "Applies analytical spherical-to-ERP epipolar rectification so calibrated fisheye stereo pairs exhibit strict 1D epipolar disparities compatible with off-the-shelf optical flow estimators.",
+      "input": "Calibrated top-bottom or left-right spherical/fisheye stereo pair.",
+      "output": "Single-axis equirectangular disparity map and triangulated omnidirectional depth.",
+      "outputRepresentation": "Single-axis equirectangular disparity map and triangulated omnidirectional depth.",
+      "inputSignals": [
+        "Vision",
+        "Stereo"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "model-based",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2606.24847"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2606.24847"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2606.24847"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2606.24847"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2606.24847"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2606.24847"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2606.24847"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2606.24847"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2606.24847"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2606.24847"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2606.24847"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2606.24847"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "fisheye",
+          "panoramic",
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "fisheye",
+          "erp",
+          "spherical"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Single-axis equirectangular disparity map and triangulated omnidirectional depth.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Single-frame inference",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Modular geometric preprocessing and optical-flow disparity study; code not publicly linked."
+      }
+    },
+    "sphere-depth": {
+      "summary": "Evaluates monocular 360-degree depth estimators under controlled pitch/roll camera rotations, showing up to 74 percent error sensitivity to non-upright sensor mounts.",
+      "input": "Single equirectangular 360-degree panorama under varied virtual roll/pitch orientations.",
+      "output": "Orientation-stratified depth accuracy metrics and error sensitivity profiles.",
+      "outputRepresentation": "Orientation-stratified depth accuracy metrics and error sensitivity profiles.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "camera",
+      "evidenceLevel": "tool",
+      "trainingType": "unknown",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2604.23432"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/sgazzeh/Sphere_depth"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2604.23432"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2604.23432"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2604.23432"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2604.23432"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2604.23432"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2604.23432"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2604.23432"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2604.23432"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2604.23432"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2604.23432"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2604.23432"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "panoramic",
+          "monocular"
+        ],
+        "inputSetup": [
+          "monocular"
+        ],
+        "cameraGeometry": [
+          "erp",
+          "spherical"
+        ],
+        "scaleType": [
+          "relative"
+        ],
+        "outputType": "Orientation-stratified depth accuracy metrics and error sensitivity profiles.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Single-frame inference",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Refer to primary paper and official release terms."
+      }
+    },
+    "fishrope": {
+      "summary": "Adapts frozen vision foundation models with LoRA and Kannala-Brandt spherical rotary position embeddings (FishRoPE) so self-attention and BEV cross-attention operate on angular ray distances.",
+      "input": "Native calibrated fisheye camera images mapped through inverse Kannala-Brandt rays.",
+      "output": "Distortion-aware ViT features, 2D detections, and surround-view BEV segmentation.",
+      "outputRepresentation": "Distortion-aware ViT features, 2D detections, and surround-view BEV segmentation.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2604.10391"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2604.10391"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2604.10391"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2604.10391"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2604.10391"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2604.10391"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2604.10391"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2604.10391"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2604.10391"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2604.10391"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2604.10391"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2604.10391"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "fisheye",
+          "monocular"
+        ],
+        "inputSetup": [
+          "monocular",
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "fisheye"
+        ],
+        "scaleType": [
+          "unknown"
+        ],
+        "outputType": "Distortion-aware ViT features, 2D detections, and surround-view BEV segmentation.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Video / multi-view",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Foundation encoder adaptation paper evaluated on WoodScape and SynWoodScapes; code not publicly released."
+      }
+    },
+    "directfisheye-gs": {
+      "summary": "Projects 3D Gaussians natively under spherical fisheye geometry without rectilinear warping, stabilizing extreme-distortion optimization with cross-view joint optimization.",
+      "input": "Multi-view calibrated native fisheye RGB images and sparse SfM points.",
+      "output": "Native wide-FoV fisheye 3D Gaussian splatting reconstruction and novel views.",
+      "outputRepresentation": "Native wide-FoV fisheye 3D Gaussian splatting reconstruction and novel views.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2604.00648"
+        },
+        {
+          "label": "Project",
+          "url": "https://yzxqh.github.io/DirectFisheye-GS/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Metaverse-AI-Lab-THU/DirectFisheye-GS"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2604.00648"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2604.00648"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2604.00648"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2604.00648"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2604.00648"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2604.00648"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2604.00648"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2604.00648"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2604.00648"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2604.00648"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2604.00648"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "fisheye",
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "fisheye"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Native wide-FoV fisheye 3D Gaussian splatting reconstruction and novel views.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Video / multi-view",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Refer to primary paper and official release terms."
+      }
+    },
+    "pfgs360": {
+      "summary": "Reconstructs 360-degree omnidirectional 3D Gaussian splats from unposed panoramic video frames using consistent monocular depth priors and spherical correspondence alignment.",
+      "input": "Unposed monocular 360-degree equirectangular video sequence.",
+      "output": "Reconstructed 360-degree Gaussian scene and recovered spherical camera trajectory.",
+      "outputRepresentation": "Reconstructed 360-degree Gaussian scene and recovered spherical camera trajectory.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2603.23324"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/zcq15/PFGS360"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2603.23324"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2603.23324"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2603.23324"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2603.23324"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2603.23324"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2603.23324"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2603.23324"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2603.23324"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2603.23324"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2603.23324"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2603.23324"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "panoramic",
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview",
+          "video"
+        ],
+        "cameraGeometry": [
+          "erp",
+          "spherical"
+        ],
+        "scaleType": [
+          "relative"
+        ],
+        "outputType": "Reconstructed 360-degree Gaussian scene and recovered spherical camera trajectory.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Video / multi-view",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Refer to primary paper and official release terms."
+      }
+    },
+    "cam3r": {
+      "summary": "Recovers dense 3D pointmaps and intrinsic camera rays from uncalibrated pinhole, fisheye, and panoramic pairs via a dual-stream Shared Ray Module and Shape Module.",
+      "input": "Unposed, uncalibrated two-view or multi-view images across pinhole, fisheye, and ERP cameras.",
+      "output": "Dense 3D pointmaps, recovered camera ray fields, and relative camera poses.",
+      "outputRepresentation": "Dense 3D pointmaps, recovered camera ray fields, and relative camera poses.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2603.22631"
+        },
+        {
+          "label": "Project",
+          "url": "https://nam1410.github.io/cam3r"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/nam1410/cam3r"
+        },
+        {
+          "label": "Models",
+          "url": "https://huggingface.co/gnam8991/cam3r"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2603.22631"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2603.22631"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2603.22631"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2603.22631"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2603.22631"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2603.22631"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2603.22631"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2603.22631"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2603.22631"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2603.22631"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2603.22631"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "fisheye",
+          "panoramic",
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "fisheye",
+          "erp",
+          "pinhole",
+          "general"
+        ],
+        "scaleType": [
+          "relative"
+        ],
+        "outputType": "Dense 3D pointmaps, recovered camera ray fields, and relative camera poses.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Video / multi-view",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Refer to primary paper and official release terms."
+      }
+    },
+    "fullcircle-360": {
+      "summary": "Reconstructs 3D scenes directly from dual back-to-back fisheye 360 camera captures without equirectangular stitching artifacts, avoiding pose/stitching corruption in 3DGS.",
+      "input": "Raw dual-fisheye captures from consumer 360 cameras with SfM poses.",
+      "output": "Dual-fisheye ray-traced 3D Gaussian scene and benchmark evaluation.",
+      "outputRepresentation": "Dual-fisheye ray-traced 3D Gaussian scene and benchmark evaluation.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2603.22572"
+        },
+        {
+          "label": "Project",
+          "url": "https://theialab.github.io/fullcircle"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/theialab/fullcircle"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/youlenda/FullCircle"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2603.22572"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2603.22572"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2603.22572"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2603.22572"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2603.22572"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2603.22572"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2603.22572"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2603.22572"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2603.22572"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2603.22572"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2603.22572"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "fisheye",
+          "panoramic",
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview",
+          "video"
+        ],
+        "cameraGeometry": [
+          "fisheye",
+          "spherical"
+        ],
+        "scaleType": [
+          "relative"
+        ],
+        "outputType": "Dual-fisheye ray-traced 3D Gaussian scene and benchmark evaluation.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Video / multi-view",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Refer to primary paper and official release terms."
+      }
+    },
+    "panovggt": {
+      "summary": "Adapts permutation-equivariant feed-forward multi-view transformers with spherical-aware positional encoding and SO(3) augmentation for 360-degree depth, pointmaps, and pose.",
+      "input": "Unordered panoramic equirectangular RGB frames without calibration priors.",
+      "output": "Globally consistent 360-degree depth maps, pointmaps, and camera extrinsics.",
+      "outputRepresentation": "Globally consistent 360-degree depth maps, pointmaps, and camera extrinsics.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2603.17571"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2603.17571"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2603.17571"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2603.17571"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2603.17571"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2603.17571"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2603.17571"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2603.17571"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2603.17571"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2603.17571"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2603.17571"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2603.17571"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "panoramic",
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "erp",
+          "spherical"
+        ],
+        "scaleType": [
+          "relative"
+        ],
+        "outputType": "Globally consistent 360-degree depth maps, pointmaps, and camera extrinsics.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Video / multi-view",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "CVPR 2026 paper; official repository not published at verification."
+      }
+    },
+    "spherical-gof": {
+      "summary": "Extends Gaussian Opacity Fields onto unit-sphere tangent spaces for geometry-accurate omnidirectional view synthesis and surface extraction.",
+      "input": "Posed equirectangular 360-degree multi-view images.",
+      "output": "Spherical opacity field, omnidirectional depth maps, and surface geometry.",
+      "outputRepresentation": "Spherical opacity field, omnidirectional depth maps, and surface geometry.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2603.08503"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/1170632760/Spherical-GOF"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2603.08503"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2603.08503"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2603.08503"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2603.08503"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2603.08503"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2603.08503"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2603.08503"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2603.08503"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2603.08503"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2603.08503"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2603.08503"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "panoramic",
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "erp",
+          "spherical"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Spherical opacity field, omnidirectional depth maps, and surface geometry.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Video / multi-view",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Refer to primary paper and official release terms."
+      }
+    },
+    "wid3r": {
+      "summary": "Conditions feed-forward multi-view transformers on camera-model tokens and spherical harmonic ray embeddings for calibration-free wide-FoV, fisheye, and 360-degree 3D reconstruction.",
+      "input": "Uncalibrated multi-view wide-FoV, fisheye, or 360-degree RGB images with camera-model conditioning.",
+      "output": "Dense multi-view 3D pointmaps and relative camera poses.",
+      "outputRepresentation": "Dense multi-view 3D pointmaps and relative camera poses.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2602.05321"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2602.05321"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2602.05321"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2602.05321"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2602.05321"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2602.05321"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2602.05321"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2602.05321"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2602.05321"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2602.05321"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2602.05321"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2602.05321"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "fisheye",
+          "panoramic",
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "fisheye",
+          "erp",
+          "spherical",
+          "general"
+        ],
+        "scaleType": [
+          "relative"
+        ],
+        "outputType": "Dense multi-view 3D pointmaps and relative camera poses.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Video / multi-view",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Calibration-free wide-FOV 3R paper; code not publicly released at verification."
+      }
+    },
+    "fisheye-stereo-range-error": {
+      "summary": "Derives closed-form analytical depth and radial range error bounds for fisheye versus pinhole stereo pairs across incidence angles and baseline geometries.",
+      "input": "Fisheye lens projection model, baseline geometry, and disparity uncertainty specification.",
+      "output": "Analytical range-error characterization showing reduced peripheral depth inflation relative to rectified pinhole stereo.",
+      "outputRepresentation": "Analytical range-error characterization showing reduced peripheral depth inflation relative to rectified pinhole stereo.",
+      "inputSignals": [
+        "Vision",
+        "Stereo"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "model-based",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2602.02973"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2602.02973"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2602.02973"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2602.02973"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2602.02973"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2602.02973"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2602.02973"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2602.02973"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2602.02973"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2602.02973"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2602.02973"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2602.02973"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "fisheye",
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "fisheye",
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Analytical range-error characterization showing reduced peripheral depth inflation relative to rectified pinhole stereo.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Single-frame inference",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Theoretical stereo error analysis paper with closed-form derivations."
+      }
+    },
+    "cross360": {
+      "summary": "Combines equirectangular and tangent-patch multi-scale projections via Cross-Projection Feature Alignment and attention-based progressive decoding for 360-degree monocular depth.",
+      "input": "Single equirectangular 360-degree RGB image.",
+      "output": "Metric-scale equirectangular scene depth map.",
+      "outputRepresentation": "Metric-scale equirectangular scene depth map.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2601.17271"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2601.17271"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2601.17271"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2601.17271"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2601.17271"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2601.17271"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2601.17271"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2601.17271"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2601.17271"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2601.17271"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2601.17271"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2601.17271"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "panoramic",
+          "monocular"
+        ],
+        "inputSetup": [
+          "monocular"
+        ],
+        "cameraGeometry": [
+          "erp",
+          "spherical"
+        ],
+        "scaleType": [
+          "metric-predicted"
+        ],
+        "outputType": "Metric-scale equirectangular scene depth map.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Single-frame inference",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "IEEE TIP 2026 monocular panoramic depth paper; code not publicly linked."
+      }
+    },
+    "unified-spherical-frontend": {
+      "summary": "Resamples arbitrary pinhole, fisheye, and catadioptric images onto uniform icosahedral spherical meshes using camera lens ray normals to achieve zero-shot SO(3)-equivariant transfer.",
+      "input": "Arbitrary camera RGB image paired with per-pixel lens ray normal map.",
+      "output": "Rotation-equivariant spherical feature maps transferable across depth, segmentation, and classification backbones.",
+      "outputRepresentation": "Rotation-equivariant spherical feature maps transferable across depth, segmentation, and classification backbones.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "representation",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2511.18174"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2511.18174"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2511.18174"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2511.18174"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2511.18174"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2511.18174"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2511.18174"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2511.18174"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2511.18174"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2511.18174"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2511.18174"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2511.18174"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "fisheye",
+          "panoramic",
+          "monocular"
+        ],
+        "inputSetup": [
+          "monocular"
+        ],
+        "cameraGeometry": [
+          "fisheye",
+          "spherical",
+          "pinhole",
+          "general"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Rotation-equivariant spherical feature maps transferable across depth, segmentation, and classification backbones.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Single-frame inference",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "CVPR 2026 spherical camera-agnostic encoder paper; repository not publicly linked at verification."
+      }
+    },
+    "pfdepth": {
+      "summary": "Formulates heterogeneous pinhole-fisheye joint depth estimation in surround-view perception rigs by transferring narrow-FoV detail and wide-FoV spatial consistency.",
+      "input": "Synchronized heterogeneous pinhole and fisheye surround-view camera images.",
+      "output": "Jointly consistent metric/scale-aligned pinhole and fisheye depth maps.",
+      "outputRepresentation": "Jointly consistent metric/scale-aligned pinhole and fisheye depth maps.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2509.26008"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2509.26008"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2509.26008"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2509.26008"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2509.26008"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2509.26008"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2509.26008"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2509.26008"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2509.26008"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2509.26008"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2509.26008"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2509.26008"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "fisheye",
+          "monocular",
+          "multiview"
+        ],
+        "inputSetup": [
+          "monocular",
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "fisheye",
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Jointly consistent metric/scale-aligned pinhole and fisheye depth maps.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Video / multi-view",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "ACM MM 2025 heterogeneous depth paper; official repo not linked."
+      }
+    },
+    "3dgeer": {
+      "summary": "Eliminates linear/UT EWA approximation artifacts via exact ray-Gaussian particle envelopes and spatial culling for fast generic-camera and fisheye Gaussian rendering.",
+      "input": "Multi-view calibrated generic camera imagery (pinhole, fisheye, equirectangular, equidistant).",
+      "output": "Exact ray-consistent 3D Gaussian field and real-time distorted-camera rendering.",
+      "outputRepresentation": "Exact ray-consistent 3D Gaussian field and real-time distorted-camera rendering.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2505.24053"
+        },
+        {
+          "label": "Project",
+          "url": "https://zixunh.github.io/3d-geer"
+        },
+        {
+          "label": "Code (AGPL-3.0)",
+          "url": "https://github.com/boschresearch/3dgeer"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2505.24053"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2505.24053"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2505.24053"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2505.24053"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2505.24053"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2505.24053"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2505.24053"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2505.24053"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2505.24053"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2505.24053"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2505.24053"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "fisheye",
+          "panoramic",
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "fisheye",
+          "erp",
+          "pinhole",
+          "general"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Exact ray-consistent 3D Gaussian field and real-time distorted-camera rendering.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Video / multi-view",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Refer to primary paper and official release terms."
+      }
+    },
+    "attention-on-the-sphere": {
+      "summary": "Generalizes global and neighborhood Transformer self-attention directly onto spherical manifolds via Haar quadrature and geodesic distance disks in torch-harmonics.",
+      "input": "Omnidirectional or spherical signals discretized over equirectangular or Gaussian quadrature grids.",
+      "output": "SO(3)-equivariant dense prediction features across arbitrary spherical discretizations.",
+      "outputRepresentation": "SO(3)-equivariant dense prediction features across arbitrary spherical discretizations.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "representation",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2505.11157"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2505.11157"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2505.11157"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2505.11157"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2505.11157"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2505.11157"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2505.11157"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2505.11157"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2505.11157"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2505.11157"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2505.11157"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2505.11157"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "panoramic",
+          "fisheye",
+          "monocular"
+        ],
+        "inputSetup": [
+          "monocular"
+        ],
+        "cameraGeometry": [
+          "erp",
+          "spherical"
+        ],
+        "scaleType": [
+          "unknown"
+        ],
+        "outputType": "SO(3)-equivariant dense prediction features across arbitrary spherical discretizations.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Single-frame inference",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Spherical Transformer architecture paper built atop NVIDIA torch-harmonics."
+      }
+    },
+    "sc-omnigs": {
+      "summary": "Jointly optimizes a differentiable omnidirectional camera model, camera poses, and 3D Gaussians without prior calibration or SfM pose initialization.",
+      "input": "Unposed 360-degree omnidirectional multi-view images with unknown distortion.",
+      "output": "Self-calibrated camera ray mapping, refined camera poses, and omnidirectional 3DGS scene.",
+      "outputRepresentation": "Self-calibrated camera ray mapping, refined camera poses, and omnidirectional 3DGS scene.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2502.04734"
+        },
+        {
+          "label": "Project",
+          "url": "https://chenyingshu.github.io/sc-omnigs/"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2502.04734"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2502.04734"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2502.04734"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2502.04734"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2502.04734"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2502.04734"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2502.04734"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2502.04734"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2502.04734"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2502.04734"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2502.04734"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "panoramic",
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "erp",
+          "spherical"
+        ],
+        "scaleType": [
+          "unknown"
+        ],
+        "outputType": "Self-calibrated camera ray mapping, refined camera poses, and omnidirectional 3DGS scene.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Video / multi-view",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Refer to primary paper and official release terms."
+      }
+    },
+    "3dgut": {
+      "summary": "Replaces affine EWA projection with Unscented Transform sigma-point projection inside tiled Gaussian rasterization, supporting fisheye lenses, rolling shutter, and secondary ray effects.",
+      "input": "Calibrated multi-view pinhole, fisheye, or rolling-shutter camera images.",
+      "output": "Real-time rasterized 3D Gaussian reconstruction and hybrid ray-traced secondary lighting.",
+      "outputRepresentation": "Real-time rasterized 3D Gaussian reconstruction and hybrid ray-traced secondary lighting.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2412.12507"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/nv-tlabs/3dgrut"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2412.12507"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2412.12507"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2412.12507"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2412.12507"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2412.12507"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2412.12507"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2412.12507"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2412.12507"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2412.12507"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2412.12507"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2412.12507"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "fisheye",
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "fisheye",
+          "pinhole",
+          "general"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Real-time rasterized 3D Gaussian reconstruction and hybrid ray-traced secondary lighting.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Video / multi-view",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Refer to primary paper and official release terms."
+      }
+    },
+    "fisheyedepth": {
+      "summary": "Learns metric-scale self-supervised monocular fisheye depth from unrectified fisheye sequences coupled with robot odometry scale supervision.",
+      "input": "Sequential raw fisheye RGB images and metric robot/vehicle odometry poses during training; single fisheye frame at inference.",
+      "output": "Metric-scale dense depth map in the fisheye camera frame.",
+      "outputRepresentation": "Metric-scale dense depth map in the fisheye camera frame.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "self-supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2409.15054"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/guoyangzhao/FisheyeDepth"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2409.15054"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2409.15054"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2409.15054"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2409.15054"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2409.15054"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2409.15054"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2409.15054"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2409.15054"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2409.15054"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2409.15054"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2409.15054"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "fisheye",
+          "monocular"
+        ],
+        "inputSetup": [
+          "monocular",
+          "video"
+        ],
+        "cameraGeometry": [
+          "fisheye"
+        ],
+        "scaleType": [
+          "metric-predicted"
+        ],
+        "outputType": "Metric-scale dense depth map in the fisheye camera frame.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Video / multi-view",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Refer to primary paper and official release terms."
+      }
+    },
+    "fisheye-gs": {
+      "summary": "Derives an equidistant fisheye projection and Jacobian as an extensible CUDA module for 3D Gaussian Splatting, reconstructing native fisheye scenes without rectilinear cropping.",
+      "input": "Calibrated equidistant fisheye multi-view images and SfM sparse initialization.",
+      "output": "Native wide-FoV 3D Gaussian scene and real-time fisheye novel views.",
+      "outputRepresentation": "Native wide-FoV 3D Gaussian scene and real-time fisheye novel views.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2409.04751"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/zmliao/Fisheye-GS"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2409.04751"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2409.04751"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2409.04751"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2409.04751"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2409.04751"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2409.04751"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2409.04751"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2409.04751"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2409.04751"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2409.04751"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2409.04751"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "fisheye",
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "fisheye"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Native wide-FoV 3D Gaussian scene and real-time fisheye novel views.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Video / multi-view",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Refer to primary paper and official release terms."
+      }
+    },
+    "omni-stereo-candidate": {
+      "summary": "Replaces uniform inverse-depth sweeps with geometry-informed distance candidates derived from disparity error statistics so lightweight multi-fisheye stereo adapts across variable baselines without retraining.",
+      "input": "Three or more calibrated multi-fisheye camera images with arbitrary rig baseline.",
+      "output": "Omnidirectional spherical inverse-depth map robust to unseen baseline spacing.",
+      "outputRepresentation": "Omnidirectional spherical inverse-depth map robust to unseen baseline spacing.",
+      "inputSignals": [
+        "Vision",
+        "Stereo"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2405.05355"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2405.05355"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2405.05355"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2405.05355"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2405.05355"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2405.05355"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2405.05355"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2405.05355"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2405.05355"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2405.05355"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2405.05355"
+        ],
+        "perception": [
+          "https://arxiv.org/abs/2405.05355"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "depth"
+      ],
+      "target": "Depth and spatial perception",
+      "perception": {
+        "families": [
+          "fisheye",
+          "panoramic",
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo",
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "fisheye",
+          "spherical"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "outputType": "Omnidirectional spherical inverse-depth map robust to unseen baseline spacing.",
+        "scaleSource": "Metric or calibrated scale where intrinsics/poses are supplied; otherwise relative.",
+        "calibration": "Designed natively for wide-FoV, fisheye, or spherical camera geometry.",
+        "temporal": "Video / multi-view",
+        "captureRelevance": "Direct reference for wide-angle, fisheye, and 360-degree egocentric capture.",
+        "limitations": "Lightweight multi-fisheye stereo baseline adaptation study; official repo not released."
+      }
+    },
+    "ray-scr": {
+      "summary": "Enables visual relocalization across mismatched pinhole, fisheye, and 360-degree cameras via ray-aligned feature descriptors and angular-error training in scene coordinate regression.",
+      "input": "Single query image from a pinhole, fisheye, or 360-degree camera in a pre-mapped scene.",
+      "output": "3D scene coordinates and 6-DoF relocalized camera pose.",
+      "outputRepresentation": "3D scene coordinates and 6-DoF relocalized camera pose.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.03098"
+        },
+        {
+          "label": "Project",
+          "url": "https://jaeminch0.github.io/ray-scr-generalizing-scene-coordinate-regression-across-camera-models/"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2611.03098"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2611.03098"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2611.03098"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2611.03098"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2611.03098"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2611.03098"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2611.03098"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2611.03098"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2611.03098"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2611.03098"
+        ],
+        "slam": [
+          "https://arxiv.org/abs/2611.03098"
+        ]
+      },
+      "verified": "2026-12-11",
+      "slam": {
+        "family": "learned",
+        "systemType": "Cross-camera visual relocalization",
+        "role": "offline",
+        "sensors": [
+          "RGB (Pinhole/Fisheye/360)"
+        ],
+        "loopClosure": "no",
+        "relocalization": "yes",
+        "metricScale": "Inherits metric scene coordinates from SfM mapping reconstruction.",
+        "calibration": "Uses query camera pixel-to-ray unprojection.",
+        "captureRelevance": "Allows relocalizing wearable fisheye or pinhole queries inside maps built from 360 scans."
+      }
+    },
+    "omnivloc": {
+      "summary": "Represents scenes as a topo-metric panoramic landmark graph for resilient 6-DoF visual relocalization of omnidirectional cameras without full 3D point triangulation.",
+      "input": "Query omnidirectional image against a mapped topo-metric panoramic graph.",
+      "output": "6-DoF global query camera pose.",
+      "outputRepresentation": "6-DoF global query camera pose.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2610.27522"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2610.27522"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2610.27522"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2610.27522"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2610.27522"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2610.27522"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2610.27522"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2610.27522"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2610.27522"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2610.27522"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2610.27522"
+        ],
+        "slam": [
+          "https://arxiv.org/abs/2610.27522"
+        ]
+      },
+      "verified": "2026-12-11",
+      "slam": {
+        "family": "visual",
+        "systemType": "Topo-metric omnidirectional localization",
+        "role": "offline",
+        "sensors": [
+          "360° RGB"
+        ],
+        "loopClosure": "no",
+        "relocalization": "yes",
+        "metricScale": "Scale resolved via multi-node geometric refinement across topological map nodes.",
+        "calibration": "Calibrated spherical projection model.",
+        "captureRelevance": "Robust topological relocalization for wide-FoV omnidirectional capture platforms."
+      }
+    },
+    "mvp-slam": {
+      "summary": "Combines opposite-facing Kannala-Brandt fisheye VIO, plane/wall segmentation, and architectural CAD floorplan priors inside an online tightly coupled factor graph.",
+      "input": "Synchronized dual opposite-facing Kannala-Brandt fisheye cameras, IMU, and 2D CAD floorplan.",
+      "output": "Drift-bounded metric 6-DoF trajectory registered to global architectural floorplans.",
+      "outputRepresentation": "Drift-bounded metric 6-DoF trajectory registered to global architectural floorplans.",
+      "inputSignals": [
+        "Vision",
+        "IMU"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.39596"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2609.39596"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2609.39596"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2609.39596"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2609.39596"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2609.39596"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2609.39596"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2609.39596"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2609.39596"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2609.39596"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2609.39596"
+        ],
+        "slam": [
+          "https://arxiv.org/abs/2609.39596"
+        ]
+      },
+      "verified": "2026-12-11",
+      "slam": {
+        "family": "visual-inertial",
+        "systemType": "Dual-fisheye floorplan-prior VI-SLAM",
+        "role": "online",
+        "sensors": [
+          "Dual Fisheye RGB",
+          "IMU"
+        ],
+        "loopClosure": "yes",
+        "relocalization": "optional",
+        "metricScale": "Metric scale directly constrained by IMU pre-integration and CAD floorplan geometry.",
+        "calibration": "Requires calibrated Kannala-Brandt intrinsics and camera-IMU extrinsics.",
+        "captureRelevance": "Designed for dual-fisheye wearable/handheld rigs like Hilti and Insta360 workflows."
+      }
+    },
+    "panogs-slam": {
+      "summary": "Performs real-time camera tracking and dense spherical 3D Gaussian mapping directly from monocular 360-degree equirectangular video.",
+      "input": "Monocular 360-degree equirectangular RGB video stream.",
+      "output": "Tracked camera trajectory and spherical 3D Gaussian splatting map.",
+      "outputRepresentation": "Tracked camera trajectory and spherical 3D Gaussian splatting map.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.17387"
+        },
+        {
+          "label": "Dataset placeholder",
+          "url": "https://github.com/guoxf304/SynPano-Dataset"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2609.17387"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2609.17387"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2609.17387"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2609.17387"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2609.17387"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2609.17387"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2609.17387"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2609.17387"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2609.17387"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2609.17387"
+        ],
+        "slam": [
+          "https://arxiv.org/abs/2609.17387"
+        ]
+      },
+      "verified": "2026-12-11",
+      "slam": {
+        "family": "visual",
+        "systemType": "Monocular panoramic 3DGS SLAM",
+        "role": "online",
+        "sensors": [
+          "360° RGB"
+        ],
+        "loopClosure": "no",
+        "relocalization": "no",
+        "metricScale": "Up-to-scale monocular tracking unless initialized with known depth scale.",
+        "calibration": "Assumes equirectangular spherical projection.",
+        "captureRelevance": "Shows dense 3DGS mapping from compact single-camera 360 capture."
+      }
+    },
+    "mfvins": {
+      "summary": "Extends multi-camera VIO to arbitrary multi-fisheye rigs with distortion-aware feature filtering, dynamic FoV adjustment, and fisheye-depth-assisted initialization.",
+      "input": "Synchronized multiple fisheye camera streams and IMU measurements.",
+      "output": "Metric 6-DoF VIO trajectory and pose-graph optimized global map.",
+      "outputRepresentation": "Metric 6-DoF VIO trajectory and pose-graph optimized global map.",
+      "inputSignals": [
+        "Vision",
+        "IMU"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.08626"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2609.08626"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2609.08626"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2609.08626"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2609.08626"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2609.08626"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2609.08626"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2609.08626"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2609.08626"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2609.08626"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2609.08626"
+        ],
+        "slam": [
+          "https://arxiv.org/abs/2609.08626"
+        ]
+      },
+      "verified": "2026-12-11",
+      "slam": {
+        "family": "visual-inertial",
+        "systemType": "Multi-fisheye visual-inertial SLAM",
+        "role": "online",
+        "sensors": [
+          "Multi-Fisheye RGB",
+          "IMU"
+        ],
+        "loopClosure": "yes",
+        "relocalization": "optional",
+        "metricScale": "Metric scale initialized via IMU and learned fisheye depth cues.",
+        "calibration": "Requires multi-fisheye intrinsics and IMU extrinsics.",
+        "captureRelevance": "Handles distorted wide-FoV peripheral features in multi-fisheye mobile and robotic rigs."
+      }
+    },
+    "parallax-aware-uav-panorama": {
+      "summary": "Pairs a four-fisheye airframe-integrated capture rig with parallax-aware real-time onboard ERP formation and visual-inertial state estimation evaluation.",
+      "input": "Four hardware-synchronized fisheye camera streams and flight-controller IMU.",
+      "output": "Onboard continuous ERP video stream and panoramic visual-inertial state estimates.",
+      "outputRepresentation": "Onboard continuous ERP video stream and panoramic visual-inertial state estimates.",
+      "inputSignals": [
+        "Vision",
+        "IMU"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "real-robot",
+      "trainingType": "optimization",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.02319"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/DUNDAI1998/parallax-aware-uav-panorama"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2609.02319"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2609.02319"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2609.02319"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2609.02319"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2609.02319"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2609.02319"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2609.02319"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2609.02319"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2609.02319"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2609.02319"
+        ],
+        "slam": [
+          "https://arxiv.org/abs/2609.02319"
+        ]
+      },
+      "verified": "2026-12-11",
+      "slam": {
+        "family": "visual-inertial",
+        "systemType": "Multi-fisheye onboard panoramic VIO platform",
+        "role": "online",
+        "sensors": [
+          "Four-Fisheye RGB",
+          "IMU",
+          "GNSS"
+        ],
+        "loopClosure": "no",
+        "relocalization": "no",
+        "metricScale": "Metric scale from IMU/GNSS fusion and known multi-fisheye rig baseline.",
+        "calibration": "Includes hardware rig calibration and synchronization configs.",
+        "captureRelevance": "Reference open hardware and software stack for synchronized four-fisheye mobile capture."
+      }
+    },
+    "orbit-plus-plus": {
+      "summary": "Benchmarks Structure-from-Motion and camera pose estimation in dynamic scenes using stabilized 360-degree video cropped across diverse camera fields of view and trajectories.",
+      "input": "Reprojected perspective and wide-FoV clips derived from ground-truth-posed 360-degree videos.",
+      "output": "Evaluated camera pose trajectories and dynamic SfM robustness metrics.",
+      "outputRepresentation": "Evaluated camera pose trajectories and dynamic SfM robustness metrics.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "tool",
+      "trainingType": "unknown",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2608.22039"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/google-deepmind/orbit_sfm"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2608.22039"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2608.22039"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2608.22039"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2608.22039"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2608.22039"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2608.22039"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2608.22039"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2608.22039"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2608.22039"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2608.22039"
+        ],
+        "slam": [
+          "https://arxiv.org/abs/2608.22039"
+        ]
+      },
+      "verified": "2026-12-11",
+      "slam": {
+        "family": "evaluation",
+        "systemType": "360-derived in-the-wild SfM benchmark",
+        "role": "offline",
+        "sensors": [
+          "360° / Cropped RGB"
+        ],
+        "loopClosure": "no",
+        "relocalization": "no",
+        "metricScale": "Normalized/relative camera-pose evaluation over reprojected 360 clips.",
+        "calibration": "Controlled FoV and projection synthesis from calibrated 360 trajectories.",
+        "captureRelevance": "Enables stress-testing SfM/SLAM backends across FoV changes and dynamic distractors."
+      },
+      "toolTopics": [
+        "evaluation"
+      ]
+    },
+    "sphere-vio": {
+      "summary": "Unifies mixed fisheye and pinhole multi-camera streams onto a spherical epipolar representation with hybrid feature tracking and spherical bearing-vector MSCKF estimation.",
+      "input": "Heterogeneous multi-fisheye and pinhole RGB streams with synchronized IMU.",
+      "output": "Metric 6-DoF VIO pose estimates and semi-dense omnidirectional feature depth.",
+      "outputRepresentation": "Metric 6-DoF VIO pose estimates and semi-dense omnidirectional feature depth.",
+      "inputSignals": [
+        "Vision",
+        "IMU"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2606.29910"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2606.29910"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2606.29910"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2606.29910"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2606.29910"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2606.29910"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2606.29910"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2606.29910"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2606.29910"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2606.29910"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2606.29910"
+        ],
+        "slam": [
+          "https://arxiv.org/abs/2606.29910"
+        ]
+      },
+      "verified": "2026-12-11",
+      "slam": {
+        "family": "visual-inertial",
+        "systemType": "Heterogeneous spherical VIO",
+        "role": "online",
+        "sensors": [
+          "Mixed Fisheye/Pinhole RGB",
+          "IMU"
+        ],
+        "loopClosure": "no",
+        "relocalization": "no",
+        "metricScale": "Metric scale fused via IMU ESKF and multi-camera baseline constraints.",
+        "calibration": "Requires multi-camera intrinsics and IMU-camera extrinsics.",
+        "captureRelevance": "Supports arbitrary asymmetric multi-fisheye and pinhole sensor combinations."
+      }
+    },
+    "odgs-slam": {
+      "summary": "Performs equirectangular Gaussian splatting SLAM for both panoramic RGB and RGB-D streams with latitude-aware weighting and spherical camera pose optimization.",
+      "input": "Sequential 360-degree equirectangular RGB or RGB-D frames.",
+      "output": "Metric/aligned camera trajectory and omnidirectional 3D Gaussian map.",
+      "outputRepresentation": "Metric/aligned camera trajectory and omnidirectional 3D Gaussian map.",
+      "inputSignals": [
+        "Vision",
+        "Depth"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Spiss_ODGS-SLAM_Omnidirectional_Gaussian_Splatting_SLAM_CVPR_2026_paper.html"
+        },
+        {
+          "label": "Project",
+          "url": "https://odgs-slam.github.io/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/odgs-slam/odgs-slam"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://researchdata.uibk.ac.at/records/z6f6r-sjc65"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Spiss_ODGS-SLAM_Omnidirectional_Gaussian_Splatting_SLAM_CVPR_2026_paper.html"
+        ],
+        "input": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Spiss_ODGS-SLAM_Omnidirectional_Gaussian_Splatting_SLAM_CVPR_2026_paper.html"
+        ],
+        "output": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Spiss_ODGS-SLAM_Omnidirectional_Gaussian_Splatting_SLAM_CVPR_2026_paper.html"
+        ],
+        "outputRepresentation": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Spiss_ODGS-SLAM_Omnidirectional_Gaussian_Splatting_SLAM_CVPR_2026_paper.html"
+        ],
+        "inputSignals": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Spiss_ODGS-SLAM_Omnidirectional_Gaussian_Splatting_SLAM_CVPR_2026_paper.html"
+        ],
+        "bodyCoverage": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Spiss_ODGS-SLAM_Omnidirectional_Gaussian_Splatting_SLAM_CVPR_2026_paper.html"
+        ],
+        "stage": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Spiss_ODGS-SLAM_Omnidirectional_Gaussian_Splatting_SLAM_CVPR_2026_paper.html"
+        ],
+        "outputSpace": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Spiss_ODGS-SLAM_Omnidirectional_Gaussian_Splatting_SLAM_CVPR_2026_paper.html"
+        ],
+        "evidenceLevel": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Spiss_ODGS-SLAM_Omnidirectional_Gaussian_Splatting_SLAM_CVPR_2026_paper.html"
+        ],
+        "trainingType": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Spiss_ODGS-SLAM_Omnidirectional_Gaussian_Splatting_SLAM_CVPR_2026_paper.html"
+        ],
+        "slam": [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Spiss_ODGS-SLAM_Omnidirectional_Gaussian_Splatting_SLAM_CVPR_2026_paper.html"
+        ]
+      },
+      "verified": "2026-12-11",
+      "slam": {
+        "family": "rgbd",
+        "systemType": "Omnidirectional Gaussian Splatting SLAM",
+        "role": "online",
+        "sensors": [
+          "360° RGB",
+          "360° RGB-D"
+        ],
+        "loopClosure": "no",
+        "relocalization": "no",
+        "metricScale": "Metric scale when initialized from omnidirectional depth input; monocular mode supported.",
+        "calibration": "Equirectangular spherical camera projection.",
+        "captureRelevance": "Direct dense 3DGS SLAM backend for panoramic and RGB-D capture."
+      }
+    },
+    "panoair": {
+      "summary": "Couples spherical panoramic loop closing and tight visual-inertial optimization alongside a cross-time RTK-grounded panoramic UAV dataset.",
+      "input": "Synchronized 360-degree panoramic video and IMU measurements.",
+      "output": "Globally consistent metric 6-DoF UAV/mobile trajectory across long and cross-time loops.",
+      "outputRepresentation": "Globally consistent metric 6-DoF UAV/mobile trajectory across long and cross-time loops.",
+      "inputSignals": [
+        "Vision",
+        "IMU"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "real-robot",
+      "trainingType": "optimization",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2604.00852"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2604.00852"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2604.00852"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2604.00852"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2604.00852"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2604.00852"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2604.00852"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2604.00852"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2604.00852"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2604.00852"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2604.00852"
+        ],
+        "slam": [
+          "https://arxiv.org/abs/2604.00852"
+        ]
+      },
+      "verified": "2026-12-11",
+      "slam": {
+        "family": "visual-inertial",
+        "systemType": "Panoramic visual-inertial SLAM",
+        "role": "online",
+        "sensors": [
+          "360° RGB",
+          "IMU"
+        ],
+        "loopClosure": "yes",
+        "relocalization": "yes",
+        "metricScale": "Metric scale anchored by IMU pre-integration.",
+        "calibration": "Panoramic-IMU extrinsic and spherical projection parameters.",
+        "captureRelevance": "Evaluated with RTK ground truth for panoramic VI-SLAM drift and cross-session loop closure."
+      }
+    },
+    "multi-lvi-sam": {
+      "summary": "Extends tightly coupled LiDAR-visual-inertial odometry to arbitrary multi-fisheye camera rigs by projecting spherical panoramic features against LiDAR depth.",
+      "input": "Multi-fisheye camera streams, 3D LiDAR point clouds, and IMU measurements.",
+      "output": "Real-time metric 6-DoF odometry and registered LiDAR map.",
+      "outputRepresentation": "Real-time metric 6-DoF odometry and registered LiDAR map.",
+      "inputSignals": [
+        "Vision",
+        "LiDAR",
+        "IMU"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2509.05740"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2509.05740"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2509.05740"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2509.05740"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2509.05740"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2509.05740"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2509.05740"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2509.05740"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2509.05740"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2509.05740"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2509.05740"
+        ],
+        "slam": [
+          "https://arxiv.org/abs/2509.05740"
+        ]
+      },
+      "verified": "2026-12-11",
+      "slam": {
+        "family": "lidar-visual-inertial",
+        "systemType": "Multi-fisheye LiDAR-visual-inertial SLAM",
+        "role": "online",
+        "sensors": [
+          "Multi-Fisheye RGB",
+          "LiDAR",
+          "IMU"
+        ],
+        "loopClosure": "yes",
+        "relocalization": "optional",
+        "metricScale": "Metric scale directly measured by LiDAR-IMU tight coupling.",
+        "calibration": "Requires multi-fisheye intrinsics and camera-LiDAR-IMU extrinsics.",
+        "captureRelevance": "Relevant to wearable/mobile rigs fusing surround fisheye vision with LiDAR and IMU."
+      }
+    },
+    "mcoo-slam": {
+      "summary": "Constructs an omnidirectional multi-camera object-level SLAM system fusing spherical geometric tracking, open-vocabulary semantics, and omnidirectional object-graph loop closure.",
+      "input": "Synchronized omnidirectional multi-camera RGB stream.",
+      "output": "Object-level hierarchical scene graph, omnidirectional loop closures, and camera poses.",
+      "outputRepresentation": "Object-level hierarchical scene graph, omnidirectional loop closures, and camera poses.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "mixed",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2506.15402"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2506.15402"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2506.15402"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2506.15402"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2506.15402"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2506.15402"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2506.15402"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2506.15402"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2506.15402"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2506.15402"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2506.15402"
+        ],
+        "slam": [
+          "https://arxiv.org/abs/2506.15402"
+        ]
+      },
+      "verified": "2026-12-11",
+      "slam": {
+        "family": "visual",
+        "systemType": "Omnidirectional multi-camera object SLAM",
+        "role": "online",
+        "sensors": [
+          "Multi-Camera / 360° RGB"
+        ],
+        "loopClosure": "yes",
+        "relocalization": "yes",
+        "metricScale": "Estimated within multi-camera rig baseline.",
+        "calibration": "Multi-camera intrinsics and extrinsics.",
+        "captureRelevance": "Bridges omnidirectional visual SLAM with open-vocabulary 3D object memory."
+      }
+    },
+    "bamf-slam": {
+      "summary": "Integrates recurrent optical-flow bundle adjustment into a multi-fisheye visual-inertial SLAM backend for robust indoor/outdoor tracking.",
+      "input": "Multi-fisheye camera images and synchronized IMU.",
+      "output": "Bundle-adjusted metric 6-DoF trajectory and dense keyframe depths.",
+      "outputRepresentation": "Bundle-adjusted metric 6-DoF trajectory and dense keyframe depths.",
+      "inputSignals": [
+        "Vision",
+        "IMU"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "mixed",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2306.01173"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2306.01173"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2306.01173"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2306.01173"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2306.01173"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2306.01173"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2306.01173"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2306.01173"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2306.01173"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2306.01173"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2306.01173"
+        ],
+        "slam": [
+          "https://arxiv.org/abs/2306.01173"
+        ]
+      },
+      "verified": "2026-12-11",
+      "slam": {
+        "family": "visual-inertial",
+        "systemType": "Recurrent optical-flow multi-fisheye VI-SLAM",
+        "role": "online",
+        "sensors": [
+          "Multi-Fisheye RGB",
+          "IMU"
+        ],
+        "loopClosure": "yes",
+        "relocalization": "optional",
+        "metricScale": "Metric scale initialized and maintained through multi-fisheye stereo baseline and IMU.",
+        "calibration": "Requires multi-fisheye rig calibration.",
+        "captureRelevance": "Key learned-flow multi-fisheye VI-SLAM baseline on Hilti-Oxford benchmark."
+      }
+    },
+    "raycal": {
+      "summary": "Recovers generic central and non-central pixel-to-ray maps directly from wild handheld video without checkerboards using learned dense tracking and bundle-adjusted ray fields.",
+      "input": "Single uncalibrated in-the-wild video from any lens (pinhole, fisheye, smartphone ultrawide, 360).",
+      "output": "Per-pixel generic 3D ray field, validity mask, and recovered camera poses.",
+      "outputRepresentation": "Per-pixel generic 3D ray field, validity mask, and recovered camera poses.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "camera",
+      "evidenceLevel": "tool",
+      "trainingType": "optimization",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.16551"
+        },
+        {
+          "label": "Project",
+          "url": "https://ray-cal.github.io/"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.16551"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.16551"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.16551"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.16551"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.16551"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.16551"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.16551"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.16551"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.16551"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.16551"
+        ],
+        "slam": [
+          "https://arxiv.org/abs/2612.16551"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "calibration"
+      ],
+      "slam": {
+        "family": "calibration",
+        "systemType": "Target-free generic pixel-to-ray video calibration",
+        "role": "offline",
+        "sensors": [
+          "Vision"
+        ],
+        "loopClosure": "no",
+        "relocalization": "no",
+        "metricScale": "Recovers metric extrinsics or pixel-to-ray intrinsics for downstream capture.",
+        "calibration": "Recovers generic central and non-central pixel-to-ray maps directly from wild handheld video without checkerboards using learned dense tracking and bundle-adjusted ray fields.",
+        "captureRelevance": "Supports multi-fisheye and generic-lens capture calibration."
+      }
+    },
+    "fisheye-polarization-calib": {
+      "summary": "Jointly calibrates Mueller-matrix lens retardance/diattenuation and polarizer angle errors of fisheye polarization cameras in the wild using natural skylight patterns.",
+      "input": "Outdoor rotating sky images captured by a division-of-focal-plane fisheye polarization camera.",
+      "output": "Axisymmetric Mueller lens-response parameters and calibrated Stokes/AoLP/DoLP images.",
+      "outputRepresentation": "Axisymmetric Mueller lens-response parameters and calibrated Stokes/AoLP/DoLP images.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "camera",
+      "evidenceLevel": "tool",
+      "trainingType": "optimization",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.08911"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2611.08911"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2611.08911"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2611.08911"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2611.08911"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2611.08911"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2611.08911"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2611.08911"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2611.08911"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2611.08911"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2611.08911"
+        ],
+        "slam": [
+          "https://arxiv.org/abs/2611.08911"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "calibration"
+      ],
+      "slam": {
+        "family": "calibration",
+        "systemType": "Target-free fisheye polarization lens calibration",
+        "role": "offline",
+        "sensors": [
+          "Vision"
+        ],
+        "loopClosure": "no",
+        "relocalization": "no",
+        "metricScale": "Recovers metric extrinsics or pixel-to-ray intrinsics for downstream capture.",
+        "calibration": "Jointly calibrates Mueller-matrix lens retardance/diattenuation and polarizer angle errors of fisheye polarization cameras in the wild using natural skylight patterns.",
+        "captureRelevance": "Supports multi-fisheye and generic-lens capture calibration."
+      }
+    },
+    "radial-homography-calib": {
+      "summary": "Derives minimal solvers that jointly estimate planar homographies and one-parameter radial fisheye distortion from as few as two affine-covariant feature matches.",
+      "input": "Two uncalibrated radially distorted views with SIFT/affine local feature correspondences.",
+      "output": "Estimated planar homography and radial fisheye distortion parameter.",
+      "outputRepresentation": "Estimated planar homography and radial fisheye distortion parameter.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "camera",
+      "evidenceLevel": "tool",
+      "trainingType": "model-based",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.04822"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/marcusvaltonen/HomLib"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2611.04822"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2611.04822"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2611.04822"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2611.04822"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2611.04822"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2611.04822"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2611.04822"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2611.04822"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2611.04822"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2611.04822"
+        ],
+        "slam": [
+          "https://arxiv.org/abs/2611.04822"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "calibration"
+      ],
+      "slam": {
+        "family": "calibration",
+        "systemType": "Minimal radial-distortion homography solvers",
+        "role": "offline",
+        "sensors": [
+          "Vision"
+        ],
+        "loopClosure": "no",
+        "relocalization": "no",
+        "metricScale": "Recovers metric extrinsics or pixel-to-ray intrinsics for downstream capture.",
+        "calibration": "Derives minimal solvers that jointly estimate planar homographies and one-parameter radial fisheye distortion from as few as two affine-covariant feature matches.",
+        "captureRelevance": "Supports multi-fisheye and generic-lens capture calibration."
+      }
+    },
+    "co-calib": {
+      "summary": "Improves multi-fisheye intrinsic/extrinsic calibration under high radial distortion (180-240 deg) via adaptive distortion-aware corner detection and Schur-based frame observability scoring.",
+      "input": "Multi-fisheye camera sequences observing calibration boards across wide incidence angles.",
+      "output": "Calibrated multi-fisheye intrinsics and inter-camera SE(3) extrinsics with quality guarantees.",
+      "outputRepresentation": "Calibrated multi-fisheye intrinsics and inter-camera SE(3) extrinsics with quality guarantees.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "camera",
+      "evidenceLevel": "tool",
+      "trainingType": "optimization",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2607.05777"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/HKUST-Aerial-Robotics/CO-Calib"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2607.05777"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2607.05777"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2607.05777"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2607.05777"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2607.05777"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2607.05777"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2607.05777"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2607.05777"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2607.05777"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2607.05777"
+        ],
+        "slam": [
+          "https://arxiv.org/abs/2607.05777"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "calibration"
+      ],
+      "slam": {
+        "family": "calibration",
+        "systemType": "Multi-fisheye intrinsic and extrinsic calibration",
+        "role": "offline",
+        "sensors": [
+          "Vision"
+        ],
+        "loopClosure": "no",
+        "relocalization": "no",
+        "metricScale": "Recovers metric extrinsics or pixel-to-ray intrinsics for downstream capture.",
+        "calibration": "Improves multi-fisheye intrinsic/extrinsic calibration under high radial distortion (180-240 deg) via adaptive distortion-aware corner detection and Schur-based frame observability scoring.",
+        "captureRelevance": "Supports multi-fisheye and generic-lens capture calibration."
+      }
+    },
+    "incarpose": {
+      "summary": "Estimates single-shot 6-DoF relative extrinsics between distorted wide-angle/fisheye cabin cameras via synthetic-to-real transfer without calibration targets.",
+      "input": "Two uncalibrated distorted/fisheye in-cabin RGB images.",
+      "output": "6-DoF relative camera pose between interior fisheye mounts.",
+      "outputRepresentation": "6-DoF relative camera pose between interior fisheye mounts.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "camera",
+      "evidenceLevel": "tool",
+      "trainingType": "supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2604.03814"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/felixstillger/InCaRPose"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2604.03814"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2604.03814"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2604.03814"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2604.03814"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2604.03814"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2604.03814"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2604.03814"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2604.03814"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2604.03814"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2604.03814"
+        ],
+        "slam": [
+          "https://arxiv.org/abs/2604.03814"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "calibration"
+      ],
+      "slam": {
+        "family": "calibration",
+        "systemType": "Target-free single-pair fisheye extrinsic estimation",
+        "role": "offline",
+        "sensors": [
+          "Vision"
+        ],
+        "loopClosure": "no",
+        "relocalization": "no",
+        "metricScale": "Recovers metric extrinsics or pixel-to-ray intrinsics for downstream capture.",
+        "calibration": "Estimates single-shot 6-DoF relative extrinsics between distorted wide-angle/fisheye cabin cameras via synthetic-to-real transfer without calibration targets.",
+        "captureRelevance": "Supports multi-fisheye and generic-lens capture calibration."
+      }
+    },
+    "fisheye-calib-adapter": {
+      "summary": "Converts calibration parameters across Kannala-Brandt, Double Sphere, Unified Camera Model, Scaramuzza polynomial, and OpenCV fisheye models via closed-form initialization and nonlinear refinement.",
+      "input": "Source fisheye camera intrinsics from any supported parametric model.",
+      "output": "Optimal equivalent intrinsics in the target camera model parameterization.",
+      "outputRepresentation": "Optimal equivalent intrinsics in the target camera model parameterization.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "camera",
+      "evidenceLevel": "tool",
+      "trainingType": "optimization",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2407.12405"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/eowjd0512/fisheye-calib-adapter"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2407.12405"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2407.12405"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2407.12405"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2407.12405"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2407.12405"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2407.12405"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2407.12405"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2407.12405"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2407.12405"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2407.12405"
+        ],
+        "slam": [
+          "https://arxiv.org/abs/2407.12405"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "calibration"
+      ],
+      "slam": {
+        "family": "calibration",
+        "systemType": "Cross-model fisheye intrinsic conversion",
+        "role": "offline",
+        "sensors": [
+          "Vision"
+        ],
+        "loopClosure": "no",
+        "relocalization": "no",
+        "metricScale": "Recovers metric extrinsics or pixel-to-ray intrinsics for downstream capture.",
+        "calibration": "Converts calibration parameters across Kannala-Brandt, Double Sphere, Unified Camera Model, Scaramuzza polynomial, and OpenCV fisheye models via closed-form initialization and nonlinear refinement.",
+        "captureRelevance": "Supports multi-fisheye and generic-lens capture calibration."
+      }
+    },
+    "tsr-ego": {
+      "summary": "Recovers full-body 3D pose from head-mounted stereo fisheye video by combining causal temporal feature mixing with projection-guided stereo deformable cross-attention.",
+      "input": "Causal temporal window of head-mounted stereo fisheye RGB frames.",
+      "output": "3D whole-body human joint pose under strong fisheye distortion and self-occlusion.",
+      "outputRepresentation": "3D whole-body human joint pose under strong fisheye distortion and self-occlusion.",
+      "inputSignals": [
+        "Vision",
+        "Stereo"
+      ],
+      "bodyCoverage": "Whole body",
+      "stage": "World-space and body motion",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2607.09169"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2607.09169"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2607.09169"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2607.09169"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2607.09169"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2607.09169"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2607.09169"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2607.09169"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2607.09169"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2607.09169"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2607.09169"
+        ]
+      },
+      "verified": "2026-12-11"
+    },
+    "fisheye-pose-projection": {
+      "summary": "Systematically benchmarks camera projection models (rectilinear, cylindrical, equirectangular, stereographic, spherical) for 3D human pose estimation under extreme fisheye distortion and introduces the FISHnCHIPS dataset.",
+      "input": "Monocular calibrated fisheye RGB images containing human actors.",
+      "output": "Projection-compensated 3D human skeleton poses evaluated under varying FoVs.",
+      "outputRepresentation": "Projection-compensated 3D human skeleton poses evaluated under varying FoVs.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Whole body",
+      "stage": "World-space and body motion",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2506.19747"
+        },
+        {
+          "label": "Project",
+          "url": "https://www.vision.rwth-aachen.de/fishnchips"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2506.19747"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2506.19747"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2506.19747"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2506.19747"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2506.19747"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2506.19747"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2506.19747"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2506.19747"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2506.19747"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2506.19747"
+        ]
+      },
+      "verified": "2026-12-11"
+    },
+    "fish2mesh": {
+      "summary": "Recovers full 3D SMPL body shape and pose directly from downward-facing monocular fisheye head-mounted imagery using ego-position-embedded Swin Transformer blocks.",
+      "input": "Single head-mounted downward-facing fisheye RGB frame.",
+      "output": "Full-body SMPL mesh parameters and 3D joint positions.",
+      "outputRepresentation": "Full-body SMPL mesh parameters and 3D joint positions.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Whole body",
+      "stage": "World-space and body motion",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2503.06089"
+        },
+        {
+          "label": "Project",
+          "url": "https://fish2mesh.github.io/"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2503.06089"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2503.06089"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2503.06089"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2503.06089"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2503.06089"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2503.06089"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2503.06089"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2503.06089"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2503.06089"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2503.06089"
+        ]
+      },
+      "verified": "2026-12-11"
+    },
+    "fisheyevit-mocap": {
+      "summary": "Introduces FisheyeViT to extract patch-level features on undistorted/raw egocentric fisheye patches together with a diffusion motion refiner for whole-body and hand capture.",
+      "input": "Sequential monocular downward-facing egocentric fisheye RGB video.",
+      "output": "Smooth 3D whole-body and articulated hand trajectories.",
+      "outputRepresentation": "Smooth 3D whole-body and articulated hand trajectories.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Whole body",
+      "stage": "World-space and body motion",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2311.16495"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2311.16495"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2311.16495"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2311.16495"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2311.16495"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2311.16495"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2311.16495"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2311.16495"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2311.16495"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2311.16495"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2311.16495"
+        ]
+      },
+      "verified": "2026-12-11"
+    },
+    "robopose-umi-error": {
+      "summary": "Quantifies how SLAM, ArUco, Quest, iPhone, and Vive pose noise affect UMI imitation policies on fisheye wrist rigs across controlled translation/rotation perturbations.",
+      "input": "UMI and RoboTwin manipulation trajectories with calibrated wrist fisheye video and measured/perturbed SE(3) poses.",
+      "output": "Task-success sensitivity curves and trajectory-quality tolerance bounds for UMI pose trackers.",
+      "outputRepresentation": "Task-success sensitivity curves and trajectory-quality tolerance bounds for UMI pose trackers.",
+      "inputSignals": [
+        "Vision",
+        "State"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "robot",
+      "evidenceLevel": "real-robot",
+      "trainingType": "unknown",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.16040"
+        },
+        {
+          "label": "Project",
+          "url": "https://lihongcs.github.io/robopose/"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/lihong-cs/robopose"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.16040"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.16040"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.16040"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.16040"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.16040"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.16040"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.16040"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.16040"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.16040"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.16040"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "capture"
+      ]
+    },
+    "rolo-panoramic": {
+      "summary": "Performs ERP-native open-vocabulary referring segmentation across full 360-degree panoramas so mobile robots locate and orient toward named targets in a single panoramic observation.",
+      "input": "Equirectangular 360-degree RGB panorama and open-vocabulary referring text query.",
+      "output": "Referring target mask in ERP coordinates and relative bearing/localization target.",
+      "outputRepresentation": "Referring target mask in ERP coordinates and relative bearing/localization target.",
+      "inputSignals": [
+        "Vision",
+        "Language"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "world",
+      "evidenceLevel": "real-robot",
+      "trainingType": "supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.04024"
+        },
+        {
+          "label": "Project",
+          "url": "https://cloudtenacity.github.io/ROLO"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/cloudtenacity/ROLO"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/yxyang35/OV-PRS"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.04024"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.04024"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.04024"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.04024"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.04024"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.04024"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.04024"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.04024"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.04024"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.04024"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "others"
+      ]
+    },
+    "fuseye": {
+      "summary": "Adapts frozen COCO-pretrained YOLO detectors to distorted native fisheye robotics imagery via overlapping crop tiling and zero-initialized residual adapters.",
+      "input": "Native fisheye mobile-robot RGB image.",
+      "output": "2D object detections compensating for peripheral fisheye compression.",
+      "outputRepresentation": "2D object detections compensating for peripheral fisheye compression.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "camera",
+      "evidenceLevel": "real-robot",
+      "trainingType": "supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2610.02799"
+        },
+        {
+          "label": "Code (AGPL-3.0)",
+          "url": "https://github.com/Su-wenya/FUSEye"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2610.02799"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2610.02799"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2610.02799"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2610.02799"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2610.02799"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2610.02799"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2610.02799"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2610.02799"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2610.02799"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2610.02799"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "others"
+      ]
+    },
+    "fisheye-vla": {
+      "summary": "Replaces multi-camera front+wrist rigs with a single fisheye camera by feeding the policy a global resized fisheye view alongside two end-effector-projected rectilinear crops.",
+      "input": "Single fixed wide-FoV fisheye RGB image paired with end-effector poses and task instruction.",
+      "output": "Closed-loop bimanual and handheld-collected VLA manipulation actions.",
+      "outputRepresentation": "Closed-loop bimanual and handheld-collected VLA manipulation actions.",
+      "inputSignals": [
+        "Vision",
+        "State",
+        "Language"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "Policy learning from human data",
+      "outputSpace": "robot",
+      "evidenceLevel": "real-robot",
+      "trainingType": "supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.25750"
+        },
+        {
+          "label": "Project",
+          "url": "https://fisheyevla.github.io"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/FisheyeVLA/fisheye-vla"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2609.25750"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2609.25750"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2609.25750"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2609.25750"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2609.25750"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2609.25750"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2609.25750"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2609.25750"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2609.25750"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2609.25750"
+        ]
+      },
+      "verified": "2026-12-11"
+    },
+    "spot-teleop": {
+      "summary": "Couples binocular wide-FoV fisheye streaming and torso/locomotion pose decoupling for immersive long-horizon humanoid mobile manipulation teleoperation.",
+      "input": "Binocular humanoid fisheye camera streams, VR headset pose, and whole-body robot state.",
+      "output": "Teleoperated humanoid loco-manipulation commands and distortion-compensated stereo headset rendering.",
+      "outputRepresentation": "Teleoperated humanoid loco-manipulation commands and distortion-compensated stereo headset rendering.",
+      "inputSignals": [
+        "Vision",
+        "Stereo",
+        "State"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "robot",
+      "evidenceLevel": "real-robot",
+      "trainingType": "optimization",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.07933"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2609.07933"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2609.07933"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2609.07933"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2609.07933"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2609.07933"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2609.07933"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2609.07933"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2609.07933"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2609.07933"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2609.07933"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "others"
+      ]
+    },
+    "omnidp": {
+      "summary": "Integrates 360-degree omnidirectional perception into diffusion-based humanoid whole-body manipulation policies for tasks involving out-of-FOV targets and large workspaces.",
+      "input": "Omnidirectional point-cloud and wide-FoV visual observations on a Unitree G1 humanoid with Mid-360 LiDAR.",
+      "output": "Whole-body locomotion and dexterous manipulation trajectories beyond narrow-FoV limits.",
+      "outputRepresentation": "Whole-body locomotion and dexterous manipulation trajectories beyond narrow-FoV limits.",
+      "inputSignals": [
+        "Vision",
+        "LiDAR",
+        "State"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "Policy learning from human data",
+      "outputSpace": "robot",
+      "evidenceLevel": "real-robot",
+      "trainingType": "supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2603.05355"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2603.05355"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2603.05355"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2603.05355"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2603.05355"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2603.05355"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2603.05355"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2603.05355"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2603.05355"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2603.05355"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2603.05355"
+        ]
+      },
+      "verified": "2026-12-11"
+    },
+    "robo-fisheye": {
+      "summary": "Systematically evaluates how fisheye FoV and radial distortion affect spatial localization, cross-scene generalization, and UMI manipulation policy transfer in simulation and on real robots.",
+      "input": "Controlled pinhole versus varying-FoV fisheye wrist camera streams during imitation policy training and rollout.",
+      "output": "Empirical findings and hardware/policy design guidelines for wrist fisheye cameras in UMI manipulation.",
+      "outputRepresentation": "Empirical findings and hardware/policy design guidelines for wrist fisheye cameras in UMI manipulation.",
+      "inputSignals": [
+        "Vision",
+        "State"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "Policy learning from human data",
+      "outputSpace": "robot",
+      "evidenceLevel": "real-robot",
+      "trainingType": "unknown",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2603.02139"
+        },
+        {
+          "label": "Project",
+          "url": "https://robo-fisheye.github.io/"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2603.02139"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2603.02139"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2603.02139"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2603.02139"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2603.02139"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2603.02139"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2603.02139"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2603.02139"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2603.02139"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2603.02139"
+        ]
+      },
+      "verified": "2026-12-11"
+    },
+    "panorama-embodied-survey": {
+      "summary": "Surveys omnidirectional and fisheye sensing, distortion-aware representation learning, SLAM/navigation, and human-robot 360-degree perception for embodied AI.",
+      "input": "Literature taxonomy across omnidirectional acquisition, perception, and embodied deployment.",
+      "output": "Structured four-subsystem framework covering acquisition, spherical representations, applications, and deployment.",
+      "outputRepresentation": "Structured four-subsystem framework covering acquisition, spherical representations, applications, and deployment.",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "outputSpace": "representation",
+      "evidenceLevel": "tool",
+      "trainingType": "unknown",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2509.12989"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2509.12989"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2509.12989"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2509.12989"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2509.12989"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2509.12989"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2509.12989"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2509.12989"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2509.12989"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2509.12989"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2509.12989"
+        ]
+      },
+      "verified": "2026-12-11",
+      "toolTopics": [
+        "others"
+      ]
     }
   }
 }
