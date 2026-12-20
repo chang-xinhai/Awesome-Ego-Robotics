@@ -24738,5 +24738,479 @@
     "imagePage": "https://arxiv.org/html/2605.19797v1",
     "imageAlt": "Published figure from Depth2Pose",
     "imageType": "Published author figure"
+  },
+  {
+    "id": "occtrack360",
+    "name": "OccTrack360",
+    "summary": "Tracks 4D panoptic occupancy directly from surround-view fisheye cameras with visibility constraints and releases an MIT-licensed benchmark codebase.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/occtrack360-cover-20261220.webp",
+    "credit": "OccTrack360 authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2603.08521v1/Figure1.png",
+    "imagePage": "https://arxiv.org/html/2603.08521v1",
+    "imageAlt": "Published figure from OccTrack360",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "parkgaussian",
+    "name": "ParkGaussian",
+    "summary": "Reconstructs underground parking environments from 4 surround-view fisheye cameras via native fisheye 3DGS and introduces ParkRecon3D.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/parkgaussian-cover-20261220.webp",
+    "credit": "ParkGaussian authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2601.01386v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2601.01386v1",
+    "imageAlt": "Published figure from ParkGaussian",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "fisheyegaussianlift",
+    "name": "FisheyeGaussianLift",
+    "summary": "Lifts surround-view fisheye image features into 3D/BEV space using distortion-aware Gaussian lifting without perspective undistortion.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/fisheyegaussianlift-cover-20261220.webp",
+    "credit": "FisheyeGaussianLift authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2511.17210v1/SVS_Camera_Setup.png",
+    "imagePage": "https://arxiv.org/html/2511.17210v1",
+    "imageAlt": "Published figure from FisheyeGaussianLift",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "fisheye-3dgs-fov",
+    "name": "3DGS with Fisheye Images",
+    "summary": "Analyzes field-of-view effects and introduces depth-based initialization for native fisheye 3D Gaussian Splatting reconstruction.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/fisheye-3dgs-fov-cover-20261220.webp",
+    "credit": "3DGS with Fisheye Images authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2508.06968v1/visual_results_1/ground_truth_marked.png",
+    "imagePage": "https://arxiv.org/html/2508.06968v1",
+    "imageAlt": "Published figure from 3DGS with Fisheye Images",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "omni-depth-occupancy",
+    "name": "Omnidirectional Depth-Aided Occupancy",
+    "summary": "Couples native fisheye omnidirectional depth estimation with cylindrical voxel projection for 3D occupancy prediction and obstacle avoidance.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/omni-depth-occupancy-cover-20261220.webp",
+    "credit": "Omnidirectional Depth-Aided Occupancy authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2504.01023v1/imgs/workflow.jpg",
+    "imagePage": "https://arxiv.org/html/2504.01023v1",
+    "imageAlt": "Published figure from Omnidirectional Depth-Aided Occupancy",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "querycdr",
+    "name": "QueryCDR",
+    "summary": "Provides controllable distortion rectification for fisheye images via query-based conditioning, bridging native fisheye and perspective pipelines.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/querycdr-cover-20261220.webp",
+    "credit": "QueryCDR authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2412.13496v1/intro.png",
+    "imagePage": "https://arxiv.org/html/2412.13496v1",
+    "imageAlt": "Published figure from QueryCDR",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "robust-omni-depth",
+    "name": "Robust Omni Depth (Multi-360°)",
+    "summary": "Estimates robust omnidirectional metric depth from multi-camera fisheye rigs under lens soiling, mud, and water drops.",
+    "signals": [
+      "Vision",
+      "Stereo"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/robust-omni-depth-cover-20261220.webp",
+    "credit": "Robust Omni Depth (Multi-360°) authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2409.14766v1/Fig1.png",
+    "imagePage": "https://arxiv.org/html/2409.14766v1",
+    "imageAlt": "Published figure from Robust Omni Depth (Multi-360°)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "rthexa-omnimvs",
+    "name": "RtHexa-OmniMVS",
+    "summary": "Real-time multi-view omnidirectional fisheye depth estimation via combined spherical sweeping and teacher-student distillation on unlabeled real scenes.",
+    "signals": [
+      "Vision",
+      "Stereo"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/rthexa-omnimvs-cover-20261220.webp",
+    "credit": "RtHexa-OmniMVS authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2409.07843v1/fig_system_overview.png",
+    "imagePage": "https://arxiv.org/html/2409.07843v1",
+    "imageAlt": "Published figure from RtHexa-OmniMVS",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "mcpdepth",
+    "name": "MCPDepth",
+    "summary": "Estimates omnidirectional depth via stereo matching over multi-cylindrical panoramas from calibrated fisheye camera rigs (CVPR 2026 OmniCV Workshop).",
+    "signals": [
+      "Vision",
+      "Stereo"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/mcpdepth-cover-20261220.webp",
+    "credit": "MCPDepth authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2408.01653v1/images/image1.drawio.png",
+    "imagePage": "https://arxiv.org/html/2408.01653v1",
+    "imageAlt": "Published figure from MCPDepth",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "rofir",
+    "name": "RoFIR",
+    "summary": "Rectifies fisheye images robustly even under optical center deviation, reducing geometric error for downstream depth and perception.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/rofir-cover-20261220.webp",
+    "credit": "RoFIR authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2406.18927v1/Introduction.png",
+    "imagePage": "https://arxiv.org/html/2406.18927v1",
+    "imageAlt": "Published figure from RoFIR",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "omninxt",
+    "name": "OmniNxt",
+    "summary": "Open-source compact aerial robot integrating 4 synchronized fisheye cameras, real-time virtual-stereo Omni-Depth on Jetson Orin NX, and Omni-VINS.",
+    "signals": [
+      "Vision",
+      "Stereo",
+      "IMU"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/omninxt-cover-20261220.webp",
+    "credit": "OmniNxt authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/pdf/2403.20085",
+    "imagePage": "https://arxiv.org/abs/2403.20085",
+    "imageAlt": "Published figure from OmniNxt",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "fisheye-conv-adapt",
+    "name": "Fisheye Conv Kernel Adaptation",
+    "summary": "Adapts standard CNN convolution kernels directly to calibrated fisheye projection geometry without undistorting the input image.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/fisheye-conv-adapt-cover-20261220.webp",
+    "credit": "Fisheye Conv Kernel Adaptation authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2402.01456v1/kernels5x5_195_MarkerSize20.png",
+    "imagePage": "https://arxiv.org/html/2402.01456v1",
+    "imageAlt": "Published figure from Fisheye Conv Kernel Adaptation",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "simfir",
+    "name": "SimFIR",
+    "summary": "Learns fisheye image rectification via self-supervised representation learning over patch-level distortion position maps.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/simfir-cover-20261220.webp",
+    "credit": "SimFIR authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2308.09040v1/contrastive-v4-crop.png",
+    "imagePage": "https://arxiv.org/html/2308.09040v1",
+    "imageAlt": "Published figure from SimFIR",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "ortho-fisheye-depth",
+    "name": "Orthogonally Divergent Fisheye Depth",
+    "summary": "Analyzes epipolar geometry and depth estimation accuracy across orthogonally divergent fisheye camera pairs after distortion removal.",
+    "signals": [
+      "Vision",
+      "Stereo"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/ortho-fisheye-depth-cover-20261220.webp",
+    "credit": "Orthogonally Divergent Fisheye Depth authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/pdf/2307.03602",
+    "imagePage": "https://arxiv.org/abs/2307.03602",
+    "imageAlt": "Published figure from Orthogonally Divergent Fisheye Depth",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "un-omnimvs",
+    "name": "Unsupervised OmniMVS",
+    "summary": "Trains multi-view fisheye omnidirectional depth estimation without ground-truth depth via virtual panoramic pseudo-stereo supervision.",
+    "signals": [
+      "Vision",
+      "Stereo"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/un-omnimvs-cover-20261220.webp",
+    "credit": "Unsupervised OmniMVS authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2302.09922v1/fig1.png",
+    "imagePage": "https://arxiv.org/html/2302.09922v1",
+    "imageAlt": "Published figure from Unsupervised OmniMVS",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "fishformer",
+    "name": "FishFormer",
+    "summary": "Introduces annulus slicing inside Vision Transformers to match radial fisheye distortion symmetry for accurate rectification.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/fishformer-cover-20261220.webp",
+    "credit": "FishFormer authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2207.01925v1/unb_ddm.png",
+    "imagePage": "https://arxiv.org/html/2207.01925v1",
+    "imageAlt": "Published figure from FishFormer",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "fisheyedistill",
+    "name": "FisheyeDistill",
+    "summary": "Distills ordinal depth priors from perspective foundation teachers (MiDaS) into a self-supervised monocular fisheye depth network with native reprojection.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/fisheyedistill-cover-20261220.webp",
+    "credit": "FisheyeDistill authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2205.02930v1/images/Pipelinen.png",
+    "imagePage": "https://arxiv.org/html/2205.02930v1",
+    "imageAlt": "Published figure from FisheyeDistill",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "himode",
+    "name": "HiMODE",
+    "summary": "Combines spherical and planar context in a hybrid monocular omnidirectional depth network for sharp 360° indoor depth estimation.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/himode-cover-20261220.webp",
+    "credit": "HiMODE authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/pdf/2204.05007",
+    "imagePage": "https://arxiv.org/abs/2204.05007",
+    "imageAlt": "Published figure from HiMODE",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "dual-cubemap-depth",
+    "name": "Dual-Cubemap Omni Depth",
+    "summary": "Mitigates cube-boundary discontinuities in omnidirectional monocular depth estimation via dual-cubemap projection and boundary revision.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/dual-cubemap-depth-cover-20261220.webp",
+    "credit": "Dual-Cubemap Omni Depth authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2203.09733v1/coveremb.png",
+    "imagePage": "https://arxiv.org/html/2203.09733v1",
+    "imageAlt": "Published figure from Dual-Cubemap Omni Depth",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "panodepth",
+    "name": "PanoDepth",
+    "summary": "Synthesizes virtual novel views from a single omnidirectional image and applies stereo matching to recover accurate 360° depth.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/panodepth-cover-20261220.webp",
+    "credit": "PanoDepth authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2202.01323v1/figures/summary_v5.png",
+    "imagePage": "https://arxiv.org/html/2202.01323v1",
+    "imageAlt": "Published figure from PanoDepth",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "surround-fisheye-vec",
+    "name": "Surround-View Fisheye 3D Perception",
+    "summary": "Combines calibrated 4-channel surround-view fisheye depth cues with BEV vector-map prediction for autonomous parking perception.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/surround-fisheye-vec-cover-20261220.webp",
+    "credit": "Surround-View Fisheye 3D Perception authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2107.08862v1/figure_01_final02.png",
+    "imagePage": "https://arxiv.org/html/2107.08862v1",
+    "imageAlt": "Published figure from Surround-View Fisheye 3D Perception",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "distortion-aware-omni-depth",
+    "name": "Distortion-Aware Omni Depth",
+    "summary": "Adapts deformable convolutions and strip pooling to handle latitude-varying distortion in monocular omnidirectional depth estimation.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/distortion-aware-omni-depth-cover-20261220.webp",
+    "credit": "Distortion-Aware Omni Depth authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2010.08942v1/F-1-PDF.png",
+    "imagePage": "https://arxiv.org/html/2010.08942v1",
+    "imageAlt": "Published figure from Distortion-Aware Omni Depth",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "ode-cnn",
+    "name": "ODE-CNN",
+    "summary": "Extends narrow-FOV RGB-D sensor depth to full omnidirectional depth maps using wide-FOV camera guidance.",
+    "signals": [
+      "Vision",
+      "Depth"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/ode-cnn-cover-20261220.webp",
+    "credit": "ODE-CNN authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/pdf/2007.01475",
+    "imagePage": "https://arxiv.org/abs/2007.01475",
+    "imageAlt": "Published figure from ODE-CNN",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "variational-fisheye-stereo",
+    "name": "Variational Fisheye Stereo",
+    "summary": "Computes real-time dense stereo disparity directly on raw fisheye images without rectification or undistortion using variational optimization.",
+    "signals": [
+      "Vision",
+      "Stereo"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/variational-fisheye-stereo-cover-20261220.webp",
+    "credit": "Variational Fisheye Stereo authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/1909.07545v1/images/im338.png",
+    "imagePage": "https://arxiv.org/html/1909.07545v1",
+    "imageAlt": "Published figure from Variational Fisheye Stereo",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "sweepnet",
+    "name": "SweepNet",
+    "summary": "Seminal CNN + SGM framework performing concentric spherical sweeping across wide-baseline multi-fisheye rigs for omnidirectional depth.",
+    "signals": [
+      "Vision",
+      "Stereo"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/sweepnet-cover-20261220.webp",
+    "credit": "SweepNet authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/1902.10904v1/intro_system4.png",
+    "imagePage": "https://arxiv.org/html/1902.10904v1",
+    "imageAlt": "Published figure from SweepNet",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "mono-fisheye-lidar-depth",
+    "name": "Monocular Fisheye Depth (LiDAR-Supervised)",
+    "summary": "Early monocular fisheye depth estimator trained with occlusion-corrected sparse Velodyne LiDAR ground truth across wide-FOV automotive imagery.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/mono-fisheye-lidar-depth-cover-20261220.webp",
+    "credit": "Monocular Fisheye Depth (LiDAR-Supervised) authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/1803.06192v1/Model.png",
+    "imagePage": "https://arxiv.org/html/1803.06192v1",
+    "imageAlt": "Published figure from Monocular Fisheye Depth (LiDAR-Supervised)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "pixel-variant-fisheye-rect",
+    "name": "Pixel-Variant Fisheye Stereo Rectification",
+    "summary": "Minimizes resampling distortion during fisheye stereo rectification via pixel-variant local homographies.",
+    "signals": [
+      "Vision",
+      "Stereo"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/pixel-variant-fisheye-rect-cover-20261220.webp",
+    "credit": "Pixel-Variant Fisheye Stereo Rectification authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/1707.03775v1/Original302_5060.png",
+    "imagePage": "https://arxiv.org/html/1707.03775v1",
+    "imageAlt": "Published figure from Pixel-Variant Fisheye Stereo Rectification",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "fullview-fisheye-3d",
+    "name": "Full-View Fisheye 3D Reconstruction",
+    "summary": "Early framework reconstructing 3D scenes directly from consumer dual-fisheye 360° cameras (Ricoh Theta).",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/fullview-fisheye-3d-cover-20261220.webp",
+    "credit": "Full-View Fisheye 3D Reconstruction authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/1506.06273v1/intro1.jpg",
+    "imagePage": "https://arxiv.org/html/1506.06273v1",
+    "imageAlt": "Published figure from Full-View Fisheye 3D Reconstruction",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "synwoodscape",
+    "name": "SynWoodScape",
+    "summary": "Synthetic surround-view fisheye dataset mirroring WoodScape sensor geometry with exact dense ground-truth depth, optical flow, motion, events, and 3D boxes.",
+    "signals": [
+      "Vision",
+      "Events",
+      "IMU"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/synwoodscape-cover-20261220.webp",
+    "credit": "SynWoodScape authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2203.05056v1/SynWoodScape_new.png",
+    "imagePage": "https://arxiv.org/html/2203.05056v1",
+    "imageAlt": "Published figure from SynWoodScape",
+    "imageType": "Published author figure",
+    "datasetImage": "images/catalog/synwoodscape-cover-20261220.webp",
+    "datasetImageSource": "https://arxiv.org/html/2203.05056v1/SynWoodScape_new.png",
+    "datasetImagePage": "https://arxiv.org/html/2203.05056v1",
+    "datasetImageAlt": "Published dataset figure from SynWoodScape",
+    "datasetImageType": "Published author figure"
+  },
+  {
+    "id": "woodscape",
+    "name": "WoodScape",
+    "summary": "Canonical real-world multi-camera surround-view fisheye dataset widely used to benchmark fisheye depth, SLAM, segmentation, and 3D perception.",
+    "signals": [
+      "Vision",
+      "LiDAR"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/woodscape-cover-20261220.webp",
+    "credit": "WoodScape authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/1905.01489v1/3D_box1.png",
+    "imagePage": "https://arxiv.org/html/1905.01489v1",
+    "imageAlt": "Published figure from WoodScape",
+    "imageType": "Published author figure",
+    "datasetImage": "images/catalog/woodscape-cover-20261220.webp",
+    "datasetImageSource": "https://arxiv.org/html/1905.01489v1/3D_box1.png",
+    "datasetImagePage": "https://arxiv.org/html/1905.01489v1",
+    "datasetImageAlt": "Published dataset figure from WoodScape",
+    "datasetImageType": "Published author figure"
   }
 ]

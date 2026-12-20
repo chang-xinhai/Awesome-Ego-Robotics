@@ -26531,6 +26531,364 @@
         }
       ],
       "verified": "2026-12-20"
+    },
+    "occtrack360": {
+      "status": "open",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2603.08521"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/YouthZest-Lin/OccTrack360"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "parkgaussian": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2601.01386"
+        },
+        {
+          "label": "Project page repo",
+          "url": "https://github.com/wm-research/ParkGaussian"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "fisheyegaussianlift": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2511.17210"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "fisheye-3dgs-fov": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2508.06968"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "omni-depth-occupancy": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2504.01023"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "querycdr": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2412.13496"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "robust-omni-depth": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2409.14766"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "rthexa-omnimvs": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2409.07843"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "mcpdepth": {
+      "status": "open",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2408.01653"
+        },
+        {
+          "label": "Code (BSD-3-Clause)",
+          "url": "https://github.com/Qjizhi/MCPDepth"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "rofir": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2406.18927"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "omninxt": {
+      "status": "partial",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2403.20085"
+        },
+        {
+          "label": "Project",
+          "url": "https://hkust-aerial-robotics.github.io/OmniNxt"
+        },
+        {
+          "label": "Code (GPL-3.0)",
+          "url": "https://github.com/HKUST-Aerial-Robotics/OmniNxt"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "fisheye-conv-adapt": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2402.01456"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "simfir": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2308.09040"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "ortho-fisheye-depth": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2307.03602"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "un-omnimvs": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2302.09922"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "fishformer": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2207.01925"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "fisheyedistill": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2205.02930"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "himode": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2204.05007"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "dual-cubemap-depth": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2203.09733"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "panodepth": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2202.01323"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "surround-fisheye-vec": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2107.08862"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "distortion-aware-omni-depth": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2010.08942"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "ode-cnn": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2007.01475"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "variational-fisheye-stereo": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/1909.07545"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "sweepnet": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/1902.10904"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "mono-fisheye-lidar-depth": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/1803.06192"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "pixel-variant-fisheye-rect": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/1707.03775"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "fullview-fisheye-3d": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/1506.06273"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "synwoodscape": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2203.05056"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "woodscape": {
+      "status": "partial",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/1905.01489"
+        },
+        {
+          "label": "Project",
+          "url": "https://woodscape.valeo.com"
+        },
+        {
+          "label": "Code (no license file)",
+          "url": "https://github.com/valeoai/woodscape"
+        }
+      ],
+      "verified": "2026-12-20"
     }
   }
 }

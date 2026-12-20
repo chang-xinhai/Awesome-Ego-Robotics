@@ -20341,6 +20341,85 @@
       "annotationType": "measured",
       "dataRole": "reference",
       "scaleType": "frames"
+    },
+    "synwoodscape": {
+      "name": "SynWoodScape",
+      "reportedScale": {
+        "scope": "synthetic surround-view fisheye corpus modeled on WoodScape"
+      },
+      "publicScale": {
+        "scope": "see RA-L 2022 paper for download link"
+      },
+      "access": "Access pending",
+      "accessNote": "Paper links Google Drive folder; verify terms on official release.",
+      "formats": [
+        "Images",
+        "Depth",
+        "Annotations"
+      ],
+      "observations": "Synthetic 4-camera surround-view fisheye RGB, event camera, IMU/GNSS.",
+      "labels": "Exact dense fisheye depth, optical flow, semantic/instance segmentation, 2D/3D boxes.",
+      "bodyCoverage": "Scene / camera",
+      "annotationEvidence": "See primary paper (arXiv:2203.05056).",
+      "limitations": "See primary paper for sensor, split, and licensing terms.",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2203.05056"
+        }
+      ],
+      "verified": "2026-12-20",
+      "recordedSignals": [
+        "Vision",
+        "Events",
+        "IMU"
+      ],
+      "annotationType": "synthetic",
+      "dataRole": "synthetic",
+      "scaleType": "frames"
+    },
+    "woodscape": {
+      "name": "WoodScape",
+      "reportedScale": {
+        "scope": "canonical 4-camera surround-view fisheye dataset"
+      },
+      "publicScale": {
+        "scope": "woodscape.valeo.com portal + valeoai/woodscape repo live"
+      },
+      "access": "Public download",
+      "accessNote": "Official dataset portal live (woodscape.valeo.com); GitHub repo has no LICENSE file.",
+      "formats": [
+        "Images",
+        "LiDAR",
+        "Annotations"
+      ],
+      "observations": "Real-world 4-camera surround-view fisheye RGB with synchronized LiDAR.",
+      "labels": "LiDAR depth/point clouds, semantic segmentation, 2D/3D boxes, odometry, soiling.",
+      "bodyCoverage": "Scene / camera",
+      "annotationEvidence": "See primary paper (arXiv:1905.01489).",
+      "limitations": "See primary paper for sensor, split, and licensing terms.",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/1905.01489"
+        },
+        {
+          "label": "Project",
+          "url": "https://woodscape.valeo.com"
+        },
+        {
+          "label": "Code (no license file)",
+          "url": "https://github.com/valeoai/woodscape"
+        }
+      ],
+      "verified": "2026-12-20",
+      "recordedSignals": [
+        "Vision",
+        "LiDAR"
+      ],
+      "annotationType": "measured",
+      "dataRole": "reference",
+      "scaleType": "frames"
     }
   }
 }
