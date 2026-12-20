@@ -23879,5 +23879,864 @@
     "imagePage": "https://arxiv.org/html/2607.28394v1",
     "imageAlt": "Published figure from HOI in the Age of Large Foundation Models (Xidian University)",
     "imageType": "Published author figure"
+  },
+  {
+    "id": "deco-depth",
+    "name": "DeCo",
+    "summary": "Corrects residual depth and pose bias in feed-forward 3D models via training-free low-rank basis maps and joint Levenberg-Marquardt refinement.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/deco-depth-cover-20261220.webp",
+    "credit": "DeCo authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.24222v1/method_overview_depth.png",
+    "imagePage": "https://arxiv.org/html/2612.24222v1",
+    "imageAlt": "Published figure from DeCo",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "glassbench",
+    "name": "GlassBench",
+    "summary": "Diagnoses silent depth errors on glass and transparent surfaces across depth sensors and learned estimators, releasing GlassBench code, ROS 2 tooling, and data.",
+    "signals": [
+      "Vision",
+      "Depth"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/glassbench-cover-20261220.webp",
+    "credit": "GlassBench authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.22514v1/figs/fig_gt_scene14.png",
+    "imagePage": "https://arxiv.org/html/2612.22514v1",
+    "imageAlt": "Published figure from GlassBench",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "adept-prompt-depth",
+    "name": "ADEPT",
+    "summary": "Unified generative depth model conditioned on arbitrary sparse or noisy depth prompts (automotive LiDAR, SfM points, solid-state LiDAR, passive stereo, phone ToF).",
+    "signals": [
+      "Vision",
+      "Depth"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/adept-prompt-depth-cover-20261220.webp",
+    "credit": "ADEPT authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.21774v1/fig1.png",
+    "imagePage": "https://arxiv.org/html/2612.21774v1",
+    "imageAlt": "Published figure from ADEPT",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "parallax-monodepth",
+    "name": "Parallax",
+    "summary": "Improves fine boundary preservation in monocular depth estimation using decoder-conditioned scale-space detail attention over multi-layer DINO features.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/parallax-monodepth-cover-20261220.webp",
+    "credit": "Parallax authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.20247v1/files/figures/Architecture.png",
+    "imagePage": "https://arxiv.org/html/2612.20247v1",
+    "imageAlt": "Published figure from Parallax",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "umt-dd",
+    "name": "UMT-DD",
+    "summary": "Distills reliability-guided heterogeneous teachers into a single nighttime and rainy-scene monocular depth estimator.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/umt-dd-cover-20261220.webp",
+    "credit": "UMT-DD authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.16974v1/Fig1.png",
+    "imagePage": "https://arxiv.org/html/2612.16974v1",
+    "imageAlt": "Published figure from UMT-DD",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "contextdepth",
+    "name": "ContextDepth",
+    "summary": "Boosts monocular metric depth accuracy via outpainted spatial context construction and reference-guided candidate depth selection.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/contextdepth-cover-20261220.webp",
+    "credit": "ContextDepth authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.15290v1/pipeline.png",
+    "imagePage": "https://arxiv.org/html/2612.15290v1",
+    "imageAlt": "Published figure from ContextDepth",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "rgb-event-streaming-depth",
+    "name": "RGB Anchors, Event Updates",
+    "summary": "Pairs slow geometry-foundation RGB anchors with asynchronous event updates for high-rate streaming metric depth across driving, egocentric, and indoor scenes.",
+    "signals": [
+      "Vision",
+      "Events"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/rgb-event-streaming-depth-cover-20261220.webp",
+    "credit": "RGB Anchors, Event Updates authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.14208v1/figures/teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.14208v1",
+    "imageAlt": "Published figure from RGB Anchors, Event Updates",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "defocus-lightfield-depth",
+    "name": "Defocus-Informed Metric Depth",
+    "summary": "Uses lens defocus cues and a large-scale light-field dataset to resolve absolute depth scale ambiguity in monocular metric depth estimation.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/defocus-lightfield-depth-cover-20261220.webp",
+    "credit": "Defocus-Informed Metric Depth authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.12140v1/figures/teaser_cvpr.png",
+    "imagePage": "https://arxiv.org/html/2612.12140v1",
+    "imageAlt": "Published figure from Defocus-Informed Metric Depth",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "repdepth",
+    "name": "RePDepth",
+    "summary": "Redesigns compact ViT-CNN hybrid architectures for accurate lightweight monocular relative and metric depth estimation with minimal parameters and FLOPs.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/repdepth-cover-20261220.webp",
+    "credit": "RePDepth authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.10082v1/fig/para-acc_kitti.png",
+    "imagePage": "https://arxiv.org/html/2612.10082v1",
+    "imageAlt": "Published figure from RePDepth",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "geom-token-reduction-depth",
+    "name": "Geometry-Aware Token Reduction",
+    "summary": "Accelerates zero-shot ViT monocular depth foundation models by pruning redundant tokens with geometry-aware importance criteria.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/geom-token-reduction-depth-cover-20261220.webp",
+    "credit": "Geometry-Aware Token Reduction authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.09212v1/figures/teaser/teaser_2d_a.png",
+    "imagePage": "https://arxiv.org/html/2612.09212v1",
+    "imageAlt": "Published figure from Geometry-Aware Token Reduction",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "d4-differential-defocus",
+    "name": "D4: Dense Depth from Differential Defocus",
+    "summary": "Recovers dense metric depth from differential defocus imagery by coupling optical physics with learned depth refinement.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/d4-differential-defocus-cover-20261220.webp",
+    "credit": "D4: Dense Depth from Differential Defocus authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.02375v1/figures/figure_teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.02375v1",
+    "imageAlt": "Published figure from D4: Dense Depth from Differential Defocus",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "translayers",
+    "name": "TransLayers",
+    "summary": "Recovers ordered multi-layer depth maps through glass and transparent display surfaces across monocular video sequences.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/translayers-cover-20261220.webp",
+    "credit": "TransLayers authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.01792v1/fig02_display_case_depth_layers.png",
+    "imagePage": "https://arxiv.org/html/2612.01792v1",
+    "imageAlt": "Published figure from TransLayers",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "metric-depth-extrapolation",
+    "name": "Metric Depth Extrapolation",
+    "summary": "Extrapolates dense metric depth beyond active sensor range limits using boundary-referenced geometric transport conditioned on a frozen foundation prior.",
+    "signals": [
+      "Vision",
+      "Depth"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/metric-depth-extrapolation-cover-20261220.webp",
+    "credit": "Metric Depth Extrapolation authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.00730v1/figures/fig1_overview.png",
+    "imagePage": "https://arxiv.org/html/2612.00730v1",
+    "imageAlt": "Published figure from Metric Depth Extrapolation",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "selecting-minimizer-depth",
+    "name": "Selecting the Minimizer",
+    "summary": "Benchmarks and improves test-time depth completion beyond measured sparse pixels via self-supervised minimization and fast residual adaptation.",
+    "signals": [
+      "Vision",
+      "Depth"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/selecting-minimizer-depth-cover-20261220.webp",
+    "credit": "Selecting the Minimizer authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.39837v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2611.39837v1",
+    "imageAlt": "Published figure from Selecting the Minimizer",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "tabdepth",
+    "name": "TabDepth",
+    "summary": "Frames sparse-to-dense metric depth completion as in-context tabular regression, optionally fusing a frozen monocular depth prior without depth-specific training.",
+    "signals": [
+      "Vision",
+      "Depth"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/tabdepth-cover-20261220.webp",
+    "credit": "TabDepth authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.38013v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2611.38013v1",
+    "imageAlt": "Published figure from TabDepth",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "vision-error-observatory",
+    "name": "Plausible Is Not Proven",
+    "summary": "Audits causal explanations of monocular depth estimator failures through counterfactual edits and hypothesis testing across 8 depth models.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/vision-error-observatory-cover-20261220.webp",
+    "credit": "Plausible Is Not Proven authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.34393v1/figures/audit_pipeline_overview.png",
+    "imagePage": "https://arxiv.org/html/2611.34393v1",
+    "imageAlt": "Published figure from Plausible Is Not Proven",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "focusanchor",
+    "name": "FocusAnchor",
+    "summary": "Anchors relative depth foundation priors to focal-stack focus cues with recurrent refinement to produce zero-shot metric depth.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/focusanchor-cover-20261220.webp",
+    "credit": "FocusAnchor authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.32970v1/architecture.png",
+    "imagePage": "https://arxiv.org/html/2611.32970v1",
+    "imageAlt": "Published figure from FocusAnchor",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "eventssm",
+    "name": "EventSSM",
+    "summary": "Uses causal spatial state-space modeling over asynchronous event streams for low-latency continuous metric depth estimation.",
+    "signals": [
+      "Events"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/eventssm-cover-20261220.webp",
+    "credit": "EventSSM authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.31720v1/eventssm.png",
+    "imagePage": "https://arxiv.org/html/2611.31720v1",
+    "imageAlt": "Published figure from EventSSM",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "spectra-stereo-event",
+    "name": "SPECTRA",
+    "summary": "Multimodal driving dataset synchronizing high-resolution stereo event streams, stereo RGB cameras, and dense LiDAR depth ground truth.",
+    "signals": [
+      "Vision",
+      "Stereo",
+      "Events",
+      "LiDAR"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/spectra-stereo-event-cover-20261220.webp",
+    "credit": "SPECTRA authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.26043v1/spectra_teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.26043v1",
+    "imageAlt": "Published figure from SPECTRA",
+    "imageType": "Published author figure",
+    "datasetImage": "images/catalog/spectra-stereo-event-cover-20261220.webp",
+    "datasetImageSource": "https://arxiv.org/html/2612.26043v1/spectra_teaser.png",
+    "datasetImagePage": "https://arxiv.org/html/2612.26043v1",
+    "datasetImageAlt": "Published dataset figure from SPECTRA",
+    "datasetImageType": "Published author figure"
+  },
+  {
+    "id": "arstereo",
+    "name": "ARStereo",
+    "summary": "Revisits monocular geometry priors for zero-shot stereo matching on transparent and specular surfaces via a Monocular-to-Stereo Adapter and synthetic ARS dataset.",
+    "signals": [
+      "Vision",
+      "Stereo"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/arstereo-cover-20261220.webp",
+    "credit": "ARStereo authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.21621v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.21621v1",
+    "imageAlt": "Published figure from ARStereo",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "fald-stereo",
+    "name": "FALD-Stereo",
+    "summary": "Distills stereo foundation teachers into compact frequency-aware low-rank student networks for fast edge stereo depth estimation.",
+    "signals": [
+      "Vision",
+      "Stereo"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/fald-stereo-cover-20261220.webp",
+    "credit": "FALD-Stereo authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.10300v1/overview.png",
+    "imagePage": "https://arxiv.org/html/2612.10300v1",
+    "imageAlt": "Published figure from FALD-Stereo",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "crossdd",
+    "name": "CrossDD",
+    "summary": "Jointly estimates dual-pixel disparity maps and deblurred all-in-focus images through cross-reference left/right dual-pixel fusion.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/crossdd-cover-20261220.webp",
+    "credit": "CrossDD authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.39264v1/overview.png",
+    "imagePage": "https://arxiv.org/html/2611.39264v1",
+    "imageAlt": "Published figure from CrossDD",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "event-sl-projector-calib",
+    "name": "Event Structured-Light Projector Calibration",
+    "summary": "Calibrates projector time maps directly for event-based active structured-light depth systems, improving metric 3D accuracy on moving and curved surfaces.",
+    "signals": [
+      "Events"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/event-sl-projector-calib-cover-20261220.webp",
+    "credit": "Event Structured-Light Projector Calibration authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.27412v1/raster_depth.png",
+    "imagePage": "https://arxiv.org/html/2611.27412v1",
+    "imageAlt": "Published figure from Event Structured-Light Projector Calibration",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "lore-3r",
+    "name": "LORE",
+    "summary": "Extends streaming feed-forward 3D reconstruction to long sequences using local recurrent memory to prevent geometry drift.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/lore-3r-cover-20261220.webp",
+    "credit": "LORE authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.26849v1/fixed_query_rgb_ray.png",
+    "imagePage": "https://arxiv.org/html/2612.26849v1",
+    "imageAlt": "Published figure from LORE",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "mvspro",
+    "name": "MVSPro",
+    "summary": "Applies probability-volume diffusion in multi-view stereo to sharpen depth hypotheses without heavy 3D CNN regularization overhead.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/mvspro-cover-20261220.webp",
+    "credit": "MVSPro authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.25898v1/prob.png",
+    "imagePage": "https://arxiv.org/html/2612.25898v1",
+    "imageAlt": "Published figure from MVSPro",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "mapsplat",
+    "name": "MapSplat",
+    "summary": "Predicts feed-forward 3D Gaussian geometry and occluded/invisible surfaces beyond direct camera sightlines from sparse multi-view images.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/mapsplat-cover-20261220.webp",
+    "credit": "MapSplat authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.25145v1/mapsplat_fig1a.png",
+    "imagePage": "https://arxiv.org/html/2612.25145v1",
+    "imageAlt": "Published figure from MapSplat",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "countrng",
+    "name": "CountRnG",
+    "summary": "Improves unified feed-forward 3D reconstruction and novel-view rendering by balancing supervision across diverse reconstruction and generation training samples.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/countrng-cover-20261220.webp",
+    "credit": "CountRnG authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.24299v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.24299v1",
+    "imageAlt": "Published figure from CountRnG",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "construct3r",
+    "name": "Construct3R",
+    "summary": "Uses constructivist incremental perception to reduce ATE and Chamfer drift in long-sequence feed-forward 3D reconstruction.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/construct3r-cover-20261220.webp",
+    "credit": "Construct3R authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.23658v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.23658v1",
+    "imageAlt": "Published figure from Construct3R",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "pivotsplat",
+    "name": "PivotSplat",
+    "summary": "Produces geometrically accurate, compact feed-forward 3D Gaussian Splats and depth maps from dense multi-view video inputs with lower GPU memory than DA3/AnySplat.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/pivotsplat-cover-20261220.webp",
+    "credit": "PivotSplat authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.23577v1/pic/toutu.jpg",
+    "imagePage": "https://arxiv.org/html/2612.23577v1",
+    "imageAlt": "Published figure from PivotSplat",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "genmap",
+    "name": "GenMap",
+    "summary": "Scales feed-forward sparse-view 3D reconstruction by initializing with pretrained video diffusion DiT backbones, sharply reducing pose and pointmap error.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/genmap-cover-20261220.webp",
+    "credit": "GenMap authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.22925v1/teaser_new.png",
+    "imagePage": "https://arxiv.org/html/2612.22925v1",
+    "imageAlt": "Published figure from GenMap",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "geopilot",
+    "name": "GeoPilot",
+    "summary": "Repurposes frozen geometry foundation transformers (Pi3, VGGT) as endpoint predictors for iterative pose and 3D reconstruction refinement.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/geopilot-cover-20261220.webp",
+    "credit": "GeoPilot authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.22227v1/paired_examples.png",
+    "imagePage": "https://arxiv.org/html/2612.22227v1",
+    "imageAlt": "Published figure from GeoPilot",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "vggt-posefree-gs",
+    "name": "VGGT for Pose-Free Sparse-View 3DGS",
+    "summary": "Evaluates and adapts VGGT geometry and pose predictions to initialize pose-free sparse-view 3D Gaussian Splatting.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/vggt-posefree-gs-cover-20261220.webp",
+    "credit": "VGGT for Pose-Free Sparse-View 3DGS authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.17828v1/figures/teaser/teaser_room_gt.png",
+    "imagePage": "https://arxiv.org/html/2612.17828v1",
+    "imageAlt": "Published figure from VGGT for Pose-Free Sparse-View 3DGS",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "lg-mvsnet",
+    "name": "LG-MVSNet",
+    "summary": "Enhances multi-view stereo depth estimation with monocular geometry cues and local geometry-guided probability distribution transport.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/lg-mvsnet-cover-20261220.webp",
+    "credit": "LG-MVSNet authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.16250v1/fig2_framework.png",
+    "imagePage": "https://arxiv.org/html/2612.16250v1",
+    "imageAlt": "Published figure from LG-MVSNet",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "mirr3r",
+    "name": "MirR3R",
+    "summary": "Equips feed-forward 3D reconstruction models to separate mirror surfaces, reflected geometry, and transmitted scenes using MirRooms-Syn/Real.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/mirr3r-cover-20261220.webp",
+    "credit": "MirR3R authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.16139v1/Teaser_v5.png",
+    "imagePage": "https://arxiv.org/html/2612.16139v1",
+    "imageAlt": "Published figure from MirR3R",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "aion-4d",
+    "name": "Aion",
+    "summary": "Unifies continuous-time 4D scene reconstruction, 3D point tracking, and future motion forecasting from dynamic RGB video sequences.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/aion-4d-cover-20261220.webp",
+    "credit": "Aion authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.15409v1/figures/qualitative_rows.jpg",
+    "imagePage": "https://arxiv.org/html/2612.15409v1",
+    "imageAlt": "Published figure from Aion",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "pmvsplat",
+    "name": "PMVSplat",
+    "summary": "Integrates pyramidal multi-view stereo cost volumes into generalizable feed-forward 3D Gaussian Splatting for sharper depth and rendering.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/pmvsplat-cover-20261220.webp",
+    "credit": "PMVSplat authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.10824v1/f1.png",
+    "imagePage": "https://arxiv.org/html/2612.10824v1",
+    "imageAlt": "Published figure from PMVSplat",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "light-geometry-3r",
+    "name": "Light Shouldn't Distort Geometry",
+    "summary": "Diagnoses and fixes illumination-induced geometry distortion across VGGT, DA3, and related feed-forward 3D models under mixed lighting conditions.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/light-geometry-3r-cover-20261220.webp",
+    "credit": "Light Shouldn't Distort Geometry authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.10200v1/fig_teaser_1col.png",
+    "imagePage": "https://arxiv.org/html/2612.10200v1",
+    "imageAlt": "Published figure from Light Shouldn't Distort Geometry",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "parallax-blindness-3r",
+    "name": "Parallax Blindness in Feed-Forward 3D",
+    "summary": "Detects and repairs parallax-blind failure modes where feed-forward 3D models misinterpret printed textures and planar twins as 3D depth.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/parallax-blindness-3r-cover-20261220.webp",
+    "credit": "Parallax Blindness in Feed-Forward 3D authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.10095v1/fig1_teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.10095v1",
+    "imageAlt": "Published figure from Parallax Blindness in Feed-Forward 3D",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "crop-camera-change-3r",
+    "name": "A Crop Is a Camera Change",
+    "summary": "Audits how image cropping and resizing alter effective intrinsics and silently induce geometry, pose, and scale drift in frozen VGGT and DUSt3R pipelines.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/crop-camera-change-3r-cover-20261220.webp",
+    "credit": "A Crop Is a Camera Change authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.09540v1/figures/method_overview_user.png",
+    "imagePage": "https://arxiv.org/html/2612.09540v1",
+    "imageAlt": "Published figure from A Crop Is a Camera Change",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "pars3r",
+    "name": "ParS3R",
+    "summary": "Performs optimization-free feed-forward reconstruction of hierarchical part-aware semantic 3D point clouds from unposed multi-view images.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/pars3r-cover-20261220.webp",
+    "credit": "ParS3R authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.09524v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.09524v1",
+    "imageAlt": "Published figure from ParS3R",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "sdfer",
+    "name": "SDFer",
+    "summary": "Predicts continuous signed distance fields and meshes feed-forward via triplane features from RGB input.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/sdfer-cover-20261220.webp",
+    "credit": "SDFer authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.07916v1/sdfer_overview.png",
+    "imagePage": "https://arxiv.org/html/2612.07916v1",
+    "imageAlt": "Published figure from SDFer",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "gsteer",
+    "name": "GSteeR",
+    "summary": "Steers feed-forward 3D Gaussian Splatting recurrently with ray-space gradient disagreement feedback to sharpen geometry and novel views.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/gsteer-cover-20261220.webp",
+    "credit": "GSteeR authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.07225v1/main_architecture.png",
+    "imagePage": "https://arxiv.org/html/2612.07225v1",
+    "imageAlt": "Published figure from GSteeR",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "realrecon",
+    "name": "RealRecon",
+    "summary": "Trains feed-forward 3D occupancy, shape, and RGB/PBR texture models directly on real-world scans using laser-scan pseudo ground truth.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/realrecon-cover-20261220.webp",
+    "credit": "RealRecon authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.06201v1/method_overview.png",
+    "imagePage": "https://arxiv.org/html/2612.06201v1",
+    "imageAlt": "Published figure from RealRecon",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "gamma-4dgs",
+    "name": "GAMMA",
+    "summary": "Feed-forward 4D Gaussian reconstruction model recovering dynamic novel views, depth, normals, and motion from monocular videos.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/gamma-4dgs-cover-20261220.webp",
+    "credit": "GAMMA authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.04905v1/Teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.04905v1",
+    "imageAlt": "Published figure from GAMMA",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "4sight-4d",
+    "name": "4Sight",
+    "summary": "Performs feed-forward 4D dynamic reconstruction and depth estimation directly under severe low-light and dark conditions.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/4sight-4d-cover-20261220.webp",
+    "credit": "4Sight authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.04715v1/images/teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.04715v1",
+    "imageAlt": "Published figure from 4Sight",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "adavggt",
+    "name": "AdaVGGT",
+    "summary": "Adapts VGGT chunk-by-chunk at test time with self-supervised LoRA updates and multi-view photometric consistency to reduce long-horizon ATE drift.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/adavggt-cover-20261220.webp",
+    "credit": "AdaVGGT authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.03732v1/Teaser_Optimized.png",
+    "imagePage": "https://arxiv.org/html/2612.03732v1",
+    "imageAlt": "Published figure from AdaVGGT",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "scaffold3d",
+    "name": "Scaffold3D",
+    "summary": "Conditions feed-forward pointmap prediction on sparse SfM scaffolding (RoMaV2 + BA/DLT) to achieve substantially higher pose and 3D reconstruction accuracy.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/scaffold3d-cover-20261220.webp",
+    "credit": "Scaffold3D authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.41905v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2611.41905v1",
+    "imageAlt": "Published figure from Scaffold3D",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "vggt-mu",
+    "name": "VGGT-μ",
+    "summary": "Distills DINOv3-backed lightweight frame/global attention into a fast relative pose, focal length, and metric scale predictor.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/vggt-mu-cover-20261220.webp",
+    "credit": "VGGT-μ authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.36151v1/method_v4_absolute.png",
+    "imagePage": "https://arxiv.org/html/2611.36151v1",
+    "imageAlt": "Published figure from VGGT-μ",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "panovit",
+    "name": "PanoViT",
+    "summary": "Applies uniform spherical geometry directly inside Vision Transformer patching and attention for distortion-free, efficient 360° panoramic understanding.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/panovit-cover-20261220.webp",
+    "credit": "PanoViT authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.27824v1/patch_overlap_cut.png",
+    "imagePage": "https://arxiv.org/html/2612.27824v1",
+    "imageAlt": "Published figure from PanoViT",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "sphereshift-jepa",
+    "name": "SphereShift-JEPA",
+    "summary": "Introduces difficulty-guided spherical mask shifting for seam-free JEPA self-supervised representation learning on 360° equirectangular images.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/sphereshift-jepa-cover-20261220.webp",
+    "credit": "SphereShift-JEPA authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.24306v1/intro_geometry.png",
+    "imagePage": "https://arxiv.org/html/2612.24306v1",
+    "imageAlt": "Published figure from SphereShift-JEPA",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "360-jepa",
+    "name": "360°-JEPA",
+    "summary": "Trains a unified 360° latent-prediction foundation model evaluated across panoramic depth estimation, surface normals, semantic segmentation, and layout.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/360-jepa-cover-20261220.webp",
+    "credit": "360°-JEPA authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.22573v1/fig1.png",
+    "imagePage": "https://arxiv.org/html/2612.22573v1",
+    "imageAlt": "Published figure from 360°-JEPA",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "os-omni",
+    "name": "OS-Omni",
+    "summary": "Selects optimal geometric features for unsupervised omnidirectional and multi-fisheye stereo matching to improve occlusion and panoramic depth accuracy.",
+    "signals": [
+      "Vision",
+      "Stereo"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/os-omni-cover-20261220.webp",
+    "credit": "OS-Omni authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.21741v1/images/figure1.png",
+    "imagePage": "https://arxiv.org/html/2612.21741v1",
+    "imageAlt": "Published figure from OS-Omni",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "panoovm",
+    "name": "PanoOVM",
+    "summary": "Builds open-vocabulary object-centric 3D semantic maps from sparse 360° RGB-D observations using rotation-based seam recovery.",
+    "signals": [
+      "Vision",
+      "Depth"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/panoovm-cover-20261220.webp",
+    "credit": "PanoOVM authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.21651v1/pipeline_final.png",
+    "imagePage": "https://arxiv.org/html/2612.21651v1",
+    "imageAlt": "Published figure from PanoOVM",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "minding-in-360",
+    "name": "Minding in 360°",
+    "summary": "Bridges 360° equirectangular perception with 3D spatial-semantic latent prediction for omni-scene understanding and question answering.",
+    "signals": [
+      "Vision",
+      "Text"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/minding-in-360-cover-20261220.webp",
+    "credit": "Minding in 360° authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.06828v1/Introduction.png",
+    "imagePage": "https://arxiv.org/html/2612.06828v1",
+    "imageAlt": "Published figure from Minding in 360°",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "wander-vag",
+    "name": "Wander-VAG",
+    "summary": "Unifies causal video, action, and 3D geometry world modeling for interactive 360° panoramic scene exploration.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/wander-vag-cover-20261220.webp",
+    "credit": "Wander-VAG authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.03099v1/figures/teaser.drawio.png",
+    "imagePage": "https://arxiv.org/html/2612.03099v1",
+    "imageAlt": "Published figure from Wander-VAG",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "depth2pose",
+    "name": "Depth2Pose",
+    "summary": "Evaluates monocular depth estimators indirectly through depth-aware relative camera pose accuracy without needing ground-truth metric depth sensors.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/depth2pose-cover-20261220.webp",
+    "credit": "Depth2Pose authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2605.19797v1/eval_framework.png",
+    "imagePage": "https://arxiv.org/html/2605.19797v1",
+    "imageAlt": "Published figure from Depth2Pose",
+    "imageType": "Published author figure"
   }
 ]

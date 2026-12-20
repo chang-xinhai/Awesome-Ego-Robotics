@@ -115703,6 +115703,5449 @@
         }
       ],
       "verified": "2026-12-20"
+    },
+    "deco-depth": {
+      "summary": "Corrects residual depth and pose bias in feed-forward 3D models via training-free low-rank basis maps and joint Levenberg-Marquardt refinement.",
+      "input": "Images plus initial depth and poses from a feed-forward 3D model",
+      "output": "Refined depth maps and camera poses",
+      "outputRepresentation": "Refined depth maps and camera poses",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Camera and world coordinates",
+      "scale": "Matches base model scale (refined via LM)",
+      "temporal": "Multi-view / image set",
+      "evaluation": "See primary paper (arXiv:2612.24222).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Refinement quality depends on the base feed-forward predictor.",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "monocular",
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "conditional"
+        ],
+        "systemType": "Depth refinement",
+        "outputType": "Refined depth maps and camera poses"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.24222"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.24222"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.24222"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.24222"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.24222"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.24222"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.24222"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.24222"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.24222"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.24222"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.24222"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.24222"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.24222"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.24222"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.24222"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.24222"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.24222"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/LudvigDillen/DeCo"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "glassbench": {
+      "summary": "Diagnoses silent depth errors on glass and transparent surfaces across depth sensors and learned estimators, releasing GlassBench code, ROS 2 tooling, and data.",
+      "input": "RGB-D / stereo captures and learned depth predictions on transparent objects",
+      "output": "Failure diagnostics, bias maps, and benchmark metrics",
+      "outputRepresentation": "Failure diagnostics, bias maps, and benchmark metrics",
+      "inputSignals": [
+        "Vision",
+        "Depth"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Camera coordinates",
+      "scale": "Metric ground-truth reference",
+      "temporal": "Per-frame",
+      "evaluation": "See primary paper (arXiv:2612.22514).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Focuses on transparent/reflective failure regimes.",
+      "outputSpace": "camera",
+      "evidenceLevel": "tool",
+      "trainingType": "model-based",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "monocular",
+          "stereo"
+        ],
+        "inputSetup": [
+          "monocular",
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "systemType": "Depth evaluation",
+        "outputType": "Failure diagnostics, bias maps, and benchmark metrics"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.22514"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.22514"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.22514"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.22514"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.22514"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.22514"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.22514"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.22514"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.22514"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.22514"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.22514"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.22514"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.22514"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.22514"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.22514"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.22514"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.22514"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/limit-case/glassbench"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "adept-prompt-depth": {
+      "summary": "Unified generative depth model conditioned on arbitrary sparse or noisy depth prompts (automotive LiDAR, SfM points, solid-state LiDAR, passive stereo, phone ToF).",
+      "input": "RGB image with sparse or noisy depth prompt (LiDAR, SfM, ToF, or stereo)",
+      "output": "Dense metric depth map",
+      "outputRepresentation": "Dense metric depth map",
+      "inputSignals": [
+        "Vision",
+        "Depth"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Camera coordinates",
+      "scale": "Metric anchored by input prompt",
+      "temporal": "Single frame",
+      "evaluation": "See primary paper (arXiv:2612.21774).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "No public code repository verified.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "monocular"
+        ],
+        "inputSetup": [
+          "monocular"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "systemType": "Prompted depth",
+        "outputType": "Dense metric depth map"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.21774"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.21774"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.21774"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.21774"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.21774"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.21774"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.21774"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.21774"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.21774"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.21774"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.21774"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.21774"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.21774"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.21774"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.21774"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.21774"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.21774"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "parallax-monodepth": {
+      "summary": "Improves fine boundary preservation in monocular depth estimation using decoder-conditioned scale-space detail attention over multi-layer DINO features.",
+      "input": "Single RGB image",
+      "output": "Dense relative depth map with sharp details",
+      "outputRepresentation": "Dense relative depth map with sharp details",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Camera coordinates",
+      "scale": "Relative depth",
+      "temporal": "Single frame",
+      "evaluation": "See primary paper (arXiv:2612.20247).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "No public code verified.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "monocular"
+        ],
+        "inputSetup": [
+          "monocular"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "relative"
+        ],
+        "systemType": "Monocular depth",
+        "outputType": "Dense relative depth map with sharp details"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.20247"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.20247"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.20247"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.20247"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.20247"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.20247"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.20247"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.20247"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.20247"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.20247"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.20247"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.20247"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.20247"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.20247"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.20247"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.20247"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.20247"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "umt-dd": {
+      "summary": "Distills reliability-guided heterogeneous teachers into a single nighttime and rainy-scene monocular depth estimator.",
+      "input": "Single nighttime or adverse-weather RGB image",
+      "output": "Dense metric depth map",
+      "outputRepresentation": "Dense metric depth map",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Camera coordinates",
+      "scale": "Learned metric prediction",
+      "temporal": "Single frame",
+      "evaluation": "See primary paper (arXiv:2612.16974).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Specialized for low-light/rainy driving; no public code verified.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "monocular"
+        ],
+        "inputSetup": [
+          "monocular"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "metric-predicted"
+        ],
+        "systemType": "Monocular depth",
+        "outputType": "Dense metric depth map"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.16974"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.16974"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.16974"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.16974"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.16974"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.16974"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.16974"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.16974"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.16974"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.16974"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.16974"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.16974"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.16974"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.16974"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.16974"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.16974"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.16974"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "contextdepth": {
+      "summary": "Boosts monocular metric depth accuracy via outpainted spatial context construction and reference-guided candidate depth selection.",
+      "input": "Single RGB image (with reference depth bank)",
+      "output": "Metric depth map",
+      "outputRepresentation": "Metric depth map",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Camera coordinates",
+      "scale": "Learned metric prediction",
+      "temporal": "Single frame",
+      "evaluation": "See primary paper (arXiv:2612.15290).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "GitHub repo license is custom/NOASSERTION.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "monocular"
+        ],
+        "inputSetup": [
+          "monocular"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "metric-predicted"
+        ],
+        "systemType": "Metric depth",
+        "outputType": "Metric depth map"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.15290"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.15290"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.15290"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.15290"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.15290"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.15290"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.15290"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.15290"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.15290"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.15290"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.15290"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.15290"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.15290"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.15290"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.15290"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.15290"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.15290"
+        },
+        {
+          "label": "Project",
+          "url": "https://zeyu-xiao.github.io/contextdepth/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Zeyu-Xiao/contextdepth"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "rgb-event-streaming-depth": {
+      "summary": "Pairs slow geometry-foundation RGB anchors with asynchronous event updates for high-rate streaming metric depth across driving, egocentric, and indoor scenes.",
+      "input": "RGB video frames and asynchronous event stream",
+      "output": "High-rate streaming metric depth maps",
+      "outputRepresentation": "High-rate streaming metric depth maps",
+      "inputSignals": [
+        "Vision",
+        "Events"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Camera coordinates",
+      "scale": "Metric anchored by foundation RGB depth",
+      "temporal": "Online streaming",
+      "evaluation": "See primary paper (arXiv:2612.14208).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Requires synchronized RGB + event camera; no public code verified.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "monocular",
+          "multiview"
+        ],
+        "inputSetup": [
+          "video"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "metric-predicted"
+        ],
+        "systemType": "Streaming depth",
+        "outputType": "High-rate streaming metric depth maps"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.14208"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.14208"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.14208"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.14208"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.14208"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.14208"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.14208"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.14208"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.14208"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.14208"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.14208"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.14208"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.14208"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.14208"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.14208"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.14208"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.14208"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "defocus-lightfield-depth": {
+      "summary": "Uses lens defocus cues and a large-scale light-field dataset to resolve absolute depth scale ambiguity in monocular metric depth estimation.",
+      "input": "Defocused / lens-captured monocular RGB image",
+      "output": "Metric depth map",
+      "outputRepresentation": "Metric depth map",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Camera coordinates",
+      "scale": "Metric from defocus and lens calibration",
+      "temporal": "Single frame",
+      "evaluation": "See primary paper (arXiv:2612.12140).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Assumes calibrated optics/aperture; no public code verified.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "monocular"
+        ],
+        "inputSetup": [
+          "monocular"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "systemType": "Metric depth",
+        "outputType": "Metric depth map"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.12140"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.12140"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.12140"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.12140"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.12140"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.12140"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.12140"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.12140"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.12140"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.12140"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.12140"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.12140"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.12140"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.12140"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.12140"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.12140"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.12140"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "repdepth": {
+      "summary": "Redesigns compact ViT-CNN hybrid architectures for accurate lightweight monocular relative and metric depth estimation with minimal parameters and FLOPs.",
+      "input": "Single RGB image",
+      "output": "Relative or metric depth map (variant-dependent)",
+      "outputRepresentation": "Relative or metric depth map (variant-dependent)",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Camera coordinates",
+      "scale": "Variant-dependent (relative or learned metric)",
+      "temporal": "Single frame",
+      "evaluation": "See primary paper (arXiv:2612.10082).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Predicted depth rather than measured sensor depth.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "monocular"
+        ],
+        "inputSetup": [
+          "monocular"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "conditional"
+        ],
+        "systemType": "Monocular depth",
+        "outputType": "Relative or metric depth map (variant-dependent)"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.10082"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.10082"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.10082"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.10082"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.10082"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.10082"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.10082"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.10082"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.10082"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.10082"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.10082"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.10082"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.10082"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.10082"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.10082"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.10082"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.10082"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/Kai-Yin-UoA/RePDepth"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "geom-token-reduction-depth": {
+      "summary": "Accelerates zero-shot ViT monocular depth foundation models by pruning redundant tokens with geometry-aware importance criteria.",
+      "input": "Single RGB image",
+      "output": "Dense depth map at reduced compute cost",
+      "outputRepresentation": "Dense depth map at reduced compute cost",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Camera coordinates",
+      "scale": "Inherits base model scale",
+      "temporal": "Single frame",
+      "evaluation": "See primary paper (arXiv:2612.09212).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "GitHub repo has no explicit LICENSE file.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "monocular"
+        ],
+        "inputSetup": [
+          "monocular"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "conditional"
+        ],
+        "systemType": "Efficient depth",
+        "outputType": "Dense depth map at reduced compute cost"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.09212"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.09212"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.09212"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.09212"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.09212"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.09212"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.09212"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.09212"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.09212"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.09212"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.09212"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.09212"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.09212"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.09212"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.09212"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.09212"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.09212"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/DTU-PAS/dynamic-mde"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "d4-differential-defocus": {
+      "summary": "Recovers dense metric depth from differential defocus imagery by coupling optical physics with learned depth refinement.",
+      "input": "Differential-defocus / dual-focus RGB captures",
+      "output": "Dense metric depth map",
+      "outputRepresentation": "Dense metric depth map",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Camera coordinates",
+      "scale": "Metric from optical defocus calibration",
+      "temporal": "Per capture",
+      "evaluation": "See primary paper (arXiv:2612.02375).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Requires differential-defocus capture hardware; code not verified.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "mixed",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "monocular"
+        ],
+        "inputSetup": [
+          "monocular"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "systemType": "Active / optical depth",
+        "outputType": "Dense metric depth map"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.02375"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.02375"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.02375"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.02375"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.02375"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.02375"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.02375"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.02375"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.02375"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.02375"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.02375"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.02375"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.02375"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.02375"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.02375"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.02375"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.02375"
+        },
+        {
+          "label": "Project",
+          "url": "https://nubivlab.github.io/D4/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "translayers": {
+      "summary": "Recovers ordered multi-layer depth maps through glass and transparent display surfaces across monocular video sequences.",
+      "input": "Monocular RGB video with transparent layers",
+      "output": "Layered multi-surface depth maps",
+      "outputRepresentation": "Layered multi-surface depth maps",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Camera coordinates",
+      "scale": "Relative layered depth",
+      "temporal": "Video sequence",
+      "evaluation": "See primary paper (arXiv:2612.01792).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Project page live; code release not verified.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "monocular",
+          "multiview"
+        ],
+        "inputSetup": [
+          "video"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "relative"
+        ],
+        "systemType": "Video depth",
+        "outputType": "Layered multi-surface depth maps"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.01792"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.01792"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.01792"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.01792"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.01792"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.01792"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.01792"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.01792"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.01792"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.01792"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.01792"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.01792"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.01792"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.01792"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.01792"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.01792"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.01792"
+        },
+        {
+          "label": "Project",
+          "url": "https://little612pea.github.io/TransLayers/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "metric-depth-extrapolation": {
+      "summary": "Extrapolates dense metric depth beyond active sensor range limits using boundary-referenced geometric transport conditioned on a frozen foundation prior.",
+      "input": "RGB image with range-limited sensor depth",
+      "output": "Full-range dense metric depth map",
+      "outputRepresentation": "Full-range dense metric depth map",
+      "inputSignals": [
+        "Vision",
+        "Depth"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Camera coordinates",
+      "scale": "Metric anchored by valid in-range sensor depth",
+      "temporal": "Single frame",
+      "evaluation": "See primary paper (arXiv:2612.00730).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "No public code repository verified.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "monocular"
+        ],
+        "inputSetup": [
+          "monocular"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "systemType": "Depth completion",
+        "outputType": "Full-range dense metric depth map"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.00730"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.00730"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.00730"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.00730"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.00730"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.00730"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.00730"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.00730"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.00730"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.00730"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.00730"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.00730"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.00730"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.00730"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.00730"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.00730"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.00730"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "selecting-minimizer-depth": {
+      "summary": "Benchmarks and improves test-time depth completion beyond measured sparse pixels via self-supervised minimization and fast residual adaptation.",
+      "input": "RGB image and sparse measured depth points",
+      "output": "Dense metric depth map",
+      "outputRepresentation": "Dense metric depth map",
+      "inputSignals": [
+        "Vision",
+        "Depth"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Camera coordinates",
+      "scale": "Metric from measured sparse points",
+      "temporal": "Single frame",
+      "evaluation": "See primary paper (arXiv:2611.39837).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Evaluated on indoor/outdoor sparse-depth benchmarks.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "monocular"
+        ],
+        "inputSetup": [
+          "monocular"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "systemType": "Depth completion",
+        "outputType": "Dense metric depth map"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2611.39837"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2611.39837"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2611.39837"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2611.39837"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2611.39837"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2611.39837"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2611.39837"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2611.39837"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2611.39837"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2611.39837"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2611.39837"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2611.39837"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2611.39837"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2611.39837"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2611.39837"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2611.39837"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.39837"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/yuhyun00/selecting-the-minimizer-test-time-depth-completion"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "tabdepth": {
+      "summary": "Frames sparse-to-dense metric depth completion as in-context tabular regression, optionally fusing a frozen monocular depth prior without depth-specific training.",
+      "input": "RGB image and sparse depth measurements (optional frozen prior)",
+      "output": "Dense metric depth map",
+      "outputRepresentation": "Dense metric depth map",
+      "inputSignals": [
+        "Vision",
+        "Depth"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Camera coordinates",
+      "scale": "Metric from measured sparse samples",
+      "temporal": "Single frame",
+      "evaluation": "See primary paper (arXiv:2611.38013).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "No public code verified.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "monocular"
+        ],
+        "inputSetup": [
+          "monocular"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "systemType": "Depth completion",
+        "outputType": "Dense metric depth map"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2611.38013"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2611.38013"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2611.38013"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2611.38013"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2611.38013"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2611.38013"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2611.38013"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2611.38013"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2611.38013"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2611.38013"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2611.38013"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2611.38013"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2611.38013"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2611.38013"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2611.38013"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2611.38013"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.38013"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "vision-error-observatory": {
+      "summary": "Audits causal explanations of monocular depth estimator failures through counterfactual edits and hypothesis testing across 8 depth models.",
+      "input": "RGB images and predictions from monocular depth models",
+      "output": "Verified failure-region audits and counterfactual test scores",
+      "outputRepresentation": "Verified failure-region audits and counterfactual test scores",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Camera coordinates",
+      "scale": "Varies by evaluated model",
+      "temporal": "Per image",
+      "evaluation": "See primary paper (arXiv:2611.34393).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Diagnostic audit framework rather than a depth predictor.",
+      "outputSpace": "camera",
+      "evidenceLevel": "tool",
+      "trainingType": "model-based",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "monocular"
+        ],
+        "inputSetup": [
+          "monocular"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "conditional"
+        ],
+        "systemType": "Depth evaluation",
+        "outputType": "Verified failure-region audits and counterfactual test scores"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2611.34393"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2611.34393"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2611.34393"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2611.34393"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2611.34393"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2611.34393"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2611.34393"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2611.34393"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2611.34393"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2611.34393"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2611.34393"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2611.34393"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2611.34393"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2611.34393"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2611.34393"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2611.34393"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.34393"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/Md-Zeeshan-Ali/vision-error-observatory"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "focusanchor": {
+      "summary": "Anchors relative depth foundation priors to focal-stack focus cues with recurrent refinement to produce zero-shot metric depth.",
+      "input": "Focal stack images and all-in-focus RGB",
+      "output": "Zero-shot metric depth and confidence map",
+      "outputRepresentation": "Zero-shot metric depth and confidence map",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Camera coordinates",
+      "scale": "Metric anchored by lens focus distances",
+      "temporal": "Per focal stack",
+      "evaluation": "See primary paper (arXiv:2611.32970).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Requires focal stack sweep; no public code verified.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "monocular"
+        ],
+        "inputSetup": [
+          "monocular"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "systemType": "Active / optical depth",
+        "outputType": "Zero-shot metric depth and confidence map"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2611.32970"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2611.32970"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2611.32970"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2611.32970"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2611.32970"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2611.32970"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2611.32970"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2611.32970"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2611.32970"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2611.32970"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2611.32970"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2611.32970"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2611.32970"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2611.32970"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2611.32970"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2611.32970"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.32970"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "eventssm": {
+      "summary": "Uses causal spatial state-space modeling over asynchronous event streams for low-latency continuous metric depth estimation.",
+      "input": "Asynchronous event camera stream",
+      "output": "Dense metric depth stream",
+      "outputRepresentation": "Dense metric depth stream",
+      "inputSignals": [
+        "Events"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Camera coordinates",
+      "scale": "Learned metric prediction",
+      "temporal": "Online causal streaming",
+      "evaluation": "See primary paper (arXiv:2611.31720).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "No public code verified.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "monocular"
+        ],
+        "inputSetup": [
+          "video"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "metric-predicted"
+        ],
+        "systemType": "Event depth",
+        "outputType": "Dense metric depth stream"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2611.31720"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2611.31720"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2611.31720"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2611.31720"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2611.31720"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2611.31720"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2611.31720"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2611.31720"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2611.31720"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2611.31720"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2611.31720"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2611.31720"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2611.31720"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2611.31720"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2611.31720"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2611.31720"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.31720"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "arstereo": {
+      "summary": "Revisits monocular geometry priors for zero-shot stereo matching on transparent and specular surfaces via a Monocular-to-Stereo Adapter and synthetic ARS dataset.",
+      "input": "Calibrated rectified stereo RGB pair",
+      "output": "Metric disparity / depth across non-Lambertian surfaces",
+      "outputRepresentation": "Metric disparity / depth across non-Lambertian surfaces",
+      "inputSignals": [
+        "Vision",
+        "Stereo"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Rectified stereo camera frame",
+      "scale": "Metric from calibrated baseline and intrinsics",
+      "temporal": "Single stereo pair",
+      "evaluation": "See primary paper (arXiv:2612.21621).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "GitHub repo license is custom/NOASSERTION.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "systemType": "Stereo matching",
+        "outputType": "Metric disparity / depth across non-Lambertian surfaces"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.21621"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.21621"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.21621"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.21621"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.21621"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.21621"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.21621"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.21621"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.21621"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.21621"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.21621"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.21621"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.21621"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.21621"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.21621"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.21621"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.21621"
+        },
+        {
+          "label": "Project",
+          "url": "https://alexxx-yyer.github.io/ARStereo-page/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/alexxx-yyer/ARStereo"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "fald-stereo": {
+      "summary": "Distills stereo foundation teachers into compact frequency-aware low-rank student networks for fast edge stereo depth estimation.",
+      "input": "Rectified stereo RGB pair",
+      "output": "Dense disparity / depth map",
+      "outputRepresentation": "Dense disparity / depth map",
+      "inputSignals": [
+        "Vision",
+        "Stereo"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Rectified stereo camera frame",
+      "scale": "Metric from calibrated baseline",
+      "temporal": "Single stereo pair",
+      "evaluation": "See primary paper (arXiv:2612.10300).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "No public code verified.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "systemType": "Efficient stereo",
+        "outputType": "Dense disparity / depth map"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.10300"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.10300"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.10300"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.10300"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.10300"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.10300"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.10300"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.10300"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.10300"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.10300"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.10300"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.10300"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.10300"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.10300"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.10300"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.10300"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.10300"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "crossdd": {
+      "summary": "Jointly estimates dual-pixel disparity maps and deblurred all-in-focus images through cross-reference left/right dual-pixel fusion.",
+      "input": "Dual-pixel left and right raw/RGB sub-images",
+      "output": "Dual-pixel disparity map and deblurred center image",
+      "outputRepresentation": "Dual-pixel disparity map and deblurred center image",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Camera coordinates",
+      "scale": "Calibrated dual-pixel disparity",
+      "temporal": "Single shot",
+      "evaluation": "See primary paper (arXiv:2611.39264).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Requires dual-pixel imaging sensor; code release not verified.",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "systemType": "Dual-pixel depth",
+        "outputType": "Dual-pixel disparity map and deblurred center image"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2611.39264"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2611.39264"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2611.39264"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2611.39264"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2611.39264"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2611.39264"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2611.39264"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2611.39264"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2611.39264"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2611.39264"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2611.39264"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2611.39264"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2611.39264"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2611.39264"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2611.39264"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2611.39264"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.39264"
+        },
+        {
+          "label": "Project",
+          "url": "http://www.ok.sc.e.titech.ac.jp/res/CrossDD/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "event-sl-projector-calib": {
+      "summary": "Calibrates projector time maps directly for event-based active structured-light depth systems, improving metric 3D accuracy on moving and curved surfaces.",
+      "input": "Event camera stream with structured-light projector pattern",
+      "output": "Calibrated time map and metric depth reconstruction",
+      "outputRepresentation": "Calibrated time map and metric depth reconstruction",
+      "inputSignals": [
+        "Events"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Camera-projector frame",
+      "scale": "Metric from calibrated active triangulation",
+      "temporal": "Continuous / active sweep",
+      "evaluation": "See primary paper (arXiv:2611.27412).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Requires active projector + event sensor.",
+      "outputSpace": "camera",
+      "evidenceLevel": "tool",
+      "trainingType": "model-based",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo"
+        ],
+        "inputSetup": [
+          "stereo"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "systemType": "Active structured light",
+        "outputType": "Calibrated time map and metric depth reconstruction"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2611.27412"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2611.27412"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2611.27412"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2611.27412"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2611.27412"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2611.27412"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2611.27412"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2611.27412"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2611.27412"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2611.27412"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2611.27412"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2611.27412"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2611.27412"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2611.27412"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2611.27412"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2611.27412"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.27412"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "lore-3r": {
+      "summary": "Extends streaming feed-forward 3D reconstruction to long sequences using local recurrent memory to prevent geometry drift.",
+      "input": "Monocular RGB video stream",
+      "output": "Streaming 3D point maps, depth, and camera poses",
+      "outputRepresentation": "Streaming 3D point maps, depth, and camera poses",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "World coordinates",
+      "scale": "Scale-consistent relative / estimated",
+      "temporal": "Online streaming",
+      "evaluation": "See primary paper (arXiv:2612.26849).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Project page live; code not yet verified.",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "multiview"
+        ],
+        "inputSetup": [
+          "video"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "relative"
+        ],
+        "systemType": "Streaming geometry",
+        "outputType": "Streaming 3D point maps, depth, and camera poses"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.26849"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.26849"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.26849"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.26849"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.26849"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.26849"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.26849"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.26849"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.26849"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.26849"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.26849"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.26849"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.26849"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.26849"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.26849"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.26849"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.26849"
+        },
+        {
+          "label": "Project",
+          "url": "https://embodiedvision.github.io/lore/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "mvspro": {
+      "summary": "Applies probability-volume diffusion in multi-view stereo to sharpen depth hypotheses without heavy 3D CNN regularization overhead.",
+      "input": "Calibrated multi-view RGB images",
+      "output": "Dense multi-view depth and probability volume",
+      "outputRepresentation": "Dense multi-view depth and probability volume",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Camera / world coordinates",
+      "scale": "Metric from calibrated camera poses",
+      "temporal": "Multi-view set",
+      "evaluation": "See primary paper (arXiv:2612.25898).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "No public code verified.",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "systemType": "Multi-view stereo",
+        "outputType": "Dense multi-view depth and probability volume"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.25898"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.25898"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.25898"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.25898"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.25898"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.25898"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.25898"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.25898"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.25898"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.25898"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.25898"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.25898"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.25898"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.25898"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.25898"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.25898"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.25898"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "mapsplat": {
+      "summary": "Predicts feed-forward 3D Gaussian geometry and occluded/invisible surfaces beyond direct camera sightlines from sparse multi-view images.",
+      "input": "Multi-view RGB images",
+      "output": "3D Gaussian geometry including occluded regions",
+      "outputRepresentation": "3D Gaussian geometry including occluded regions",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "World coordinates",
+      "scale": "Variant-dependent / pose-aligned",
+      "temporal": "Multi-view set",
+      "evaluation": "See primary paper (arXiv:2612.25145).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Generative/predicted occluded geometry is not sensor-measured.",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "conditional"
+        ],
+        "systemType": "Feed-forward geometry",
+        "outputType": "3D Gaussian geometry including occluded regions"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.25145"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.25145"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.25145"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.25145"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.25145"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.25145"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.25145"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.25145"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.25145"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.25145"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.25145"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.25145"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.25145"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.25145"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.25145"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.25145"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.25145"
+        },
+        {
+          "label": "Project",
+          "url": "https://meharkhurana03.github.io/mapsplat"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/meharkhurana03/mapsplat"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "countrng": {
+      "summary": "Improves unified feed-forward 3D reconstruction and novel-view rendering by balancing supervision across diverse reconstruction and generation training samples.",
+      "input": "Unposed multi-view RGB images",
+      "output": "Fused 3D point clouds, depth, poses, and novel views",
+      "outputRepresentation": "Fused 3D point clouds, depth, poses, and novel views",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "World coordinates",
+      "scale": "Relative / scene-normalized",
+      "temporal": "Multi-view set",
+      "evaluation": "See primary paper (arXiv:2612.24299).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Project page live; code not verified.",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "relative"
+        ],
+        "systemType": "Feed-forward geometry",
+        "outputType": "Fused 3D point clouds, depth, poses, and novel views"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.24299"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.24299"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.24299"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.24299"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.24299"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.24299"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.24299"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.24299"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.24299"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.24299"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.24299"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.24299"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.24299"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.24299"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.24299"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.24299"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.24299"
+        },
+        {
+          "label": "Project",
+          "url": "https://countrng.github.io/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "construct3r": {
+      "summary": "Uses constructivist incremental perception to reduce ATE and Chamfer drift in long-sequence feed-forward 3D reconstruction.",
+      "input": "Long RGB video sequence",
+      "output": "3D point clouds, depth, and camera trajectories",
+      "outputRepresentation": "3D point clouds, depth, and camera trajectories",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "World coordinates",
+      "scale": "Relative / aligned",
+      "temporal": "Online streaming",
+      "evaluation": "See primary paper (arXiv:2612.23658).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "No public code verified.",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "multiview"
+        ],
+        "inputSetup": [
+          "video"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "relative"
+        ],
+        "systemType": "Streaming geometry",
+        "outputType": "3D point clouds, depth, and camera trajectories"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.23658"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.23658"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.23658"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.23658"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.23658"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.23658"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.23658"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.23658"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.23658"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.23658"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.23658"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.23658"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.23658"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.23658"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.23658"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.23658"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.23658"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "pivotsplat": {
+      "summary": "Produces geometrically accurate, compact feed-forward 3D Gaussian Splats and depth maps from dense multi-view video inputs with lower GPU memory than DA3/AnySplat.",
+      "input": "Dense multi-view RGB frames",
+      "output": "3D Gaussian scene and depth maps",
+      "outputRepresentation": "3D Gaussian scene and depth maps",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "World coordinates",
+      "scale": "Relative / aligned",
+      "temporal": "Video / dense views",
+      "evaluation": "See primary paper (arXiv:2612.23577).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "No public code verified.",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "multiview"
+        ],
+        "inputSetup": [
+          "video",
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "relative"
+        ],
+        "systemType": "Feed-forward 3DGS",
+        "outputType": "3D Gaussian scene and depth maps"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.23577"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.23577"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.23577"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.23577"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.23577"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.23577"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.23577"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.23577"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.23577"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.23577"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.23577"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.23577"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.23577"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.23577"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.23577"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.23577"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.23577"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "genmap": {
+      "summary": "Scales feed-forward sparse-view 3D reconstruction by initializing with pretrained video diffusion DiT backbones, sharply reducing pose and pointmap error.",
+      "input": "Sparse unposed RGB views",
+      "output": "Dense 3D point maps and relative camera poses",
+      "outputRepresentation": "Dense 3D point maps and relative camera poses",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "World coordinates",
+      "scale": "Relative / learned scale",
+      "temporal": "Multi-view set",
+      "evaluation": "See primary paper (arXiv:2612.22925).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Project page live; code not yet verified.",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "relative"
+        ],
+        "systemType": "Feed-forward geometry",
+        "outputType": "Dense 3D point maps and relative camera poses"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.22925"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.22925"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.22925"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.22925"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.22925"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.22925"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.22925"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.22925"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.22925"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.22925"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.22925"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.22925"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.22925"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.22925"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.22925"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.22925"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.22925"
+        },
+        {
+          "label": "Project",
+          "url": "https://gen-map.github.io/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "geopilot": {
+      "summary": "Repurposes frozen geometry foundation transformers (Pi3, VGGT) as endpoint predictors for iterative pose and 3D reconstruction refinement.",
+      "input": "Unposed multi-view RGB images",
+      "output": "Refined camera poses, depth, and 3D point maps",
+      "outputRepresentation": "Refined camera poses, depth, and 3D point maps",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "World coordinates",
+      "scale": "Relative / scene-normalized",
+      "temporal": "Multi-view set",
+      "evaluation": "See primary paper (arXiv:2612.22227).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "No public code verified.",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "relative"
+        ],
+        "systemType": "Geometry refinement",
+        "outputType": "Refined camera poses, depth, and 3D point maps"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.22227"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.22227"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.22227"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.22227"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.22227"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.22227"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.22227"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.22227"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.22227"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.22227"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.22227"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.22227"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.22227"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.22227"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.22227"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.22227"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.22227"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "vggt-posefree-gs": {
+      "summary": "Evaluates and adapts VGGT geometry and pose predictions to initialize pose-free sparse-view 3D Gaussian Splatting.",
+      "input": "Unposed sparse-view RGB images",
+      "output": "Camera poses, depth initialization, and 3DGS scene",
+      "outputRepresentation": "Camera poses, depth initialization, and 3DGS scene",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "World coordinates",
+      "scale": "Relative",
+      "temporal": "Multi-view set",
+      "evaluation": "See primary paper (arXiv:2612.17828).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "No public code verified.",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "relative"
+        ],
+        "systemType": "Feed-forward 3DGS",
+        "outputType": "Camera poses, depth initialization, and 3DGS scene"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.17828"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.17828"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.17828"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.17828"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.17828"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.17828"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.17828"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.17828"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.17828"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.17828"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.17828"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.17828"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.17828"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.17828"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.17828"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.17828"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.17828"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "lg-mvsnet": {
+      "summary": "Enhances multi-view stereo depth estimation with monocular geometry cues and local geometry-guided probability distribution transport.",
+      "input": "Calibrated multi-view RGB images",
+      "output": "Dense depth maps",
+      "outputRepresentation": "Dense depth maps",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Camera / world coordinates",
+      "scale": "Metric from calibrated poses",
+      "temporal": "Multi-view set",
+      "evaluation": "See primary paper (arXiv:2612.16250).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "No public code verified.",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "systemType": "Multi-view stereo",
+        "outputType": "Dense depth maps"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.16250"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.16250"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.16250"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.16250"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.16250"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.16250"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.16250"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.16250"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.16250"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.16250"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.16250"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.16250"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.16250"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.16250"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.16250"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.16250"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.16250"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "mirr3r": {
+      "summary": "Equips feed-forward 3D reconstruction models to separate mirror surfaces, reflected geometry, and transmitted scenes using MirRooms-Syn/Real.",
+      "input": "Multi-view RGB images containing mirrors/reflections",
+      "output": "Decomposed surface, reflection, and transmitted 3D point maps",
+      "outputRepresentation": "Decomposed surface, reflection, and transmitted 3D point maps",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "World coordinates",
+      "scale": "Relative",
+      "temporal": "Multi-view set",
+      "evaluation": "See primary paper (arXiv:2612.16139).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Project page live; code not verified.",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "relative"
+        ],
+        "systemType": "Feed-forward geometry",
+        "outputType": "Decomposed surface, reflection, and transmitted 3D point maps"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.16139"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.16139"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.16139"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.16139"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.16139"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.16139"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.16139"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.16139"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.16139"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.16139"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.16139"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.16139"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.16139"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.16139"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.16139"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.16139"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.16139"
+        },
+        {
+          "label": "Project",
+          "url": "https://sa011.github.io/MirR3R/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "aion-4d": {
+      "summary": "Unifies continuous-time 4D scene reconstruction, 3D point tracking, and future motion forecasting from dynamic RGB video sequences.",
+      "input": "Dynamic monocular or multi-view RGB video",
+      "output": "Continuous-time 4D point maps, 3D tracks, and forecasts",
+      "outputRepresentation": "Continuous-time 4D point maps, 3D tracks, and forecasts",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "World coordinates",
+      "scale": "Metric / learned scale",
+      "temporal": "Video sequence",
+      "evaluation": "See primary paper (arXiv:2612.15409).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Project page live; weights/code not yet released.",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "multiview"
+        ],
+        "inputSetup": [
+          "video"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "metric-predicted"
+        ],
+        "systemType": "4D geometry",
+        "outputType": "Continuous-time 4D point maps, 3D tracks, and forecasts"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.15409"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.15409"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.15409"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.15409"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.15409"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.15409"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.15409"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.15409"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.15409"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.15409"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.15409"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.15409"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.15409"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.15409"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.15409"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.15409"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.15409"
+        },
+        {
+          "label": "Project",
+          "url": "https://aion-4d.github.io"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "pmvsplat": {
+      "summary": "Integrates pyramidal multi-view stereo cost volumes into generalizable feed-forward 3D Gaussian Splatting for sharper depth and rendering.",
+      "input": "Calibrated sparse multi-view RGB images",
+      "output": "3D Gaussian point cloud and rendered depth maps",
+      "outputRepresentation": "3D Gaussian point cloud and rendered depth maps",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "World coordinates",
+      "scale": "Calibrated from input poses",
+      "temporal": "Multi-view set",
+      "evaluation": "See primary paper (arXiv:2612.10824).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "GitHub repo has no explicit LICENSE file.",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "systemType": "Feed-forward 3DGS",
+        "outputType": "3D Gaussian point cloud and rendered depth maps"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.10824"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.10824"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.10824"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.10824"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.10824"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.10824"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.10824"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.10824"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.10824"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.10824"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.10824"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.10824"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.10824"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.10824"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.10824"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.10824"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.10824"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/XTU-PR-LAB/PMVSplat"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "light-geometry-3r": {
+      "summary": "Diagnoses and fixes illumination-induced geometry distortion across VGGT, DA3, and related feed-forward 3D models under mixed lighting conditions.",
+      "input": "Multi-view RGB images under varying illumination",
+      "output": "Illumination-robust 3D point maps and camera poses",
+      "outputRepresentation": "Illumination-robust 3D point maps and camera poses",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "World coordinates",
+      "scale": "Relative",
+      "temporal": "Multi-view set",
+      "evaluation": "See primary paper (arXiv:2612.10200).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Project page live; code not verified.",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "relative"
+        ],
+        "systemType": "Geometry robustness",
+        "outputType": "Illumination-robust 3D point maps and camera poses"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.10200"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.10200"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.10200"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.10200"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.10200"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.10200"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.10200"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.10200"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.10200"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.10200"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.10200"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.10200"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.10200"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.10200"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.10200"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.10200"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.10200"
+        },
+        {
+          "label": "Project",
+          "url": "https://kochanha.github.io/light-geometry/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "parallax-blindness-3r": {
+      "summary": "Detects and repairs parallax-blind failure modes where feed-forward 3D models misinterpret printed textures and planar twins as 3D depth.",
+      "input": "Multi-view RGB images with feed-forward 3D predictions",
+      "output": "Detected parallax-blind failures and repaired depth maps",
+      "outputRepresentation": "Detected parallax-blind failures and repaired depth maps",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "World coordinates",
+      "scale": "Relative",
+      "temporal": "Multi-view set",
+      "evaluation": "See primary paper (arXiv:2612.10095).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "MIT analysis and repair toolkit.",
+      "outputSpace": "world",
+      "evidenceLevel": "tool",
+      "trainingType": "model-based",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "relative"
+        ],
+        "systemType": "Geometry robustness",
+        "outputType": "Detected parallax-blind failures and repaired depth maps"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.10095"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.10095"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.10095"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.10095"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.10095"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.10095"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.10095"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.10095"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.10095"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.10095"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.10095"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.10095"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.10095"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.10095"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.10095"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.10095"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.10095"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/KurbanIntelligenceLab/parallax-blindness"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "crop-camera-change-3r": {
+      "summary": "Audits how image cropping and resizing alter effective intrinsics and silently induce geometry, pose, and scale drift in frozen VGGT and DUSt3R pipelines.",
+      "input": "Cropped/resized multi-view images passed to VGGT/DUSt3R",
+      "output": "Cross-transform drift audit of intrinsics, pose, depth, and point maps",
+      "outputRepresentation": "Cross-transform drift audit of intrinsics, pose, depth, and point maps",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Camera and world coordinates",
+      "scale": "Varies with evaluated model",
+      "temporal": "Multi-view set",
+      "evaluation": "See primary paper (arXiv:2612.09540).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Audit study; no public code verified.",
+      "outputSpace": "camera",
+      "evidenceLevel": "tool",
+      "trainingType": "model-based",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "pinhole",
+          "general"
+        ],
+        "scaleType": [
+          "conditional"
+        ],
+        "systemType": "Geometry evaluation",
+        "outputType": "Cross-transform drift audit of intrinsics, pose, depth, and point maps"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.09540"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.09540"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.09540"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.09540"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.09540"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.09540"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.09540"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.09540"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.09540"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.09540"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.09540"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.09540"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.09540"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.09540"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.09540"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.09540"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.09540"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "pars3r": {
+      "summary": "Performs optimization-free feed-forward reconstruction of hierarchical part-aware semantic 3D point clouds from unposed multi-view images.",
+      "input": "Unposed multi-view RGB images",
+      "output": "Hierarchical part-aware semantic 3D point cloud",
+      "outputRepresentation": "Hierarchical part-aware semantic 3D point cloud",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "World coordinates",
+      "scale": "Relative",
+      "temporal": "Multi-view set",
+      "evaluation": "See primary paper (arXiv:2612.09524).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Project page live; code not verified.",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "relative"
+        ],
+        "systemType": "Semantic 3D",
+        "outputType": "Hierarchical part-aware semantic 3D point cloud"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.09524"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.09524"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.09524"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.09524"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.09524"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.09524"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.09524"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.09524"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.09524"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.09524"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.09524"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.09524"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.09524"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.09524"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.09524"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.09524"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.09524"
+        },
+        {
+          "label": "Project",
+          "url": "https://uan021112.github.io/ParS3R/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "sdfer": {
+      "summary": "Predicts continuous signed distance fields and meshes feed-forward via triplane features from RGB input.",
+      "input": "RGB image input",
+      "output": "Continuous SDF field and extracted 3D mesh",
+      "outputRepresentation": "Continuous SDF field and extracted 3D mesh",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Object-canonical coordinates",
+      "scale": "Normalized / relative",
+      "temporal": "Single frame",
+      "evaluation": "See primary paper (arXiv:2612.07916).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Accepted to WACV 2027 LVR Workshop; no public code verified.",
+      "outputSpace": "model",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "monocular",
+          "multiview"
+        ],
+        "inputSetup": [
+          "monocular"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "relative"
+        ],
+        "systemType": "Feed-forward geometry",
+        "outputType": "Continuous SDF field and extracted 3D mesh"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.07916"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.07916"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.07916"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.07916"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.07916"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.07916"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.07916"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.07916"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.07916"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.07916"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.07916"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.07916"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.07916"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.07916"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.07916"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.07916"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.07916"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "gsteer": {
+      "summary": "Steers feed-forward 3D Gaussian Splatting recurrently with ray-space gradient disagreement feedback to sharpen geometry and novel views.",
+      "input": "Calibrated sparse multi-view RGB images",
+      "output": "Refined 3D Gaussian geometry and depth renders",
+      "outputRepresentation": "Refined 3D Gaussian geometry and depth renders",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "World coordinates",
+      "scale": "Calibrated from input poses",
+      "temporal": "Multi-view set",
+      "evaluation": "See primary paper (arXiv:2612.07225).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Linked project page returned HTTP 404 during verification; omitted.",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "systemType": "Feed-forward 3DGS",
+        "outputType": "Refined 3D Gaussian geometry and depth renders"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.07225"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.07225"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.07225"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.07225"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.07225"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.07225"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.07225"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.07225"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.07225"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.07225"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.07225"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.07225"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.07225"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.07225"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.07225"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.07225"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.07225"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "realrecon": {
+      "summary": "Trains feed-forward 3D occupancy, shape, and RGB/PBR texture models directly on real-world scans using laser-scan pseudo ground truth.",
+      "input": "Real-world RGB images",
+      "output": "3D occupancy, shape, and textured geometry",
+      "outputRepresentation": "3D occupancy, shape, and textured geometry",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "World coordinates",
+      "scale": "Metric / scan-aligned",
+      "temporal": "Multi-view set",
+      "evaluation": "See primary paper (arXiv:2612.06201).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Project page live; code not verified.",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "metric-predicted"
+        ],
+        "systemType": "Feed-forward geometry",
+        "outputType": "3D occupancy, shape, and textured geometry"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.06201"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.06201"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.06201"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.06201"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.06201"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.06201"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.06201"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.06201"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.06201"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.06201"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.06201"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.06201"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.06201"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.06201"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.06201"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.06201"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.06201"
+        },
+        {
+          "label": "Project",
+          "url": "https://nicolasvonluetzow.github.io/RealRecon/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "gamma-4dgs": {
+      "summary": "Feed-forward 4D Gaussian reconstruction model recovering dynamic novel views, depth, normals, and motion from monocular videos.",
+      "input": "Monocular RGB video of dynamic scenes",
+      "output": "Feed-forward 4DGS, depth, normals, and motion fields",
+      "outputRepresentation": "Feed-forward 4DGS, depth, normals, and motion fields",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "World coordinates",
+      "scale": "Relative",
+      "temporal": "Video sequence",
+      "evaluation": "See primary paper (arXiv:2612.04905).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Project page live; code not verified.",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "multiview"
+        ],
+        "inputSetup": [
+          "video"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "relative"
+        ],
+        "systemType": "4D geometry",
+        "outputType": "Feed-forward 4DGS, depth, normals, and motion fields"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.04905"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.04905"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.04905"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.04905"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.04905"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.04905"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.04905"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.04905"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.04905"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.04905"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.04905"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.04905"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.04905"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.04905"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.04905"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.04905"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.04905"
+        },
+        {
+          "label": "Project",
+          "url": "https://weiqi-zhang.github.io/GAMMA"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "4sight-4d": {
+      "summary": "Performs feed-forward 4D dynamic reconstruction and depth estimation directly under severe low-light and dark conditions.",
+      "input": "Low-light / dark dynamic RGB video",
+      "output": "Dynamic 4D point maps and depth maps",
+      "outputRepresentation": "Dynamic 4D point maps and depth maps",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "World coordinates",
+      "scale": "Relative",
+      "temporal": "Video sequence",
+      "evaluation": "See primary paper (arXiv:2612.04715).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "No public code verified.",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "multiview"
+        ],
+        "inputSetup": [
+          "video"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "relative"
+        ],
+        "systemType": "4D geometry",
+        "outputType": "Dynamic 4D point maps and depth maps"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.04715"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.04715"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.04715"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.04715"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.04715"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.04715"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.04715"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.04715"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.04715"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.04715"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.04715"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.04715"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.04715"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.04715"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.04715"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.04715"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.04715"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "adavggt": {
+      "summary": "Adapts VGGT chunk-by-chunk at test time with self-supervised LoRA updates and multi-view photometric consistency to reduce long-horizon ATE drift.",
+      "input": "Monocular RGB video sequence",
+      "output": "Adapted 3D point maps, depth, and camera trajectories",
+      "outputRepresentation": "Adapted 3D point maps, depth, and camera trajectories",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "World coordinates",
+      "scale": "Relative / aligned across chunks",
+      "temporal": "Streaming chunk-by-chunk",
+      "evaluation": "See primary paper (arXiv:2612.03732).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "GitHub repo has no explicit LICENSE file.",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "self-supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "multiview"
+        ],
+        "inputSetup": [
+          "video"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "relative"
+        ],
+        "systemType": "Streaming geometry",
+        "outputType": "Adapted 3D point maps, depth, and camera trajectories"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.03732"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.03732"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.03732"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.03732"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.03732"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.03732"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.03732"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.03732"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.03732"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.03732"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.03732"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.03732"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.03732"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.03732"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.03732"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.03732"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.03732"
+        },
+        {
+          "label": "Project",
+          "url": "https://shaoyaoqw.github.io/AdaVGGT/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/shaoyaoqw/AdaVGGT"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "scaffold3d": {
+      "summary": "Conditions feed-forward pointmap prediction on sparse SfM scaffolding (RoMaV2 + BA/DLT) to achieve substantially higher pose and 3D reconstruction accuracy.",
+      "input": "Multi-view RGB images plus sparse SfM scaffold",
+      "output": "Dense 3D point maps and refined poses",
+      "outputRepresentation": "Dense 3D point maps and refined poses",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "World coordinates",
+      "scale": "Calibrated up to SfM scale",
+      "temporal": "Multi-view set",
+      "evaluation": "See primary paper (arXiv:2611.41905).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Project page live; code not verified.",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "systemType": "Feed-forward geometry",
+        "outputType": "Dense 3D point maps and refined poses"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2611.41905"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2611.41905"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2611.41905"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2611.41905"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2611.41905"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2611.41905"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2611.41905"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2611.41905"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2611.41905"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2611.41905"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2611.41905"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2611.41905"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2611.41905"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2611.41905"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2611.41905"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2611.41905"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.41905"
+        },
+        {
+          "label": "Project",
+          "url": "https://ethz-vlg.github.io/scaffold3d"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "vggt-mu": {
+      "summary": "Distills DINOv3-backed lightweight frame/global attention into a fast relative pose, focal length, and metric scale predictor.",
+      "input": "Multi-view RGB images",
+      "output": "Pairwise relative poses, focal lengths, and metric scale",
+      "outputRepresentation": "Pairwise relative poses, focal lengths, and metric scale",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "World coordinates",
+      "scale": "Learned metric scale head",
+      "temporal": "Multi-view set",
+      "evaluation": "See primary paper (arXiv:2611.36151).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Focuses on pose/focal/scale regression rather than dense depth.",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "metric-predicted"
+        ],
+        "systemType": "Relative pose & scale",
+        "outputType": "Pairwise relative poses, focal lengths, and metric scale"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2611.36151"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2611.36151"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2611.36151"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2611.36151"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2611.36151"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2611.36151"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2611.36151"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2611.36151"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2611.36151"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2611.36151"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2611.36151"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2611.36151"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2611.36151"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2611.36151"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2611.36151"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2611.36151"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.36151"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/davnords/vggt-mu"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "panovit": {
+      "summary": "Applies uniform spherical geometry directly inside Vision Transformer patching and attention for distortion-free, efficient 360° panoramic understanding.",
+      "input": "360° panoramic RGB image",
+      "output": "Spherical geometry-aware panoramic features and predictions",
+      "outputRepresentation": "Spherical geometry-aware panoramic features and predictions",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Spherical coordinates",
+      "scale": "Unknown / task-dependent",
+      "temporal": "Single frame",
+      "evaluation": "See primary paper (arXiv:2612.27824).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "No public code verified.",
+      "outputSpace": "representation",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "panoramic"
+        ],
+        "inputSetup": [
+          "monocular"
+        ],
+        "cameraGeometry": [
+          "spherical",
+          "erp"
+        ],
+        "scaleType": [
+          "unknown"
+        ],
+        "systemType": "Panoramic encoder",
+        "outputType": "Spherical geometry-aware panoramic features and predictions"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.27824"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.27824"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.27824"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.27824"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.27824"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.27824"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.27824"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.27824"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.27824"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.27824"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.27824"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.27824"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.27824"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.27824"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.27824"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.27824"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.27824"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "sphereshift-jepa": {
+      "summary": "Introduces difficulty-guided spherical mask shifting for seam-free JEPA self-supervised representation learning on 360° equirectangular images.",
+      "input": "360° equirectangular RGB images",
+      "output": "Seam-free spherical visual representations",
+      "outputRepresentation": "Seam-free spherical visual representations",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Spherical coordinates",
+      "scale": "Unknown / representation space",
+      "temporal": "Single frame",
+      "evaluation": "See primary paper (arXiv:2612.24306).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "GitHub repo has no explicit LICENSE file.",
+      "outputSpace": "representation",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "self-supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "panoramic"
+        ],
+        "inputSetup": [
+          "monocular"
+        ],
+        "cameraGeometry": [
+          "spherical",
+          "erp"
+        ],
+        "scaleType": [
+          "unknown"
+        ],
+        "systemType": "Panoramic encoder",
+        "outputType": "Seam-free spherical visual representations"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.24306"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.24306"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.24306"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.24306"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.24306"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.24306"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.24306"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.24306"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.24306"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.24306"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.24306"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.24306"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.24306"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.24306"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.24306"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.24306"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.24306"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/monolith-Epee/SphereShift-JEPA"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "360-jepa": {
+      "summary": "Trains a unified 360° latent-prediction foundation model evaluated across panoramic depth estimation, surface normals, semantic segmentation, and layout.",
+      "input": "360° equirectangular RGB image",
+      "output": "Panoramic representations, depth, normals, and semantics",
+      "outputRepresentation": "Panoramic representations, depth, normals, and semantics",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Spherical / camera coordinates",
+      "scale": "Task-dependent",
+      "temporal": "Single frame",
+      "evaluation": "See primary paper (arXiv:2612.22573).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Project page live; code not verified.",
+      "outputSpace": "representation",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "self-supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "panoramic"
+        ],
+        "inputSetup": [
+          "monocular"
+        ],
+        "cameraGeometry": [
+          "erp",
+          "spherical"
+        ],
+        "scaleType": [
+          "conditional"
+        ],
+        "systemType": "Panoramic foundation",
+        "outputType": "Panoramic representations, depth, normals, and semantics"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.22573"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.22573"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.22573"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.22573"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.22573"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.22573"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.22573"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.22573"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.22573"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.22573"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.22573"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.22573"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.22573"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.22573"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.22573"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.22573"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.22573"
+        },
+        {
+          "label": "Project",
+          "url": "https://deepcybo-physai.github.io/360-JEPA"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "os-omni": {
+      "summary": "Selects optimal geometric features for unsupervised omnidirectional and multi-fisheye stereo matching to improve occlusion and panoramic depth accuracy.",
+      "input": "Multi-view calibrated fisheye camera rig",
+      "output": "360° omnidirectional stereo depth / disparity maps",
+      "outputRepresentation": "360° omnidirectional stereo depth / disparity maps",
+      "inputSignals": [
+        "Vision",
+        "Stereo"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Spherical rig coordinates",
+      "scale": "Metric from calibrated multi-fisheye rig",
+      "temporal": "Per frame",
+      "evaluation": "See primary paper (arXiv:2612.21741).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "No public code verified.",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "self-supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "stereo",
+          "fisheye",
+          "panoramic"
+        ],
+        "inputSetup": [
+          "stereo",
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "fisheye",
+          "spherical"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "systemType": "Omnidirectional stereo",
+        "outputType": "360° omnidirectional stereo depth / disparity maps"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.21741"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.21741"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.21741"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.21741"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.21741"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.21741"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.21741"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.21741"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.21741"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.21741"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.21741"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.21741"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.21741"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.21741"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.21741"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.21741"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.21741"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "panoovm": {
+      "summary": "Builds open-vocabulary object-centric 3D semantic maps from sparse 360° RGB-D observations using rotation-based seam recovery.",
+      "input": "Sparse 360° equirectangular RGB-D observations",
+      "output": "Open-vocabulary object-centric 3D semantic map",
+      "outputRepresentation": "Open-vocabulary object-centric 3D semantic map",
+      "inputSignals": [
+        "Vision",
+        "Depth"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "World coordinates",
+      "scale": "Metric from RGB-D depth",
+      "temporal": "Sparse multi-view",
+      "evaluation": "See primary paper (arXiv:2612.21651).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "No public code verified.",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "panoramic",
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "erp"
+        ],
+        "scaleType": [
+          "calibrated"
+        ],
+        "systemType": "Panoramic 3D mapping",
+        "outputType": "Open-vocabulary object-centric 3D semantic map"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.21651"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.21651"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.21651"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.21651"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.21651"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.21651"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.21651"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.21651"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.21651"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.21651"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.21651"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.21651"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.21651"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.21651"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.21651"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.21651"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.21651"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "minding-in-360": {
+      "summary": "Bridges 360° equirectangular perception with 3D spatial-semantic latent prediction for omni-scene understanding and question answering.",
+      "input": "360° equirectangular RGB image and language prompt",
+      "output": "3D-aware spatial/semantic latent reasoning and answers",
+      "outputRepresentation": "3D-aware spatial/semantic latent reasoning and answers",
+      "inputSignals": [
+        "Vision",
+        "Text"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Spherical / scene coordinates",
+      "scale": "Unknown",
+      "temporal": "Single frame",
+      "evaluation": "See primary paper (arXiv:2612.06828).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "No public code verified.",
+      "outputSpace": "representation",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "panoramic"
+        ],
+        "inputSetup": [
+          "monocular"
+        ],
+        "cameraGeometry": [
+          "erp",
+          "spherical"
+        ],
+        "scaleType": [
+          "unknown"
+        ],
+        "systemType": "Panoramic perception",
+        "outputType": "3D-aware spatial/semantic latent reasoning and answers"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.06828"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.06828"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.06828"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.06828"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.06828"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.06828"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.06828"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.06828"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.06828"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.06828"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.06828"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.06828"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.06828"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.06828"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.06828"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.06828"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.06828"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "wander-vag": {
+      "summary": "Unifies causal video, action, and 3D geometry world modeling for interactive 360° panoramic scene exploration.",
+      "input": "Initial 360° panorama and navigation actions",
+      "output": "Rollout panoramic video and 3D scene geometry",
+      "outputRepresentation": "Rollout panoramic video and 3D scene geometry",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "World coordinates",
+      "scale": "Relative",
+      "temporal": "Causal streaming",
+      "evaluation": "See primary paper (arXiv:2612.03099).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "No public code verified.",
+      "outputSpace": "world",
+      "evidenceLevel": "simulation",
+      "trainingType": "supervised",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "panoramic",
+          "multiview"
+        ],
+        "inputSetup": [
+          "video"
+        ],
+        "cameraGeometry": [
+          "erp",
+          "spherical"
+        ],
+        "scaleType": [
+          "relative"
+        ],
+        "systemType": "Panoramic world model",
+        "outputType": "Rollout panoramic video and 3D scene geometry"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.03099"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.03099"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.03099"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.03099"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.03099"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.03099"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.03099"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.03099"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.03099"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2612.03099"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.03099"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.03099"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.03099"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.03099"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.03099"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.03099"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.03099"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "depth2pose": {
+      "summary": "Evaluates monocular depth estimators indirectly through depth-aware relative camera pose accuracy without needing ground-truth metric depth sensors.",
+      "input": "Image pairs, feature matches, and predicted monocular depth maps",
+      "output": "Relative pose evaluation metrics comparing depth models",
+      "outputRepresentation": "Relative pose evaluation metrics comparing depth models",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "coordinateFrame": "Camera coordinates",
+      "scale": "Scale-normalized pose metrics",
+      "temporal": "Image pairs",
+      "evaluation": "See primary paper (arXiv:2605.19797).",
+      "robotEvidence": "Capture-processing reference; see paper for embodied evaluation.",
+      "limitations": "Project page live; code link not verified on arXiv HTML.",
+      "outputSpace": "camera",
+      "evidenceLevel": "tool",
+      "trainingType": "model-based",
+      "toolTopics": [
+        "depth"
+      ],
+      "perception": {
+        "families": [
+          "monocular",
+          "multiview"
+        ],
+        "inputSetup": [
+          "multiview"
+        ],
+        "cameraGeometry": [
+          "pinhole"
+        ],
+        "scaleType": [
+          "conditional"
+        ],
+        "systemType": "Depth benchmark",
+        "outputType": "Relative pose evaluation metrics comparing depth models"
+      },
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2605.19797"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2605.19797"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2605.19797"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2605.19797"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2605.19797"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2605.19797"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2605.19797"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2605.19797"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2605.19797"
+        ],
+        "temporal": [
+          "https://arxiv.org/abs/2605.19797"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2605.19797"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2605.19797"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2605.19797"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2605.19797"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2605.19797"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2605.19797"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2605.19797"
+        },
+        {
+          "label": "Project",
+          "url": "https://kocurvik.github.io/depth2pose/"
+        }
+      ],
+      "verified": "2026-12-20"
     }
   }
 }

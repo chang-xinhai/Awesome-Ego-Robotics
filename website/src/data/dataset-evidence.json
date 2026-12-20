@@ -20300,6 +20300,47 @@
       "annotationType": "human",
       "dataRole": "reference",
       "scaleType": "frames"
+    },
+    "spectra-stereo-event": {
+      "name": "SPECTRA",
+      "reportedScale": {
+        "scope": "see official SPECTRA dataset portal for sequence counts"
+      },
+      "publicScale": {
+        "scope": "litis-spectra.univ-rouen.fr live"
+      },
+      "access": "Public download",
+      "accessNote": "Official dataset page HTTP 200; inspect site for split and license terms.",
+      "formats": [
+        "Events",
+        "Video",
+        "LiDAR"
+      ],
+      "observations": "Synchronized stereo event streams, stereo RGB frames, and LiDAR.",
+      "labels": "Dense LiDAR-derived ground-truth depth sequences and calibration.",
+      "bodyCoverage": "Scene / camera",
+      "annotationEvidence": "See primary paper (arXiv:2612.26043).",
+      "limitations": "See primary paper for sensor, split, and licensing terms.",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.26043"
+        },
+        {
+          "label": "Data",
+          "url": "https://litis-spectra.univ-rouen.fr/"
+        }
+      ],
+      "verified": "2026-12-20",
+      "recordedSignals": [
+        "Vision",
+        "Stereo",
+        "Events",
+        "LiDAR"
+      ],
+      "annotationType": "measured",
+      "dataRole": "reference",
+      "scaleType": "frames"
     }
   }
 }

@@ -25779,6 +25779,758 @@
         }
       ],
       "verified": "2026-12-20"
+    },
+    "deco-depth": {
+      "status": "open",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.24222"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/LudvigDillen/DeCo"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "glassbench": {
+      "status": "open",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.22514"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/limit-case/glassbench"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "adept-prompt-depth": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.21774"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "parallax-monodepth": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.20247"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "umt-dd": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.16974"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "contextdepth": {
+      "status": "partial",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.15290"
+        },
+        {
+          "label": "Project",
+          "url": "https://zeyu-xiao.github.io/contextdepth/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Zeyu-Xiao/contextdepth"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "rgb-event-streaming-depth": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.14208"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "defocus-lightfield-depth": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.12140"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "repdepth": {
+      "status": "open",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.10082"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/Kai-Yin-UoA/RePDepth"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "geom-token-reduction-depth": {
+      "status": "partial",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.09212"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/DTU-PAS/dynamic-mde"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "d4-differential-defocus": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.02375"
+        },
+        {
+          "label": "Project",
+          "url": "https://nubivlab.github.io/D4/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "translayers": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.01792"
+        },
+        {
+          "label": "Project",
+          "url": "https://little612pea.github.io/TransLayers/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "metric-depth-extrapolation": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.00730"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "selecting-minimizer-depth": {
+      "status": "open",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.39837"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/yuhyun00/selecting-the-minimizer-test-time-depth-completion"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "tabdepth": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.38013"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "vision-error-observatory": {
+      "status": "open",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.34393"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/Md-Zeeshan-Ali/vision-error-observatory"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "focusanchor": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.32970"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "eventssm": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.31720"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "spectra-stereo-event": {
+      "status": "partial",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.26043"
+        },
+        {
+          "label": "Data",
+          "url": "https://litis-spectra.univ-rouen.fr/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "arstereo": {
+      "status": "partial",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.21621"
+        },
+        {
+          "label": "Project",
+          "url": "https://alexxx-yyer.github.io/ARStereo-page/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/alexxx-yyer/ARStereo"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "fald-stereo": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.10300"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "crossdd": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.39264"
+        },
+        {
+          "label": "Project",
+          "url": "http://www.ok.sc.e.titech.ac.jp/res/CrossDD/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "event-sl-projector-calib": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.27412"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "lore-3r": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.26849"
+        },
+        {
+          "label": "Project",
+          "url": "https://embodiedvision.github.io/lore/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "mvspro": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.25898"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "mapsplat": {
+      "status": "open",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.25145"
+        },
+        {
+          "label": "Project",
+          "url": "https://meharkhurana03.github.io/mapsplat"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/meharkhurana03/mapsplat"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "countrng": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.24299"
+        },
+        {
+          "label": "Project",
+          "url": "https://countrng.github.io/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "construct3r": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.23658"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "pivotsplat": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.23577"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "genmap": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.22925"
+        },
+        {
+          "label": "Project",
+          "url": "https://gen-map.github.io/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "geopilot": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.22227"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "vggt-posefree-gs": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.17828"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "lg-mvsnet": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.16250"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "mirr3r": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.16139"
+        },
+        {
+          "label": "Project",
+          "url": "https://sa011.github.io/MirR3R/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "aion-4d": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.15409"
+        },
+        {
+          "label": "Project",
+          "url": "https://aion-4d.github.io"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "pmvsplat": {
+      "status": "partial",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.10824"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/XTU-PR-LAB/PMVSplat"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "light-geometry-3r": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.10200"
+        },
+        {
+          "label": "Project",
+          "url": "https://kochanha.github.io/light-geometry/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "parallax-blindness-3r": {
+      "status": "open",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.10095"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/KurbanIntelligenceLab/parallax-blindness"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "crop-camera-change-3r": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.09540"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "pars3r": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.09524"
+        },
+        {
+          "label": "Project",
+          "url": "https://uan021112.github.io/ParS3R/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "sdfer": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.07916"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "gsteer": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.07225"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "realrecon": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.06201"
+        },
+        {
+          "label": "Project",
+          "url": "https://nicolasvonluetzow.github.io/RealRecon/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "gamma-4dgs": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.04905"
+        },
+        {
+          "label": "Project",
+          "url": "https://weiqi-zhang.github.io/GAMMA"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "4sight-4d": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.04715"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "adavggt": {
+      "status": "partial",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.03732"
+        },
+        {
+          "label": "Project",
+          "url": "https://shaoyaoqw.github.io/AdaVGGT/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/shaoyaoqw/AdaVGGT"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "scaffold3d": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.41905"
+        },
+        {
+          "label": "Project",
+          "url": "https://ethz-vlg.github.io/scaffold3d"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "vggt-mu": {
+      "status": "open",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.36151"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/davnords/vggt-mu"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "panovit": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.27824"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "sphereshift-jepa": {
+      "status": "partial",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.24306"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/monolith-Epee/SphereShift-JEPA"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "360-jepa": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.22573"
+        },
+        {
+          "label": "Project",
+          "url": "https://deepcybo-physai.github.io/360-JEPA"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "os-omni": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.21741"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "panoovm": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.21651"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "minding-in-360": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.06828"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "wander-vag": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.03099"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "depth2pose": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2605.19797"
+        },
+        {
+          "label": "Project",
+          "url": "https://kocurvik.github.io/depth2pose/"
+        }
+      ],
+      "verified": "2026-12-20"
     }
   }
 }
