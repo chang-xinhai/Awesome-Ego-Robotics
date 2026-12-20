@@ -20021,6 +20021,285 @@
           "https://arxiv.org/abs/2504.01732"
         ]
       }
+    },
+    "egohoir": {
+      "name": "EgoHOIR",
+      "reportedScale": {
+        "clips": 522,
+        "datasets": 4
+      },
+      "publicScale": {
+        "scope": "MIT benchmark code repo on GitHub (EgoHOIR/EgoHOIR)"
+      },
+      "access": "Public download",
+      "accessNote": "MIT-licensed benchmark suite on GitHub; base datasets retain upstream terms.",
+      "formats": [
+        "Code",
+        "Annotations",
+        "Video"
+      ],
+      "observations": "Curated egocentric RGB video clips from HOT3D, HOI4D, H2O, and FPHA.",
+      "labels": "3D hand poses, object geometry/placement, and relative hand-object contact/geometry metrics.",
+      "bodyCoverage": "Hands",
+      "annotationEvidence": "See primary paper (arXiv:2612.20864).",
+      "limitations": "See primary paper for sensor, licensing, and split details.",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.20864"
+        },
+        {
+          "label": "Project",
+          "url": "https://egohoir.github.io/"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/EgoHOIR/EgoHOIR"
+        }
+      ],
+      "verified": "2026-12-20",
+      "recordedSignals": [
+        "Vision"
+      ],
+      "annotationType": "mixed",
+      "dataRole": "egocentric",
+      "scaleType": "clips"
+    },
+    "egoreach": {
+      "name": "EgoREACH",
+      "reportedScale": {
+        "hours": 433,
+        "episodes": 49967,
+        "scenes": 198
+      },
+      "publicScale": {
+        "scope": "project page announcement"
+      },
+      "access": "Access pending",
+      "accessNote": "Project page live; public dataset hosting link pending.",
+      "formats": [
+        "Video",
+        "IMU",
+        "Annotations"
+      ],
+      "observations": "Head-mounted stereo RGB and IMU recordings across 18 workplace task categories.",
+      "labels": "Metric 3D hand meshes, 6-DoF head poses, and atomic action-language annotations.",
+      "bodyCoverage": "Hands",
+      "annotationEvidence": "See primary paper (arXiv:2612.17667).",
+      "limitations": "See primary paper for sensor, licensing, and split details.",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.17667"
+        },
+        {
+          "label": "Project",
+          "url": "https://irvlutd.github.io/EgoREACH/"
+        }
+      ],
+      "verified": "2026-12-20",
+      "recordedSignals": [
+        "Vision",
+        "Stereo",
+        "IMU"
+      ],
+      "annotationType": "estimated",
+      "dataRole": "egocentric",
+      "scaleType": "hours"
+    },
+    "form-hoi": {
+      "name": "FORM-HOI",
+      "reportedScale": {
+        "scope": "large-scale 4D HOI corpus; check paper for exact count"
+      },
+      "publicScale": {
+        "scope": "project page announcement"
+      },
+      "access": "Access pending",
+      "accessNote": "Project page live; dataset download terms/links pending.",
+      "formats": [
+        "Video",
+        "3D Meshes",
+        "Annotations"
+      ],
+      "observations": "Synchronized multi-view markerless RGB captures of human-object interactions.",
+      "labels": "4D full-body poses, articulated hand poses, and tracked 3D object meshes/poses.",
+      "bodyCoverage": "Hands",
+      "annotationEvidence": "See primary paper (arXiv:2612.15683).",
+      "limitations": "See primary paper for sensor, licensing, and split details.",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.15683"
+        },
+        {
+          "label": "Project",
+          "url": "https://nvidia-isaac.github.io/FORM-HOI/"
+        }
+      ],
+      "verified": "2026-12-20",
+      "recordedSignals": [
+        "Vision"
+      ],
+      "annotationType": "estimated",
+      "dataRole": "reference",
+      "scaleType": "hours"
+    },
+    "dualingo": {
+      "name": "DUALingo",
+      "reportedScale": {
+        "scope": "see project page for exact object/instruction counts"
+      },
+      "publicScale": {
+        "scope": "project page announcement"
+      },
+      "access": "Access pending",
+      "accessNote": "Project page live; download link not yet verified.",
+      "formats": [
+        "3D Meshes",
+        "Annotations"
+      ],
+      "observations": "3D object assets paired with natural-language bimanual manipulation instructions.",
+      "labels": "Dual-hand 3D contact/affordance grounding regions.",
+      "bodyCoverage": "Hands",
+      "annotationEvidence": "See primary paper (arXiv:2611.31919).",
+      "limitations": "See primary paper for sensor, licensing, and split details.",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.31919"
+        },
+        {
+          "label": "Project",
+          "url": "https://nycu-pair-labs.github.io/DUALingo/"
+        }
+      ],
+      "verified": "2026-12-20",
+      "recordedSignals": [
+        "Point cloud",
+        "Text"
+      ],
+      "annotationType": "human",
+      "dataRole": "reference",
+      "scaleType": "objects"
+    },
+    "romo-hands": {
+      "name": "RoMo Hands",
+      "reportedScale": {
+        "hours": 884,
+        "clips": 541000
+      },
+      "publicScale": {
+        "scope": "Hugging Face repo RoMoDataset/RoMo-Hands live"
+      },
+      "access": "Public download",
+      "accessNote": "Hosted on Hugging Face (RoMoDataset/RoMo-Hands, HTTP 200); check card license terms.",
+      "formats": [
+        "Motion sequences",
+        "Annotations"
+      ],
+      "observations": "3D bimanual kinematic hand motion sequences paired with text captions.",
+      "labels": "393-D bimanual hand representation, 54 categories, 2,090 sub-categories, and text captions.",
+      "bodyCoverage": "Hands",
+      "annotationEvidence": "See primary paper (arXiv:2611.31766).",
+      "limitations": "See primary paper for sensor, licensing, and split details.",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.31766"
+        },
+        {
+          "label": "Project",
+          "url": "https://romodataset.github.io/romo-hands/"
+        },
+        {
+          "label": "Data (HF)",
+          "url": "https://huggingface.co/datasets/RoMoDataset/RoMo-Hands"
+        }
+      ],
+      "verified": "2026-12-20",
+      "recordedSignals": [
+        "State",
+        "Text"
+      ],
+      "annotationType": "mixed",
+      "dataRole": "reference",
+      "scaleType": "hours"
+    },
+    "handivid": {
+      "name": "HandiVid",
+      "reportedScale": {
+        "scope": "see paper and HF dataset card for split totals"
+      },
+      "publicScale": {
+        "scope": "v1/h3 index.parquet available on Hugging Face"
+      },
+      "access": "Public download",
+      "accessNote": "H3-encoded v1 split live on Hugging Face (shaohao011/handivid); Wan 2.2-5B split planned.",
+      "formats": [
+        "Parquet",
+        "Latents",
+        "Annotations"
+      ],
+      "observations": "RGB interaction video clips with camera poses and captions.",
+      "labels": "MANO hand motion latents, camera poses, first-frame anchors, and captions.",
+      "bodyCoverage": "Hands",
+      "annotationEvidence": "See primary paper (arXiv:2611.29693).",
+      "limitations": "See primary paper for sensor, licensing, and split details.",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.29693"
+        },
+        {
+          "label": "Data (HF, H3 v1)",
+          "url": "https://huggingface.co/datasets/shaohao011/handivid"
+        }
+      ],
+      "verified": "2026-12-20",
+      "recordedSignals": [
+        "Vision"
+      ],
+      "annotationType": "estimated",
+      "dataRole": "egocentric",
+      "scaleType": "clips"
+    },
+    "vera-hand": {
+      "name": "VERA-Hand",
+      "reportedScale": {
+        "scope": "see project page for exact frame/clip counts"
+      },
+      "publicScale": {
+        "scope": "project page announcement"
+      },
+      "access": "Access pending",
+      "accessNote": "Project page live; accepted at WACV 2027.",
+      "formats": [
+        "Video",
+        "Annotations"
+      ],
+      "observations": "Third-person dynamic gesture RGB video frames.",
+      "labels": "Human-verified 2D hand bounding boxes, keypoints, and left/right identity annotations.",
+      "bodyCoverage": "Hands",
+      "annotationEvidence": "See primary paper (arXiv:2610.32517).",
+      "limitations": "See primary paper for sensor, licensing, and split details.",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2610.32517"
+        },
+        {
+          "label": "Project",
+          "url": "https://gibranbenitez.github.io/VERA_Hand/"
+        }
+      ],
+      "verified": "2026-12-20",
+      "recordedSignals": [
+        "Vision"
+      ],
+      "annotationType": "human",
+      "dataRole": "reference",
+      "scaleType": "frames"
     }
   }
 }

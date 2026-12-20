@@ -25112,6 +25112,673 @@
         }
       ],
       "dataStatus": "SCIA 2025 benchmark dataset evaluated in subsequent full-FoV fisheye reconstruction works such as GOFish."
+    },
+    "methor": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.28413"
+        },
+        {
+          "label": "Project",
+          "url": "https://yeezie6.github.io/methor/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "handloop": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.27022"
+        },
+        {
+          "label": "Project",
+          "url": "https://junzhouchen.com/HandLoop/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "anneal": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.24835"
+        },
+        {
+          "label": "Project",
+          "url": "https://anneal.dex-gem.com"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "egowrist": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.22525"
+        },
+        {
+          "label": "Project",
+          "url": "https://narusuzuki.github.io/projects/egowrist/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "mirohand": {
+      "status": "partial",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.18207"
+        },
+        {
+          "label": "Project",
+          "url": "https://mirod.ai/en/blog/mirohand-1-0"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/miro-dynamics/mirohand"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "ordihand-gs": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.33465"
+        },
+        {
+          "label": "Project",
+          "url": "https://mmxmichelle.github.io/OrdiHand-GS/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "inshape": {
+      "status": "partial",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.29163"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/tomhao555/InsHaPE"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "handanthro": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.37855"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "cs-vit-hand": {
+      "status": "partial",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.24424"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Mine268/CS-ViT"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "kad-net": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.12559"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "signdino": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.06296"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "biomech-finger-tracking": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2605.09258"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "handdreamer": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2604.04425"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "gesture-aware-hand-pose": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2603.17396"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "wildghand": {
+      "status": "partial",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2602.20556"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/XuanHuang0/WildGHand"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "unihands": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2411.11845"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "ms-mano": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2404.10227"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "harmo": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.17691"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "handsinmotion": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.16585"
+        },
+        {
+          "label": "Project",
+          "url": "https://o-ikne.github.io/HandsInMotion/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "grasphoi": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2608.28386"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "dancehmr": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2605.18102"
+        },
+        {
+          "label": "Project",
+          "url": "https://shenwenhao01.github.io/dancehmr/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "q-hop": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.21414"
+        },
+        {
+          "label": "Project",
+          "url": "https://sid2697.github.io/q-hop"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "stereohoi": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.21135"
+        },
+        {
+          "label": "Project",
+          "url": "https://eacsai.github.io/StereoHOI-page/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "prime-hoi": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.20164"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "egoreal2sim": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.18100"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "egostage": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.15791"
+        },
+        {
+          "label": "Project",
+          "url": "https://egostage.github.io/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "dexndf": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.06306"
+        },
+        {
+          "label": "Project",
+          "url": "https://circle-group.github.io/research/DexNDF/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "interweave": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.05040"
+        },
+        {
+          "label": "Project",
+          "url": "https://gaoyukang33.github.io/InterWeave.web/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "library-of-hands": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.12678"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "dynamichoi": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.36454"
+        },
+        {
+          "label": "Project",
+          "url": "https://wenliangguo.github.io/HOI-Reconstruction-Page/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "texthoi-3d": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2606.11805"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "real2sim-hoi": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2605.14462"
+        },
+        {
+          "label": "Project",
+          "url": "https://knoxzhao.github.io/real2sim_in_HOI/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "physhandi": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2605.09538"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "genhoi-eccv26": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2603.19013"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "megohand": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2505.16602"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "superdexgen": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.22349"
+        },
+        {
+          "label": "Project",
+          "url": "https://superdexgen-project.pages.dev/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "dexcore": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.14623"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "wholedex": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.13359"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "omnihoi": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2610.10855"
+        },
+        {
+          "label": "Project",
+          "url": "https://hydrofoooil.github.io/OmniHOI/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "mrb-hand": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2512.07359"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "egohoir": {
+      "status": "open",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.20864"
+        },
+        {
+          "label": "Project",
+          "url": "https://egohoir.github.io/"
+        },
+        {
+          "label": "Code (MIT)",
+          "url": "https://github.com/EgoHOIR/EgoHOIR"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "egoreach": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.17667"
+        },
+        {
+          "label": "Project",
+          "url": "https://irvlutd.github.io/EgoREACH/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "form-hoi": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.15683"
+        },
+        {
+          "label": "Project",
+          "url": "https://nvidia-isaac.github.io/FORM-HOI/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "dualingo": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.31919"
+        },
+        {
+          "label": "Project",
+          "url": "https://nycu-pair-labs.github.io/DUALingo/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "romo-hands": {
+      "status": "partial",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.31766"
+        },
+        {
+          "label": "Project",
+          "url": "https://romodataset.github.io/romo-hands/"
+        },
+        {
+          "label": "Data (HF)",
+          "url": "https://huggingface.co/datasets/RoMoDataset/RoMo-Hands"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "handivid": {
+      "status": "partial",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.29693"
+        },
+        {
+          "label": "Data (HF, H3 v1)",
+          "url": "https://huggingface.co/datasets/shaohao011/handivid"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "vera-hand": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2610.32517"
+        },
+        {
+          "label": "Project",
+          "url": "https://gibranbenitez.github.io/VERA_Hand/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "dex-hands-fm-survey": {
+      "status": "unknown",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.06724"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "hoi-foundation-survey": {
+      "status": "partial",
+      "commercial": false,
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2607.28394"
+        },
+        {
+          "label": "Project",
+          "url": "https://zgca-hmi-lab.github.io/HOISurvey/"
+        },
+        {
+          "label": "Code (reading list)",
+          "url": "https://github.com/SeanChenxy/Hand3DResearch/tree/hoi-survey"
+        }
+      ],
+      "verified": "2026-12-20"
     }
   }
 }

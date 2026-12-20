@@ -112537,6 +112537,3172 @@
       "toolTopics": [
         "others"
       ]
+    },
+    "methor": {
+      "summary": "Reconstructs metric 3D hand motion from egocentric video under severe truncation and partial visibility via TwinBox crop-pairing and CaliFlow trajectory refinement.",
+      "input": "Monocular egocentric RGB video",
+      "output": "Metric 3D hand pose and motion trajectories",
+      "outputRepresentation": "Metric 3D hand pose and motion trajectories",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L1",
+      "evaluation": "Evaluated on egocentric hand reconstruction benchmarks with heavy truncation and factory footage.",
+      "robotEvidence": "Evaluated on egocentric hand reconstruction benchmarks with heavy truncation and factory footage.",
+      "limitations": "Code and weights not yet publicly released.",
+      "coordinateFrame": "Camera and world coordinates",
+      "scale": "Metric",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.28413"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.28413"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.28413"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.28413"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.28413"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.28413"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.28413"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.28413"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.28413"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.28413"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.28413"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.28413"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.28413"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.28413"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.28413"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.28413"
+        },
+        {
+          "label": "Project",
+          "url": "https://yeezie6.github.io/methor/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "handloop": {
+      "summary": "Couples visual hand estimation with a learned trajectory world model in a closed vision-in-the-loop cycle to resolve occlusion and wrist-depth drift.",
+      "input": "Monocular RGB video",
+      "output": "Refined 3D hand motion trajectories",
+      "outputRepresentation": "Refined 3D hand motion trajectories",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L1",
+      "evaluation": "Benchmarked on occluded 3D hand motion reconstruction sequences.",
+      "robotEvidence": "Benchmarked on occluded 3D hand motion reconstruction sequences.",
+      "limitations": "Code release not verified.",
+      "coordinateFrame": "Camera and world coordinates",
+      "scale": "Metric / sequence-aligned",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.27022"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.27022"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.27022"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.27022"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.27022"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.27022"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.27022"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.27022"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.27022"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.27022"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.27022"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.27022"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.27022"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.27022"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.27022"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.27022"
+        },
+        {
+          "label": "Project",
+          "url": "https://junzhouchen.com/HandLoop/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "anneal": {
+      "summary": "Adapts a frozen Cosmos 3 Mixture-of-Transformers world model to jointly predict bimanual 3D hand poses, metric head-camera trajectories, and timed action language in one pass.",
+      "input": "Monocular egocentric RGB video",
+      "output": "Bimanual 3D hand poses, metric camera trajectory, and timed action language",
+      "outputRepresentation": "Bimanual 3D hand poses, metric camera trajectory, and timed action language",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L1",
+      "evaluation": "Evaluated on ARCTIC and egocentric hand-camera benchmarks.",
+      "robotEvidence": "Evaluated on ARCTIC and egocentric hand-camera benchmarks.",
+      "limitations": "Technical report; public code/weights not yet released.",
+      "coordinateFrame": "World coordinates",
+      "scale": "Metric",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.24835"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.24835"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.24835"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.24835"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.24835"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.24835"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.24835"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.24835"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.24835"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.24835"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.24835"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.24835"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.24835"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.24835"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.24835"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.24835"
+        },
+        {
+          "label": "Project",
+          "url": "https://anneal.dex-gem.com"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "egowrist": {
+      "summary": "Combines head-mounted and bilateral wrist camera videos with a multi-view hand transformer and 3D geometry model to recover world-space hand poses and per-vertex contact.",
+      "input": "Head-mounted and wrist-mounted egocentric RGB videos",
+      "output": "World-space bimanual hand poses, camera poses, and per-vertex contact",
+      "outputRepresentation": "World-space bimanual hand poses, camera poses, and per-vertex contact",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L1",
+      "evaluation": "Evaluated on multi-view head-and-wrist manipulation captures.",
+      "robotEvidence": "Evaluated on multi-view head-and-wrist manipulation captures.",
+      "limitations": "Requires synchronized or paired head and wrist views; code not yet released.",
+      "coordinateFrame": "World coordinates",
+      "scale": "Metric",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.22525"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.22525"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.22525"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.22525"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.22525"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.22525"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.22525"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.22525"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.22525"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.22525"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.22525"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.22525"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.22525"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.22525"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.22525"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.22525"
+        },
+        {
+          "label": "Project",
+          "url": "https://narusuzuki.github.io/projects/egowrist/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "mirohand": {
+      "summary": "Unifies monocular RGB, optional depth, and external SLAM/camera poses in one multimodal model for metric world-space MANO hand reconstruction.",
+      "input": "Egocentric RGB video with optional depth and camera poses",
+      "output": "World-space MANO hand poses and 21 keypoints",
+      "outputRepresentation": "World-space MANO hand poses and 21 keypoints",
+      "inputSignals": [
+        "Vision",
+        "Depth"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L1",
+      "evaluation": "Evaluated across egocentric hand benchmarks with and without auxiliary depth/SLAM.",
+      "robotEvidence": "Evaluated across egocentric hand benchmarks with and without auxiliary depth/SLAM.",
+      "limitations": "Repository license is custom/NOASSERTION; verify terms before commercial use.",
+      "coordinateFrame": "World coordinates",
+      "scale": "Metric",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.18207"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.18207"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.18207"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.18207"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.18207"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.18207"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.18207"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.18207"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.18207"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.18207"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.18207"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.18207"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.18207"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.18207"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.18207"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.18207"
+        },
+        {
+          "label": "Project",
+          "url": "https://mirod.ai/en/blog/mirohand-1-0"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/miro-dynamics/mirohand"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "ordihand-gs": {
+      "summary": "Uses ordinal depth-order tracking and hand-specific Gaussian refinement to eliminate crossing-hand errors in animatable 3DGS digital signer avatars from monocular video.",
+      "input": "Monocular RGB video",
+      "output": "Hand-refined 3D Gaussian avatar and ordinal-consistent hand tracking",
+      "outputRepresentation": "Hand-refined 3D Gaussian avatar and ordinal-consistent hand tracking",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L1",
+      "evaluation": "Evaluated on expressive hand-interaction and sign-language avatar benchmarks.",
+      "robotEvidence": "Evaluated on expressive hand-interaction and sign-language avatar benchmarks.",
+      "limitations": "Code release not verified.",
+      "coordinateFrame": "Camera coordinates",
+      "scale": "Relative / person-normalized",
+      "outputSpace": "model",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2611.33465"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2611.33465"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2611.33465"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2611.33465"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2611.33465"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2611.33465"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2611.33465"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2611.33465"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2611.33465"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2611.33465"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2611.33465"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2611.33465"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2611.33465"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2611.33465"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2611.33465"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.33465"
+        },
+        {
+          "label": "Project",
+          "url": "https://mmxmichelle.github.io/OrdiHand-GS/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "inshape": {
+      "summary": "Estimates 3D hand poses reliably under structural incompleteness (missing fingers or severe partial visibility) using topology-aware distillation and progressive kinematic reasoning.",
+      "input": "Monocular RGB/depth hand crops",
+      "output": "3D hand keypoints and kinematic pose",
+      "outputRepresentation": "3D hand keypoints and kinematic pose",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L1",
+      "evaluation": "Evaluated on standard and structurally incomplete NYU/hand benchmarks.",
+      "robotEvidence": "Evaluated on standard and structurally incomplete NYU/hand benchmarks.",
+      "limitations": "GitHub repo contains evaluation code without an OSI license file.",
+      "coordinateFrame": "Camera-relative coordinates",
+      "scale": "Relative / normalized",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2611.29163"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2611.29163"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2611.29163"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2611.29163"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2611.29163"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2611.29163"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2611.29163"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2611.29163"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2611.29163"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2611.29163"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2611.29163"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2611.29163"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2611.29163"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2611.29163"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2611.29163"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.29163"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/tomhao555/InsHaPE"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "handanthro": {
+      "summary": "Estimates 44 metric projected hand dimensions for glove and ergonomics sizing from a single palm-up smartphone photograph calibrated by US letter paper.",
+      "input": "Single smartphone RGB image with US letter paper reference",
+      "output": "44 metric projected hand anthropometric dimensions",
+      "outputRepresentation": "44 metric projected hand anthropometric dimensions",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L1",
+      "evaluation": "Evaluated against manual anthropometric measurements.",
+      "robotEvidence": "Evaluated against manual anthropometric measurements.",
+      "limitations": "Requires flat palm-up capture on US letter paper; no public code verified.",
+      "coordinateFrame": "Plane-calibrated metric coordinates",
+      "scale": "Metric via paper reference",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2609.37855"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2609.37855"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2609.37855"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2609.37855"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2609.37855"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2609.37855"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2609.37855"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2609.37855"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2609.37855"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2609.37855"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2609.37855"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2609.37855"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2609.37855"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2609.37855"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2609.37855"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.37855"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "cs-vit-hand": {
+      "summary": "Directly estimates absolute camera-space 3D hand pose with a Vision Transformer designed to disambiguate wrist depth and local perspective projection.",
+      "input": "Single monocular RGB image",
+      "output": "Camera-space 3D hand pose",
+      "outputRepresentation": "Camera-space 3D hand pose",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L1",
+      "evaluation": "Benchmarked on camera-space 3D hand pose benchmarks.",
+      "robotEvidence": "Benchmarked on camera-space 3D hand pose benchmarks.",
+      "limitations": "Repository has no explicit LICENSE file.",
+      "coordinateFrame": "Camera coordinates",
+      "scale": "Metric / camera-scaled",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2609.24424"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2609.24424"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2609.24424"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2609.24424"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2609.24424"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2609.24424"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2609.24424"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2609.24424"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2609.24424"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2609.24424"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2609.24424"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2609.24424"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2609.24424"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2609.24424"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2609.24424"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.24424"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Mine268/CS-ViT"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "kad-net": {
+      "summary": "Decouples UV heatmap and depth regression with kinematics-aware attention enhancement for robust 3D hand pose estimation from a single depth image.",
+      "input": "Single depth image",
+      "output": "3D hand keypoints",
+      "outputRepresentation": "3D hand keypoints",
+      "inputSignals": [
+        "Depth"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L1",
+      "evaluation": "Evaluated on single-view depth hand pose benchmarks.",
+      "robotEvidence": "Evaluated on single-view depth hand pose benchmarks.",
+      "limitations": "No public code release verified.",
+      "coordinateFrame": "Camera coordinates",
+      "scale": "Metric from measured depth",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2609.12559"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2609.12559"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2609.12559"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2609.12559"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2609.12559"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2609.12559"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2609.12559"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2609.12559"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2609.12559"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2609.12559"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2609.12559"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2609.12559"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2609.12559"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2609.12559"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2609.12559"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.12559"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "signdino": {
+      "summary": "Applies temporal-crop DINOv3-style self-supervised pretraining on frame streams so learned representations directly absorb articulated hand geometry and motion.",
+      "input": "RGB video frame streams",
+      "output": "Geometry-aware self-supervised hand and sign representations",
+      "outputRepresentation": "Geometry-aware self-supervised hand and sign representations",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L6",
+      "evaluation": "Probed for articulated hand geometry and downstream sign recognition.",
+      "robotEvidence": "Probed for articulated hand geometry and downstream sign recognition.",
+      "limitations": "Linked project URL returned HTTP 404 during verification; omitted.",
+      "coordinateFrame": "Representation space",
+      "scale": "Unknown",
+      "outputSpace": "representation",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "self-supervised",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2609.06296"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2609.06296"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2609.06296"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2609.06296"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2609.06296"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2609.06296"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2609.06296"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2609.06296"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2609.06296"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2609.06296"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2609.06296"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2609.06296"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2609.06296"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2609.06296"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2609.06296"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.06296"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "biomech-finger-tracking": {
+      "summary": "Fits an anatomically constrained biomechanical finger model via inverse kinematics on top of foundation-model hand keypoints from monocular RGB video.",
+      "input": "Monocular RGB video",
+      "output": "Biomechanical finger joint angles via IK",
+      "outputRepresentation": "Biomechanical finger joint angles via IK",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L1",
+      "evaluation": "Evaluated on clinical/rehabilitation finger tracking recordings.",
+      "robotEvidence": "Evaluated on clinical/rehabilitation finger tracking recordings.",
+      "limitations": "No public code repository verified.",
+      "coordinateFrame": "Anatomical joint coordinates",
+      "scale": "Unknown",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2605.09258"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2605.09258"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2605.09258"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2605.09258"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2605.09258"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2605.09258"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2605.09258"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2605.09258"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2605.09258"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2605.09258"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2605.09258"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2605.09258"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2605.09258"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2605.09258"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2605.09258"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2605.09258"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "handdreamer": {
+      "summary": "Generates diverse stylized and realistic 3D hand meshes zero-shot from text prompts using corrective hand-shape guidance over score distillation.",
+      "input": "Text prompt",
+      "output": "Textured 3D hand mesh asset",
+      "outputRepresentation": "Textured 3D hand mesh asset",
+      "inputSignals": [
+        "Text"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L1",
+      "evaluation": "Compared against text-to-3D baselines on anatomical fidelity and prompt alignment.",
+      "robotEvidence": "Compared against text-to-3D baselines on anatomical fidelity and prompt alignment.",
+      "limitations": "Generation model rather than video tracker; no public repo verified.",
+      "coordinateFrame": "Object-canonical coordinates",
+      "scale": "Normalized",
+      "outputSpace": "model",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2604.04425"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2604.04425"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2604.04425"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2604.04425"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2604.04425"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2604.04425"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2604.04425"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2604.04425"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2604.04425"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2604.04425"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2604.04425"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2604.04425"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2604.04425"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2604.04425"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2604.04425"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2604.04425"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "gesture-aware-hand-pose": {
+      "summary": "Pretrains hand pose representations with coarse-to-fine gesture classification and fuses gesture tokens into downstream monocular 3D hand pose estimation.",
+      "input": "Monocular RGB hand image",
+      "output": "3D hand pose and gesture-conditioned features",
+      "outputRepresentation": "3D hand pose and gesture-conditioned features",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L1",
+      "evaluation": "Evaluated on 3D hand pose estimation benchmarks.",
+      "robotEvidence": "Evaluated on 3D hand pose estimation benchmarks.",
+      "limitations": "No public code verified.",
+      "coordinateFrame": "Camera-relative coordinates",
+      "scale": "Relative / normalized",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2603.17396"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2603.17396"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2603.17396"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2603.17396"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2603.17396"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2603.17396"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2603.17396"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2603.17396"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2603.17396"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2603.17396"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2603.17396"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2603.17396"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2603.17396"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2603.17396"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2603.17396"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2603.17396"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "wildghand": {
+      "summary": "Learns anti-perturbation 3D Gaussian hand avatars directly from monocular in-the-wild videos under motion blur, illumination changes, and hand-object occlusion.",
+      "input": "Monocular in-the-wild RGB video",
+      "output": "Animatable 3D Gaussian hand avatar",
+      "outputRepresentation": "Animatable 3D Gaussian hand avatar",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L1",
+      "evaluation": "Evaluated on blurred, occluded, and varying-lighting hand video sequences.",
+      "robotEvidence": "Evaluated on blurred, occluded, and varying-lighting hand video sequences.",
+      "limitations": "GitHub repo lacks an OSI license file.",
+      "coordinateFrame": "Canonical and camera coordinates",
+      "scale": "Relative / MANO-scaled",
+      "outputSpace": "model",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2602.20556"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2602.20556"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2602.20556"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2602.20556"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2602.20556"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2602.20556"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2602.20556"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2602.20556"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2602.20556"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2602.20556"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2602.20556"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2602.20556"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2602.20556"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2602.20556"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2602.20556"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2602.20556"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/XuanHuang0/WildGHand"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "unihands": {
+      "summary": "Unifies diverse in-the-wild keypoint annotations through coarse-to-fine optimization to recover personalized 3D hand shape, pose, and appearance.",
+      "input": "Multi-source 2D/3D hand keypoints and RGB images",
+      "output": "Personalized 3D hand mesh and pose",
+      "outputRepresentation": "Personalized 3D hand mesh and pose",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L1",
+      "evaluation": "Evaluated across heterogeneous keypoint conventions.",
+      "robotEvidence": "Evaluated across heterogeneous keypoint conventions.",
+      "limitations": "No public code release verified.",
+      "coordinateFrame": "Camera coordinates",
+      "scale": "Relative / MANO-scaled",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2411.11845"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2411.11845"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2411.11845"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2411.11845"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2411.11845"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2411.11845"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2411.11845"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2411.11845"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2411.11845"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2411.11845"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2411.11845"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2411.11845"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2411.11845"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2411.11845"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2411.11845"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2411.11845"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "ms-mano": {
+      "summary": "Augments the parametric MANO hand model with musculoskeletal and biomechanical excitation/joint constraints for physically plausible hand pose tracking.",
+      "input": "Monocular/multi-view hand observations or EMG/excitation priors",
+      "output": "Biomechanically constrained MANO hand mesh and muscle-consistent pose",
+      "outputRepresentation": "Biomechanically constrained MANO hand mesh and muscle-consistent pose",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L1",
+      "evaluation": "Evaluated on hand tracking under anatomical joint limits.",
+      "robotEvidence": "Evaluated on hand tracking under anatomical joint limits.",
+      "limitations": "Foundational parametric hand model variant; no official repo verified in arXiv HTML.",
+      "coordinateFrame": "Canonical / camera coordinates",
+      "scale": "Normalized / subject-scaled",
+      "outputSpace": "model",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "model-based",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2404.10227"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2404.10227"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2404.10227"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2404.10227"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2404.10227"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2404.10227"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2404.10227"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2404.10227"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2404.10227"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2404.10227"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2404.10227"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2404.10227"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2404.10227"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2404.10227"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2404.10227"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2404.10227"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "harmo": {
+      "summary": "Forecasts future articulated 3D MANO hand motions from egocentric frames and manipulation captions via keypose-guided generation.",
+      "input": "Egocentric RGB frame and manipulation text caption",
+      "output": "Forecasted 3D MANO articulated hand motion sequence",
+      "outputRepresentation": "Forecasted 3D MANO articulated hand motion sequence",
+      "inputSignals": [
+        "Vision",
+        "Text"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L2",
+      "evaluation": "Benchmarked on HOT3D, EgoDex, and HoloAssist sequences.",
+      "robotEvidence": "Benchmarked on HOT3D, EgoDex, and HoloAssist sequences.",
+      "limitations": "No public code verified.",
+      "coordinateFrame": "Camera / egocentric coordinates",
+      "scale": "Metric / MANO-scaled",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.17691"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.17691"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.17691"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.17691"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.17691"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.17691"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.17691"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.17691"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.17691"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.17691"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.17691"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.17691"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.17691"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.17691"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.17691"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.17691"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "handsinmotion": {
+      "summary": "Synthesizes fine-grained 3D hand motion conditioned on hand-focused text descriptions and whole-body context using anatomy-guided diffusion, paired with the HandsInMotion dataset.",
+      "input": "Text descriptions and whole-body pose context",
+      "output": "Synthesized 3D hand motion sequence",
+      "outputRepresentation": "Synthesized 3D hand motion sequence",
+      "inputSignals": [
+        "Text",
+        "State"
+      ],
+      "bodyCoverage": "Whole body",
+      "stage": "L2",
+      "evaluation": "Evaluated on text- and body-conditioned hand motion generation benchmarks.",
+      "robotEvidence": "Evaluated on text- and body-conditioned hand motion generation benchmarks.",
+      "limitations": "Project page available; code/data download not yet verified.",
+      "coordinateFrame": "Body-relative / world coordinates",
+      "scale": "Normalized",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.16585"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.16585"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.16585"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.16585"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.16585"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.16585"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.16585"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.16585"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.16585"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.16585"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.16585"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.16585"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.16585"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.16585"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.16585"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.16585"
+        },
+        {
+          "label": "Project",
+          "url": "https://o-ikne.github.io/HandsInMotion/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "grasphoi": {
+      "summary": "Recovers full-body 3D human-object reconstruction with articulated finger-level hand grasps from a single in-the-wild RGB image.",
+      "input": "Single in-the-wild RGB image",
+      "output": "Full-body 3D mesh with articulated hands and interacting object",
+      "outputRepresentation": "Full-body 3D mesh with articulated hands and interacting object",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Whole body",
+      "stage": "L2",
+      "evaluation": "Evaluated on full-body and hand-object reconstruction benchmarks.",
+      "robotEvidence": "Evaluated on full-body and hand-object reconstruction benchmarks.",
+      "limitations": "No public code verified.",
+      "coordinateFrame": "Camera coordinates",
+      "scale": "Relative / estimated",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2608.28386"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2608.28386"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2608.28386"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2608.28386"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2608.28386"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2608.28386"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2608.28386"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2608.28386"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2608.28386"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2608.28386"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2608.28386"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2608.28386"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2608.28386"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2608.28386"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2608.28386"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2608.28386"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "dancehmr": {
+      "summary": "Unifies global whole-body mesh recovery with fine-grained, temporally stable hand articulation via residual body-hand fusion from monocular videos.",
+      "input": "Monocular RGB video",
+      "output": "Whole-body and hand-aware 3D human mesh sequence",
+      "outputRepresentation": "Whole-body and hand-aware 3D human mesh sequence",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Whole body",
+      "stage": "L2",
+      "evaluation": "Benchmarked on expressive whole-body and dance video sequences.",
+      "robotEvidence": "Benchmarked on expressive whole-body and dance video sequences.",
+      "limitations": "Project page live; public code release pending.",
+      "coordinateFrame": "World and camera coordinates",
+      "scale": "Estimated / human-normalized",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2605.18102"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2605.18102"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2605.18102"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2605.18102"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2605.18102"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2605.18102"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2605.18102"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2605.18102"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2605.18102"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2605.18102"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2605.18102"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2605.18102"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2605.18102"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2605.18102"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2605.18102"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2605.18102"
+        },
+        {
+          "label": "Project",
+          "url": "https://shenwenhao01.github.io/dancehmr/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "q-hop": {
+      "summary": "Estimates 3D hand-object poses conditioned on flexible point, box, or category queries in cluttered multi-object egocentric scenes.",
+      "input": "Egocentric RGB image and object query (point, box, or category)",
+      "output": "3D hand and queried object poses",
+      "outputRepresentation": "3D hand and queried object poses",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L3",
+      "evaluation": "Evaluated on multi-object egocentric hand-object pose benchmarks.",
+      "robotEvidence": "Evaluated on multi-object egocentric hand-object pose benchmarks.",
+      "limitations": "Project page live; code release not verified.",
+      "coordinateFrame": "Camera coordinates",
+      "scale": "Metric / estimated",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.21414"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.21414"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.21414"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.21414"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.21414"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.21414"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.21414"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.21414"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.21414"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.21414"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.21414"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.21414"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.21414"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.21414"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.21414"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.21414"
+        },
+        {
+          "label": "Project",
+          "url": "https://sid2697.github.io/q-hop"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "stereohoi": {
+      "summary": "Recovers metric 3D hand-object interactions directly from calibrated egocentric stereo video sequences under close-range occlusion.",
+      "input": "Calibrated egocentric stereo RGB video",
+      "output": "Metric 3D hand meshes and object 6-DoF trajectories",
+      "outputRepresentation": "Metric 3D hand meshes and object 6-DoF trajectories",
+      "inputSignals": [
+        "Vision",
+        "Stereo"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L3",
+      "evaluation": "Evaluated on stereo egocentric HOI benchmarks across diverse objects.",
+      "robotEvidence": "Evaluated on stereo egocentric HOI benchmarks across diverse objects.",
+      "limitations": "Requires calibrated stereo camera pair; code not yet verified.",
+      "coordinateFrame": "Camera and world coordinates",
+      "scale": "Metric from stereo baseline",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.21135"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.21135"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.21135"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.21135"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.21135"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.21135"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.21135"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.21135"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.21135"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.21135"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.21135"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.21135"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.21135"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.21135"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.21135"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.21135"
+        },
+        {
+          "label": "Project",
+          "url": "https://eacsai.github.io/StereoHOI-page/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "prime-hoi": {
+      "summary": "Mutually primes object templates and articulated hands with a hand-anchored metric scale formulation to recover metric 3D HOI when physical object size is unknown.",
+      "input": "Egocentric RGB image and unscaled object template",
+      "output": "Metric 3D hand and object pose/scale",
+      "outputRepresentation": "Metric 3D hand and object pose/scale",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L3",
+      "evaluation": "Evaluated on metric HOI reconstruction with unknown object scales.",
+      "robotEvidence": "Evaluated on metric HOI reconstruction with unknown object scales.",
+      "limitations": "Requires object geometry template; no public repo verified.",
+      "coordinateFrame": "Camera coordinates",
+      "scale": "Metric anchored by hand size",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.20164"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.20164"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.20164"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.20164"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.20164"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.20164"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.20164"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.20164"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.20164"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.20164"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.20164"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.20164"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.20164"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.20164"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.20164"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.20164"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "egoreal2sim": {
+      "summary": "Uses self-improving agentic physics simulation to generate physically grounded egocentric hand-object interactions with per-vertex contact force supervision.",
+      "input": "Text request or ARCTIC/HOT3D interaction capture",
+      "output": "Physically simulated egocentric HOI sequences with per-vertex hand forces",
+      "outputRepresentation": "Physically simulated egocentric HOI sequences with per-vertex hand forces",
+      "inputSignals": [
+        "Vision",
+        "Text"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L3",
+      "evaluation": "Evaluated on force realism and visual fidelity of simulated interactions.",
+      "robotEvidence": "Evaluated on force realism and visual fidelity of simulated interactions.",
+      "limitations": "Simulation-generated outputs; no public code verified.",
+      "coordinateFrame": "World / simulation coordinates",
+      "scale": "Metric in physics simulator",
+      "outputSpace": "world",
+      "evidenceLevel": "simulation",
+      "trainingType": "mixed",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.18100"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.18100"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.18100"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.18100"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.18100"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.18100"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.18100"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.18100"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.18100"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.18100"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.18100"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.18100"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.18100"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.18100"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.18100"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.18100"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "egostage": {
+      "summary": "Jointly generates scene-grounded egocentric videos and 3D bimanual hand motion trajectories across multi-step procedural tasks conditioned on 3D scene and camera path.",
+      "input": "3D scene, camera path, initial frame, and step instructions",
+      "output": "Generated egocentric video and 3D bimanual hand trajectories",
+      "outputRepresentation": "Generated egocentric video and 3D bimanual hand trajectories",
+      "inputSignals": [
+        "Vision",
+        "Text"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L3",
+      "evaluation": "Evaluated on procedural task coherence and hand-scene alignment.",
+      "robotEvidence": "Evaluated on procedural task coherence and hand-scene alignment.",
+      "limitations": "Generative synthesis model; code release pending.",
+      "coordinateFrame": "Scene/world coordinates",
+      "scale": "Metric / scene-grounded",
+      "outputSpace": "world",
+      "evidenceLevel": "simulation",
+      "trainingType": "supervised",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.15791"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.15791"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.15791"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.15791"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.15791"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.15791"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.15791"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.15791"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.15791"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.15791"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.15791"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.15791"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.15791"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.15791"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.15791"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.15791"
+        },
+        {
+          "label": "Project",
+          "url": "https://egostage.github.io/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "dexndf": {
+      "summary": "Learns object-aware geometric neural distance fields as unified grasp and pose priors transferable across diverse robotic hand embodiments (Inspire, XHand, Sharpa).",
+      "input": "3D object representation and hand embodiment parameters",
+      "output": "Object-conditioned neural distance field prior for dexterous hand poses",
+      "outputRepresentation": "Object-conditioned neural distance field prior for dexterous hand poses",
+      "inputSignals": [
+        "Point cloud"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L3",
+      "evaluation": "Demonstrated for pose generation, dexterous grasping, and zero-shot cross-hand transfer.",
+      "robotEvidence": "Demonstrated for pose generation, dexterous grasping, and zero-shot cross-hand transfer.",
+      "limitations": "Code not yet publicly verified.",
+      "coordinateFrame": "Object-centric coordinates",
+      "scale": "Metric",
+      "outputSpace": "robot",
+      "evidenceLevel": "simulation",
+      "trainingType": "supervised",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.06306"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.06306"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.06306"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.06306"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.06306"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.06306"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.06306"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.06306"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.06306"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.06306"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.06306"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.06306"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.06306"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.06306"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.06306"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.06306"
+        },
+        {
+          "label": "Project",
+          "url": "https://circle-group.github.io/research/DexNDF/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "interweave": {
+      "summary": "Embeds human-object and hand-contact interactions into 3D scenes via voxelized HOI motion occupancy and hierarchical motion/contact generation.",
+      "input": "3D scene geometry and interaction specification",
+      "output": "Scene-grounded HOI motion and contact trajectories",
+      "outputRepresentation": "Scene-grounded HOI motion and contact trajectories",
+      "inputSignals": [
+        "Point cloud"
+      ],
+      "bodyCoverage": "Whole body",
+      "stage": "L3",
+      "evaluation": "Evaluated on contact plausibility and 3D scene-HOI consistency.",
+      "robotEvidence": "Evaluated on contact plausibility and 3D scene-HOI consistency.",
+      "limitations": "Code release not verified.",
+      "coordinateFrame": "World / scene coordinates",
+      "scale": "Metric",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.05040"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.05040"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.05040"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.05040"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.05040"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.05040"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.05040"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.05040"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.05040"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.05040"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.05040"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.05040"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.05040"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.05040"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.05040"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.05040"
+        },
+        {
+          "label": "Project",
+          "url": "https://gaoyukang33.github.io/InterWeave.web/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "library-of-hands": {
+      "summary": "Improves hand-object interaction realism in embodied video world models by fixing and conditioning generated hand geometry rather than retraining the entire world model.",
+      "input": "Video world model rollout frames and hand/task cues",
+      "output": "Refined hand-object interaction video frames",
+      "outputRepresentation": "Refined hand-object interaction video frames",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L3",
+      "evaluation": "Evaluated on RoboCasa-style manipulation rollouts and hand artifact reduction.",
+      "robotEvidence": "Evaluated on RoboCasa-style manipulation rollouts and hand artifact reduction.",
+      "limitations": "No public code verified.",
+      "coordinateFrame": "Image / camera space",
+      "scale": "Unknown",
+      "outputSpace": "representation",
+      "evidenceLevel": "simulation",
+      "trainingType": "supervised",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2611.12678"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2611.12678"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2611.12678"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2611.12678"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2611.12678"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2611.12678"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2611.12678"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2611.12678"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2611.12678"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2611.12678"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2611.12678"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2611.12678"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2611.12678"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2611.12678"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2611.12678"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.12678"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "dynamichoi": {
+      "summary": "Refines monocular 3D hand-object interaction trajectories through coupled geometric-visual encoding and temporal interaction diffusion.",
+      "input": "Monocular RGB video and initial hand/object estimates",
+      "output": "Coupled dynamically refined 3D hand and object trajectories",
+      "outputRepresentation": "Coupled dynamically refined 3D hand and object trajectories",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L3",
+      "evaluation": "Benchmarked on HOI video reconstruction accuracy and physical plausibility.",
+      "robotEvidence": "Benchmarked on HOI video reconstruction accuracy and physical plausibility.",
+      "limitations": "Code release not yet verified.",
+      "coordinateFrame": "Camera coordinates",
+      "scale": "Estimated",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2609.36454"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2609.36454"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2609.36454"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2609.36454"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2609.36454"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2609.36454"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2609.36454"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2609.36454"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2609.36454"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2609.36454"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2609.36454"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2609.36454"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2609.36454"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2609.36454"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2609.36454"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.36454"
+        },
+        {
+          "label": "Project",
+          "url": "https://wenliangguo.github.io/HOI-Reconstruction-Page/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "texthoi-3d": {
+      "summary": "Synthesizes 3D hand-object interactions from text via discrete multi-view generation and joint hand-object mesh optimization.",
+      "input": "Text prompt describing hand-object interaction",
+      "output": "Joint 3D hand and object meshes",
+      "outputRepresentation": "Joint 3D hand and object meshes",
+      "inputSignals": [
+        "Text"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L3",
+      "evaluation": "Evaluated on contact quality and text alignment of generated HOI assets.",
+      "robotEvidence": "Evaluated on contact quality and text alignment of generated HOI assets.",
+      "limitations": "No public code verified.",
+      "coordinateFrame": "Canonical object coordinates",
+      "scale": "Normalized",
+      "outputSpace": "model",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2606.11805"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2606.11805"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2606.11805"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2606.11805"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2606.11805"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2606.11805"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2606.11805"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2606.11805"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2606.11805"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2606.11805"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2606.11805"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2606.11805"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2606.11805"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2606.11805"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2606.11805"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2606.11805"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "real2sim-hoi": {
+      "summary": "Bridges monocular video HOI reconstruction and physics simulation to recover contact-consistent, physically plausible hand-object interaction trajectories.",
+      "input": "Monocular RGB video",
+      "output": "Physically refined 3D hand-object trajectories in simulation",
+      "outputRepresentation": "Physically refined 3D hand-object trajectories in simulation",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L3",
+      "evaluation": "Evaluated on physical stability and contact fidelity.",
+      "robotEvidence": "Evaluated on physical stability and contact fidelity.",
+      "limitations": "Code release not verified.",
+      "coordinateFrame": "World / simulation coordinates",
+      "scale": "Metric / simulation-scaled",
+      "outputSpace": "world",
+      "evidenceLevel": "simulation",
+      "trainingType": "optimization",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2605.14462"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2605.14462"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2605.14462"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2605.14462"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2605.14462"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2605.14462"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2605.14462"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2605.14462"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2605.14462"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2605.14462"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2605.14462"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2605.14462"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2605.14462"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2605.14462"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2605.14462"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2605.14462"
+        },
+        {
+          "label": "Project",
+          "url": "https://knoxzhao.github.io/real2sim_in_HOI/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "physhandi": {
+      "summary": "Jointly reconstructs hands and deformable objects from sparse-view RGB-D videos using a coupled MANO and spring-mass physics-based object prior.",
+      "input": "Sparse-view RGB-D video",
+      "output": "Joint 3D MANO hand and deformable object state",
+      "outputRepresentation": "Joint 3D MANO hand and deformable object state",
+      "inputSignals": [
+        "Vision",
+        "Depth"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L3",
+      "evaluation": "Evaluated on hand-deformable object interaction benchmarks.",
+      "robotEvidence": "Evaluated on hand-deformable object interaction benchmarks.",
+      "limitations": "No public code verified in arXiv HTML.",
+      "coordinateFrame": "World coordinates",
+      "scale": "Metric from RGB-D",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "optimization",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2605.09538"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2605.09538"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2605.09538"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2605.09538"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2605.09538"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2605.09538"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2605.09538"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2605.09538"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2605.09538"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2605.09538"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2605.09538"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2605.09538"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2605.09538"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2605.09538"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2605.09538"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2605.09538"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "genhoi-eccv26": {
+      "summary": "Addresses generalized hand-object pose estimation for unseen objects under mutual occlusion using occlusion-aware feature learning.",
+      "input": "Single RGB image of hand-object interaction",
+      "output": "Generalized 3D hand and unseen-object pose estimates",
+      "outputRepresentation": "Generalized 3D hand and unseen-object pose estimates",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L3",
+      "evaluation": "Evaluated on unseen-object occlusion benchmarks (ECCV 2026).",
+      "robotEvidence": "Evaluated on unseen-object occlusion benchmarks (ECCV 2026).",
+      "limitations": "No public repository verified.",
+      "coordinateFrame": "Camera coordinates",
+      "scale": "Metric / object-relative",
+      "outputSpace": "camera",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2603.19013"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2603.19013"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2603.19013"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2603.19013"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2603.19013"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2603.19013"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2603.19013"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2603.19013"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2603.19013"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2603.19013"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2603.19013"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2603.19013"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2603.19013"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2603.19013"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2603.19013"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2603.19013"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "megohand": {
+      "summary": "Introduces multimodal egocentric hand-object interaction motion generation alongside a large unified 3.35M-frame, 1.2K-object interaction corpus.",
+      "input": "Multimodal egocentric cues (text, visual/object context)",
+      "output": "Generated 3D egocentric hand-object interaction motion",
+      "outputRepresentation": "Generated 3D egocentric hand-object interaction motion",
+      "inputSignals": [
+        "Vision",
+        "Text"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L3",
+      "evaluation": "Reported major error reductions in hand translation and joint rotation.",
+      "robotEvidence": "Reported major error reductions in hand translation and joint rotation.",
+      "limitations": "Dataset/code release URLs not listed in arXiv HTML.",
+      "coordinateFrame": "Egocentric / world coordinates",
+      "scale": "Metric",
+      "outputSpace": "world",
+      "evidenceLevel": "reconstruction",
+      "trainingType": "supervised",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2505.16602"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2505.16602"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2505.16602"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2505.16602"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2505.16602"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2505.16602"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2505.16602"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2505.16602"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2505.16602"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2505.16602"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2505.16602"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2505.16602"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2505.16602"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2505.16602"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2505.16602"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2505.16602"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "superdexgen": {
+      "summary": "Converts egocentric human manipulation videos into physically executable dexterous robot demonstrations using hand-object tracking and contact-guided curriculum RL.",
+      "input": "Egocentric human RGB manipulation video",
+      "output": "Executable dexterous robot trajectories and distilled policy",
+      "outputRepresentation": "Executable dexterous robot trajectories and distilled policy",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L4",
+      "evaluation": "Evaluated in simulation and zero-shot real-world dexterous manipulation.",
+      "robotEvidence": "Evaluated in simulation and zero-shot real-world dexterous manipulation.",
+      "limitations": "Project page live; code release not verified.",
+      "coordinateFrame": "Robot / world coordinates",
+      "scale": "Metric",
+      "outputSpace": "robot",
+      "evidenceLevel": "real-robot",
+      "trainingType": "mixed",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.22349"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.22349"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.22349"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.22349"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.22349"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.22349"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.22349"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.22349"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.22349"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.22349"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.22349"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.22349"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.22349"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.22349"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.22349"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.22349"
+        },
+        {
+          "label": "Project",
+          "url": "https://superdexgen-project.pages.dev/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "dexcore": {
+      "summary": "Learns contact memory from offline object-aware HOI data to enable fast (<1 ms/frame CPU) hand-only dexterous retargeting for online teleoperation.",
+      "input": "Real-time human hand motion (offline contact memory)",
+      "output": "Dexterous robot hand joint commands",
+      "outputRepresentation": "Dexterous robot hand joint commands",
+      "inputSignals": [
+        "State"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L4",
+      "evaluation": "Preliminary Stage-1 evaluation reporting 0.99 ms/frame CPU latency.",
+      "robotEvidence": "Preliminary Stage-1 evaluation reporting 0.99 ms/frame CPU latency.",
+      "limitations": "Preprint notes preliminary Stage 1 results; no public code verified.",
+      "coordinateFrame": "Robot joint space",
+      "scale": "Metric",
+      "outputSpace": "robot",
+      "evidenceLevel": "real-robot",
+      "trainingType": "supervised",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.14623"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.14623"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.14623"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.14623"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.14623"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.14623"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.14623"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.14623"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.14623"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.14623"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.14623"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.14623"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.14623"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.14623"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.14623"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.14623"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "wholedex": {
+      "summary": "Uses reconstructed 3D hand pose as an intermediate interface to generate whole-body humanoid dexterous manipulation motions from human videos.",
+      "input": "Human manipulation video and extracted 3D hand pose",
+      "output": "Whole-body humanoid dexterous interaction motions",
+      "outputRepresentation": "Whole-body humanoid dexterous interaction motions",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Whole body",
+      "stage": "L4",
+      "evaluation": "Evaluated on whole-body dexterous interaction synthesis tasks.",
+      "robotEvidence": "Evaluated on whole-body dexterous interaction synthesis tasks.",
+      "limitations": "No public code verified.",
+      "coordinateFrame": "World / robot coordinates",
+      "scale": "Metric",
+      "outputSpace": "robot",
+      "evidenceLevel": "simulation",
+      "trainingType": "supervised",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2612.13359"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2612.13359"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2612.13359"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2612.13359"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2612.13359"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2612.13359"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2612.13359"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2612.13359"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2612.13359"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2612.13359"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2612.13359"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2612.13359"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2612.13359"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2612.13359"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2612.13359"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.13359"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "omnihoi": {
+      "summary": "Translates monocular human RGB videos into contact-faithful multi-fingered dexterous robot trajectories through geometric alignment and physics-in-the-loop refinement.",
+      "input": "Monocular human RGB video",
+      "output": "Physically refined dexterous robot hand-object trajectories",
+      "outputRepresentation": "Physically refined dexterous robot hand-object trajectories",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L4",
+      "evaluation": "Evaluated across insertion, stacking, pouring, and sweeping skills.",
+      "robotEvidence": "Evaluated across insertion, stacking, pouring, and sweeping skills.",
+      "limitations": "Project page live; code release not verified.",
+      "coordinateFrame": "Robot / world coordinates",
+      "scale": "Metric",
+      "outputSpace": "robot",
+      "evidenceLevel": "simulation",
+      "trainingType": "mixed",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2610.10855"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2610.10855"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2610.10855"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2610.10855"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2610.10855"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2610.10855"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2610.10855"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2610.10855"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2610.10855"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2610.10855"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2610.10855"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2610.10855"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2610.10855"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2610.10855"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2610.10855"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2610.10855"
+        },
+        {
+          "label": "Project",
+          "url": "https://hydrofoooil.github.io/OmniHOI/"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "mrb-hand": {
+      "summary": "Converts parametric MANO hand meshes into anatomically consistent 16-link, 20-DoF multi-rigid-body URDF approximations for physics simulation and digital twins.",
+      "input": "MANO shape and pose parameters",
+      "output": "16-link, 20-DoF rigid-body URDF hand model and joint angles",
+      "outputRepresentation": "16-link, 20-DoF rigid-body URDF hand model and joint angles",
+      "inputSignals": [
+        "State"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L4",
+      "evaluation": "Evaluated on kinematic approximation accuracy for digital twin simulation.",
+      "robotEvidence": "Evaluated on kinematic approximation accuracy for digital twin simulation.",
+      "limitations": "No public repository verified.",
+      "coordinateFrame": "URDF kinematic tree coordinates",
+      "scale": "Metric / subject-scaled",
+      "outputSpace": "model",
+      "evidenceLevel": "tool",
+      "trainingType": "model-based",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2512.07359"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2512.07359"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2512.07359"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2512.07359"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2512.07359"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2512.07359"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2512.07359"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2512.07359"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2512.07359"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2512.07359"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2512.07359"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2512.07359"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2512.07359"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2512.07359"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2512.07359"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2512.07359"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "dex-hands-fm-survey": {
+      "summary": "Full-stack 45-page survey reviewing hardware constraints, data pipelines, cross-embodiment transfer, foundation-model learning, and evaluation for dexterous robotic hands.",
+      "input": "Literature review (hardware, data, policies, benchmarks)",
+      "output": "Structured full-stack taxonomy and synthesis tables",
+      "outputRepresentation": "Structured full-stack taxonomy and synthesis tables",
+      "inputSignals": [
+        "Text"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "tools",
+      "evaluation": "45 pages, 8 figures, 21 structured synthesis tables.",
+      "robotEvidence": "45 pages, 8 figures, 21 structured synthesis tables.",
+      "limitations": "Narrative survey; no benchmark code.",
+      "coordinateFrame": "N/A (survey)",
+      "scale": "N/A",
+      "outputSpace": "unknown",
+      "evidenceLevel": "tool",
+      "trainingType": "unknown",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2611.06724"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2611.06724"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2611.06724"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2611.06724"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2611.06724"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2611.06724"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2611.06724"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2611.06724"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2611.06724"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2611.06724"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2611.06724"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2611.06724"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2611.06724"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2611.06724"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2611.06724"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2611.06724"
+        }
+      ],
+      "verified": "2026-12-20"
+    },
+    "hoi-foundation-survey": {
+      "summary": "Comprehensive survey organizing foundation-model priors across 3D/4D HOI reconstruction, generation, visual/semantic priors, and embodied human-to-robot skill transfer.",
+      "input": "Literature review of HOI and foundation models",
+      "output": "Taxonomy and curated reading list",
+      "outputRepresentation": "Taxonomy and curated reading list",
+      "inputSignals": [
+        "Text"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "tools",
+      "evaluation": "Covers reconstruction, generation, and embodied transfer pipelines.",
+      "robotEvidence": "Covers reconstruction, generation, and embodied transfer pipelines.",
+      "limitations": "Reading list repo has no explicit LICENSE file.",
+      "coordinateFrame": "N/A (survey)",
+      "scale": "N/A",
+      "outputSpace": "unknown",
+      "evidenceLevel": "tool",
+      "trainingType": "unknown",
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/abs/2607.28394"
+        ],
+        "input": [
+          "https://arxiv.org/abs/2607.28394"
+        ],
+        "output": [
+          "https://arxiv.org/abs/2607.28394"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/abs/2607.28394"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/abs/2607.28394"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/abs/2607.28394"
+        ],
+        "stage": [
+          "https://arxiv.org/abs/2607.28394"
+        ],
+        "evaluation": [
+          "https://arxiv.org/abs/2607.28394"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/abs/2607.28394"
+        ],
+        "limitations": [
+          "https://arxiv.org/abs/2607.28394"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/abs/2607.28394"
+        ],
+        "scale": [
+          "https://arxiv.org/abs/2607.28394"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/abs/2607.28394"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/abs/2607.28394"
+        ],
+        "trainingType": [
+          "https://arxiv.org/abs/2607.28394"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2607.28394"
+        },
+        {
+          "label": "Project",
+          "url": "https://zgca-hmi-lab.github.io/HOISurvey/"
+        },
+        {
+          "label": "Code (reading list)",
+          "url": "https://github.com/SeanChenxy/Hand3DResearch/tree/hoi-survey"
+        }
+      ],
+      "verified": "2026-12-20"
     }
   }
 }

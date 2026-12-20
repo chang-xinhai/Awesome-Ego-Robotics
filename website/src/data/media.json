@@ -23097,5 +23097,787 @@
     "datasetImageAlt": "Figure 1 : Example data capture setup. The top image shows an example placement of camera in one of our scenes (depicted as its dense point cloud from Faro scanner), while the bott",
     "datasetImageType": "Dataset example",
     "datasetImageCredit": "Tampere University; third-party rights retained"
+  },
+  {
+    "id": "methor",
+    "name": "MetHoR",
+    "summary": "Reconstructs metric 3D hand motion from egocentric video under severe truncation and partial visibility via TwinBox crop-pairing and CaliFlow trajectory refinement.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/methor-cover-20261220.webp",
+    "credit": "MetHoR authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.28413v1/methor_truncation.png",
+    "imagePage": "https://arxiv.org/html/2612.28413v1",
+    "imageAlt": "Published figure from MetHoR (Shanghai Jiao Tong University)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "handloop",
+    "name": "HandLoop",
+    "summary": "Couples visual hand estimation with a learned trajectory world model in a closed vision-in-the-loop cycle to resolve occlusion and wrist-depth drift.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/handloop-cover-20261220.webp",
+    "credit": "HandLoop authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.27022v1/Intro.png",
+    "imagePage": "https://arxiv.org/html/2612.27022v1",
+    "imageAlt": "Published figure from HandLoop (William & Mary)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "anneal",
+    "name": "Anneal",
+    "summary": "Adapts a frozen Cosmos 3 Mixture-of-Transformers world model to jointly predict bimanual 3D hand poses, metric head-camera trajectories, and timed action language in one pass.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/anneal-cover-20261220.webp",
+    "credit": "Anneal authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.24835v1/teaser-v2.png",
+    "imagePage": "https://arxiv.org/html/2612.24835v1",
+    "imageAlt": "Published figure from Anneal (Dex-Gem)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "egowrist",
+    "name": "EgoWrist",
+    "summary": "Combines head-mounted and bilateral wrist camera videos with a multi-view hand transformer and 3D geometry model to recover world-space hand poses and per-vertex contact.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/egowrist-cover-20261220.webp",
+    "credit": "EgoWrist authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.22525v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.22525v1",
+    "imageAlt": "Published figure from EgoWrist (NII LLMC)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "mirohand",
+    "name": "MiroHand",
+    "summary": "Unifies monocular RGB, optional depth, and external SLAM/camera poses in one multimodal model for metric world-space MANO hand reconstruction.",
+    "signals": [
+      "Vision",
+      "Depth"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/mirohand-cover-20261220.webp",
+    "credit": "MiroHand authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.18207v1/teaser_no_synth.png",
+    "imagePage": "https://arxiv.org/html/2612.18207v1",
+    "imageAlt": "Published figure from MiroHand (Miro Dynamics)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "ordihand-gs",
+    "name": "OrdiHand-GS",
+    "summary": "Uses ordinal depth-order tracking and hand-specific Gaussian refinement to eliminate crossing-hand errors in animatable 3DGS digital signer avatars from monocular video.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/ordihand-gs-cover-20261220.webp",
+    "credit": "OrdiHand-GS authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.33465v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2611.33465v1",
+    "imageAlt": "Published figure from OrdiHand-GS (Imperial College London)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "inshape",
+    "name": "InsHaPE",
+    "summary": "Estimates 3D hand poses reliably under structural incompleteness (missing fingers or severe partial visibility) using topology-aware distillation and progressive kinematic reasoning.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/inshape-cover-20261220.webp",
+    "credit": "InsHaPE authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.29163v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2611.29163v1",
+    "imageAlt": "Published figure from InsHaPE (Tsinghua University)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "handanthro",
+    "name": "HandAnthro",
+    "summary": "Estimates 44 metric projected hand dimensions for glove and ergonomics sizing from a single palm-up smartphone photograph calibrated by US letter paper.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/handanthro-cover-20261220.webp",
+    "credit": "HandAnthro authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2609.37855v1/Fig_1.jpg",
+    "imagePage": "https://arxiv.org/html/2609.37855v1",
+    "imageAlt": "Published figure from HandAnthro (Iowa State University)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "cs-vit-hand",
+    "name": "CS-ViT",
+    "summary": "Directly estimates absolute camera-space 3D hand pose with a Vision Transformer designed to disambiguate wrist depth and local perspective projection.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/cs-vit-hand-cover-20261220.webp",
+    "credit": "CS-ViT authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2609.24424v1/overview.png",
+    "imagePage": "https://arxiv.org/html/2609.24424v1",
+    "imageAlt": "Published figure from CS-ViT (Institute of Computing Technology, Chinese Academy of Sciences)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "kad-net",
+    "name": "KAD-Net",
+    "summary": "Decouples UV heatmap and depth regression with kinematics-aware attention enhancement for robust 3D hand pose estimation from a single depth image.",
+    "signals": [
+      "Depth"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/kad-net-cover-20261220.webp",
+    "credit": "KAD-Net authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2609.12559v1/Network_v2.png",
+    "imagePage": "https://arxiv.org/html/2609.12559v1",
+    "imageAlt": "Published figure from KAD-Net (Tianjin University)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "signdino",
+    "name": "DINO Eats Geometry",
+    "summary": "Applies temporal-crop DINOv3-style self-supervised pretraining on frame streams so learned representations directly absorb articulated hand geometry and motion.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/signdino-cover-20261220.webp",
+    "credit": "DINO Eats Geometry authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2609.06296v1/insight.png",
+    "imagePage": "https://arxiv.org/html/2609.06296v1",
+    "imageAlt": "Published figure from DINO Eats Geometry (New York University Abu Dhabi)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "biomech-finger-tracking",
+    "name": "Monocular Biomechanical Finger Tracking",
+    "summary": "Fits an anatomically constrained biomechanical finger model via inverse kinematics on top of foundation-model hand keypoints from monocular RGB video.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/biomech-finger-tracking-cover-20261220.webp",
+    "credit": "Monocular Biomechanical Finger Tracking authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2605.09258v1/files/hand_closeup.jpg",
+    "imagePage": "https://arxiv.org/html/2605.09258v1",
+    "imageAlt": "Published figure from Monocular Biomechanical Finger Tracking (Shirley Ryan AbilityLab)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "handdreamer",
+    "name": "HandDreamer",
+    "summary": "Generates diverse stylized and realistic 3D hand meshes zero-shot from text prompts using corrective hand-shape guidance over score distillation.",
+    "signals": [
+      "Text"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/handdreamer-cover-20261220.webp",
+    "credit": "HandDreamer authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2604.04425v1/Teaser4.png",
+    "imagePage": "https://arxiv.org/html/2604.04425v1",
+    "imageAlt": "Published figure from HandDreamer (Samsung R&D Institute India)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "gesture-aware-hand-pose",
+    "name": "Gesture-Aware Hand Pose Pretraining",
+    "summary": "Pretrains hand pose representations with coarse-to-fine gesture classification and fuses gesture tokens into downstream monocular 3D hand pose estimation.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/gesture-aware-hand-pose-cover-20261220.webp",
+    "credit": "Gesture-Aware Hand Pose Pretraining authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2603.17396v1/figures/stage1_gesture_pretrain.png",
+    "imagePage": "https://arxiv.org/html/2603.17396v1",
+    "imageAlt": "Published figure from Gesture-Aware Hand Pose Pretraining (George Mason University)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "wildghand",
+    "name": "WildGHand",
+    "summary": "Learns anti-perturbation 3D Gaussian hand avatars directly from monocular in-the-wild videos under motion blur, illumination changes, and hand-object occlusion.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/wildghand-cover-20261220.webp",
+    "credit": "WildGHand authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2602.20556v1/banner.png",
+    "imagePage": "https://arxiv.org/html/2602.20556v1",
+    "imageAlt": "Published figure from WildGHand (Sun Yat-sen University)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "unihands",
+    "name": "UniHands",
+    "summary": "Unifies diverse in-the-wild keypoint annotations through coarse-to-fine optimization to recover personalized 3D hand shape, pose, and appearance.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/unihands-cover-20261220.webp",
+    "credit": "UniHands authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2411.11845v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2411.11845v1",
+    "imageAlt": "Published figure from UniHands (Samsung Semiconductor Inc.)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "ms-mano",
+    "name": "MS-MANO",
+    "summary": "Augments the parametric MANO hand model with musculoskeletal and biomechanical excitation/joint constraints for physically plausible hand pose tracking.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/ms-mano-cover-20261220.webp",
+    "credit": "MS-MANO authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2404.10227v1/fig1-a_cr.png",
+    "imagePage": "https://arxiv.org/html/2404.10227v1",
+    "imageAlt": "Published figure from MS-MANO (Southeast University)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "harmo",
+    "name": "HArMo",
+    "summary": "Forecasts future articulated 3D MANO hand motions from egocentric frames and manipulation captions via keypose-guided generation.",
+    "signals": [
+      "Vision",
+      "Text"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/harmo-cover-20261220.webp",
+    "credit": "HArMo authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.17691v1/sec/intro.png",
+    "imagePage": "https://arxiv.org/html/2612.17691v1",
+    "imageAlt": "Published figure from HArMo (The University of Texas at Austin)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "handsinmotion",
+    "name": "HandsInMotion",
+    "summary": "Synthesizes fine-grained 3D hand motion conditioned on hand-focused text descriptions and whole-body context using anatomy-guided diffusion, paired with the HandsInMotion dataset.",
+    "signals": [
+      "Text",
+      "State"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/handsinmotion-cover-20261220.webp",
+    "credit": "HandsInMotion authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.16585v1/him_teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.16585v1",
+    "imageAlt": "Published figure from HandsInMotion (IMT Nord Europe)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "grasphoi",
+    "name": "GraspHOI",
+    "summary": "Recovers full-body 3D human-object reconstruction with articulated finger-level hand grasps from a single in-the-wild RGB image.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/grasphoi-cover-20261220.webp",
+    "credit": "GraspHOI authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2608.28386v1/Home_v2.1_pdf15.png",
+    "imagePage": "https://arxiv.org/html/2608.28386v1",
+    "imageAlt": "Published figure from GraspHOI (Yonsei University)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "dancehmr",
+    "name": "DanceHMR",
+    "summary": "Unifies global whole-body mesh recovery with fine-grained, temporally stable hand articulation via residual body-hand fusion from monocular videos.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/dancehmr-cover-20261220.webp",
+    "credit": "DanceHMR authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2605.18102v1/x1.png",
+    "imagePage": "https://arxiv.org/html/2605.18102v1",
+    "imageAlt": "Published figure from DanceHMR (ByteDance Intelligent Creation)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "q-hop",
+    "name": "Q-HOP",
+    "summary": "Estimates 3D hand-object poses conditioned on flexible point, box, or category queries in cluttered multi-object egocentric scenes.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/q-hop-cover-20261220.webp",
+    "credit": "Q-HOP authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.21414v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.21414v1",
+    "imageAlt": "Published figure from Q-HOP (University of Bristol)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "stereohoi",
+    "name": "StereoHOI",
+    "summary": "Recovers metric 3D hand-object interactions directly from calibrated egocentric stereo video sequences under close-range occlusion.",
+    "signals": [
+      "Vision",
+      "Stereo"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/stereohoi-cover-20261220.webp",
+    "credit": "StereoHOI authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.21135v1/figure1.png",
+    "imagePage": "https://arxiv.org/html/2612.21135v1",
+    "imageAlt": "Published figure from StereoHOI (ShanghaiTech University)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "prime-hoi",
+    "name": "Prime-HOI",
+    "summary": "Mutually primes object templates and articulated hands with a hand-anchored metric scale formulation to recover metric 3D HOI when physical object size is unknown.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/prime-hoi-cover-20261220.webp",
+    "credit": "Prime-HOI authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.20164v1/main.png",
+    "imagePage": "https://arxiv.org/html/2612.20164v1",
+    "imageAlt": "Published figure from Prime-HOI (University of British Columbia)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "egoreal2sim",
+    "name": "EgoReal2Sim",
+    "summary": "Uses self-improving agentic physics simulation to generate physically grounded egocentric hand-object interactions with per-vertex contact force supervision.",
+    "signals": [
+      "Vision",
+      "Text"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/egoreal2sim-cover-20261220.webp",
+    "credit": "EgoReal2Sim authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.18100v1/f1_flat_v3.png",
+    "imagePage": "https://arxiv.org/html/2612.18100v1",
+    "imageAlt": "Published figure from EgoReal2Sim (Southeast University)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "egostage",
+    "name": "EgoStage",
+    "summary": "Jointly generates scene-grounded egocentric videos and 3D bimanual hand motion trajectories across multi-step procedural tasks conditioned on 3D scene and camera path.",
+    "signals": [
+      "Vision",
+      "Text"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/egostage-cover-20261220.webp",
+    "credit": "EgoStage authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.15791v1/Fig-teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.15791v1",
+    "imageAlt": "Published figure from EgoStage (University of Illinois Urbana-Champaign)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "dexndf",
+    "name": "DexNDF",
+    "summary": "Learns object-aware geometric neural distance fields as unified grasp and pose priors transferable across diverse robotic hand embodiments (Inspire, XHand, Sharpa).",
+    "signals": [
+      "Point cloud"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/dexndf-cover-20261220.webp",
+    "credit": "DexNDF authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.06306v1/dexndf_teaser_applications_v47.png",
+    "imagePage": "https://arxiv.org/html/2612.06306v1",
+    "imageAlt": "Published figure from DexNDF (Imperial College London)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "interweave",
+    "name": "InterWeave",
+    "summary": "Embeds human-object and hand-contact interactions into 3D scenes via voxelized HOI motion occupancy and hierarchical motion/contact generation.",
+    "signals": [
+      "Point cloud"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/interweave-cover-20261220.webp",
+    "credit": "InterWeave authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.05040v1/dataset.png",
+    "imagePage": "https://arxiv.org/html/2612.05040v1",
+    "imageAlt": "Published figure from InterWeave (HKUST (Guangzhou))",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "library-of-hands",
+    "name": "Library of Hands",
+    "summary": "Improves hand-object interaction realism in embodied video world models by fixing and conditioning generated hand geometry rather than retraining the entire world model.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/library-of-hands-cover-20261220.webp",
+    "credit": "Library of Hands authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.12678v1/figures/robocasa/s1_ep10_loh.jpg",
+    "imagePage": "https://arxiv.org/html/2611.12678v1",
+    "imageAlt": "Published figure from Library of Hands (University of the West of England)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "dynamichoi",
+    "name": "DynamicHOI",
+    "summary": "Refines monocular 3D hand-object interaction trajectories through coupled geometric-visual encoding and temporal interaction diffusion.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/dynamichoi-cover-20261220.webp",
+    "credit": "DynamicHOI authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2609.36454v1/framework.png",
+    "imagePage": "https://arxiv.org/html/2609.36454v1",
+    "imageAlt": "Published figure from DynamicHOI (Michigan State University)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "texthoi-3d",
+    "name": "TextHOI-3D",
+    "summary": "Synthesizes 3D hand-object interactions from text via discrete multi-view generation and joint hand-object mesh optimization.",
+    "signals": [
+      "Text"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/texthoi-3d-cover-20261220.webp",
+    "credit": "TextHOI-3D authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2606.11805v1/fig2_vqvae_architecture.png",
+    "imagePage": "https://arxiv.org/html/2606.11805v1",
+    "imageAlt": "Published figure from TextHOI-3D (Technical University of Munich)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "real2sim-hoi",
+    "name": "Real2Sim in HOI",
+    "summary": "Bridges monocular video HOI reconstruction and physics simulation to recover contact-consistent, physically plausible hand-object interaction trajectories.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/real2sim-hoi-cover-20261220.webp",
+    "credit": "Real2Sim in HOI authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2605.14462v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2605.14462v1",
+    "imageAlt": "Published figure from Real2Sim in HOI (The Hong Kong University of Science and Technology)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "physhandi",
+    "name": "PhysHanDI",
+    "summary": "Jointly reconstructs hands and deformable objects from sparse-view RGB-D videos using a coupled MANO and spring-mass physics-based object prior.",
+    "signals": [
+      "Vision",
+      "Depth"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/physhandi-cover-20261220.webp",
+    "credit": "PhysHanDI authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2605.09538v1/method_overview_v3.png",
+    "imagePage": "https://arxiv.org/html/2605.09538v1",
+    "imageAlt": "Published figure from PhysHanDI (KAIST)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "genhoi-eccv26",
+    "name": "GenHOI",
+    "summary": "Addresses generalized hand-object pose estimation for unseen objects under mutual occlusion using occlusion-aware feature learning.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/genhoi-eccv26-cover-20261220.webp",
+    "credit": "GenHOI authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2603.19013v1/Fig1.png",
+    "imagePage": "https://arxiv.org/html/2603.19013v1",
+    "imageAlt": "Published figure from GenHOI (Hunan University)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "megohand",
+    "name": "MEgoHand",
+    "summary": "Introduces multimodal egocentric hand-object interaction motion generation alongside a large unified 3.35M-frame, 1.2K-object interaction corpus.",
+    "signals": [
+      "Vision",
+      "Text"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/megohand-cover-20261220.webp",
+    "credit": "MEgoHand authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2505.16602v1/ad.png",
+    "imagePage": "https://arxiv.org/html/2505.16602v1",
+    "imageAlt": "Published figure from MEgoHand (Peking University)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "superdexgen",
+    "name": "SuperDexGen",
+    "summary": "Converts egocentric human manipulation videos into physically executable dexterous robot demonstrations using hand-object tracking and contact-guided curriculum RL.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/superdexgen-cover-20261220.webp",
+    "credit": "SuperDexGen authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.22349v1/SuperDexGen_pipline_new.png",
+    "imagePage": "https://arxiv.org/html/2612.22349v1",
+    "imageAlt": "Published figure from SuperDexGen (CASIA)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "dexcore",
+    "name": "DexCoRe",
+    "summary": "Learns contact memory from offline object-aware HOI data to enable fast (<1 ms/frame CPU) hand-only dexterous retargeting for online teleoperation.",
+    "signals": [
+      "State"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/dexcore-cover-20261220.webp",
+    "credit": "DexCoRe authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.14623v1/fig1_teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.14623v1",
+    "imageAlt": "Published figure from DexCoRe (LingYu Robotics)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "wholedex",
+    "name": "WholeDex",
+    "summary": "Uses reconstructed 3D hand pose as an intermediate interface to generate whole-body humanoid dexterous manipulation motions from human videos.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/wholedex-cover-20261220.webp",
+    "credit": "WholeDex authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.13359v1/wholedex_teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.13359v1",
+    "imageAlt": "Published figure from WholeDex (The Hong Kong University of Science and Technology)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "omnihoi",
+    "name": "OmniHOI",
+    "summary": "Translates monocular human RGB videos into contact-faithful multi-fingered dexterous robot trajectories through geometric alignment and physics-in-the-loop refinement.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/omnihoi-cover-20261220.webp",
+    "credit": "OmniHOI authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2610.10855v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2610.10855v1",
+    "imageAlt": "Published figure from OmniHOI (Zhejiang University)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "mrb-hand",
+    "name": "Multi-Rigid-Body Human Hand Model",
+    "summary": "Converts parametric MANO hand meshes into anatomically consistent 16-link, 20-DoF multi-rigid-body URDF approximations for physics simulation and digital twins.",
+    "signals": [
+      "State"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/mrb-hand-cover-20261220.webp",
+    "credit": "Multi-Rigid-Body Human Hand Model authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2512.07359v1/figures/pipeline_overview.png",
+    "imagePage": "https://arxiv.org/html/2512.07359v1",
+    "imageAlt": "Published figure from Multi-Rigid-Body Human Hand Model (DexRobot Co. Ltd.)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "egohoir",
+    "name": "EgoHOIR",
+    "summary": "Standardized benchmark evaluating 3D hand-object interaction recovery across 522 uncurated egocentric clips sourced from HOT3D, HOI4D, H2O, and FPHA.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/egohoir-cover-20261220.webp",
+    "credit": "EgoHOIR authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.20864v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.20864v1",
+    "imageAlt": "Published figure from EgoHOIR (Tsinghua University)",
+    "imageType": "Published author figure",
+    "datasetImage": "images/catalog/egohoir-cover-20261220.webp",
+    "datasetImageSource": "https://arxiv.org/html/2612.20864v1/teaser.png",
+    "datasetImagePage": "https://arxiv.org/html/2612.20864v1",
+    "datasetImageAlt": "Published dataset figure from EgoHOIR",
+    "datasetImageType": "Published author figure"
+  },
+  {
+    "id": "egoreach",
+    "name": "EgoREACH",
+    "summary": "Real-world egocentric workplace dataset spanning 433 hours, 49,967 episodes, and 198 scenes with metric 3D hands, 6-DoF head pose, stereo RGB, IMU, and atomic action language.",
+    "signals": [
+      "Vision",
+      "Stereo",
+      "IMU"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/egoreach-cover-20261220.webp",
+    "credit": "EgoREACH authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.17667v1/fig_teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.17667v1",
+    "imageAlt": "Published figure from EgoREACH (The University of Texas at Dallas)",
+    "imageType": "Published author figure",
+    "datasetImage": "images/catalog/egoreach-cover-20261220.webp",
+    "datasetImageSource": "https://arxiv.org/html/2612.17667v1/fig_teaser.png",
+    "datasetImagePage": "https://arxiv.org/html/2612.17667v1",
+    "datasetImageAlt": "Published dataset figure from EgoREACH",
+    "datasetImageType": "Published author figure"
+  },
+  {
+    "id": "form-hoi",
+    "name": "FORM-HOI",
+    "summary": "Presents a markerless capture pipeline and large-scale 4D human-object interaction dataset covering whole-body and articulated hand manipulation across diverse indoor tasks.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/form-hoi-cover-20261220.webp",
+    "credit": "FORM-HOI authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.15683v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2612.15683v1",
+    "imageAlt": "Published figure from FORM-HOI (NVIDIA)",
+    "imageType": "Published author figure",
+    "datasetImage": "images/catalog/form-hoi-cover-20261220.webp",
+    "datasetImageSource": "https://arxiv.org/html/2612.15683v1/teaser.png",
+    "datasetImagePage": "https://arxiv.org/html/2612.15683v1",
+    "datasetImageAlt": "Published dataset figure from FORM-HOI",
+    "datasetImageType": "Published author figure"
+  },
+  {
+    "id": "dualingo",
+    "name": "DUALingo",
+    "summary": "Instruction-guided dual-hand affordance grounding dataset mapping natural-language manipulation instructions to bimanual contact regions on 3D objects.",
+    "signals": [
+      "Point cloud",
+      "Text"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/dualingo-cover-20261220.webp",
+    "credit": "DUALingo authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.31919v1/teaser_dualingo.png",
+    "imagePage": "https://arxiv.org/html/2611.31919v1",
+    "imageAlt": "Published figure from DUALingo (University of Waterloo)",
+    "imageType": "Published author figure",
+    "datasetImage": "images/catalog/dualingo-cover-20261220.webp",
+    "datasetImageSource": "https://arxiv.org/html/2611.31919v1/teaser_dualingo.png",
+    "datasetImagePage": "https://arxiv.org/html/2611.31919v1",
+    "datasetImageAlt": "Published dataset figure from DUALingo",
+    "datasetImageType": "Published author figure"
+  },
+  {
+    "id": "romo-hands",
+    "name": "RoMo Hands",
+    "summary": "Large-scale text-paired bimanual hand motion dataset comprising 541K+ clips (884+ hours) across 54 categories and 2,090 sub-categories, released on Hugging Face.",
+    "signals": [
+      "State",
+      "Text"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/romo-hands-cover-20261220.webp",
+    "credit": "RoMo Hands authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.31766v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2611.31766v1",
+    "imageAlt": "Published figure from RoMo Hands (Roblox)",
+    "imageType": "Published author figure",
+    "datasetImage": "images/catalog/romo-hands-cover-20261220.webp",
+    "datasetImageSource": "https://arxiv.org/html/2611.31766v1/teaser.png",
+    "datasetImagePage": "https://arxiv.org/html/2611.31766v1",
+    "datasetImageAlt": "Published dataset figure from RoMo Hands",
+    "datasetImageType": "Published author figure"
+  },
+  {
+    "id": "handivid",
+    "name": "HandiVid",
+    "summary": "Curated dataset pairing egocentric/interaction RGB clips with aligned MANO hand meshes, camera poses, captions, and H3-encoded latents for hand-driven interactive video generation.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/handivid-cover-20261220.webp",
+    "credit": "HandiVid authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2611.29693v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2611.29693v1",
+    "imageAlt": "Published figure from HandiVid (LynnReal AI)",
+    "imageType": "Published author figure",
+    "datasetImage": "images/catalog/handivid-cover-20261220.webp",
+    "datasetImageSource": "https://arxiv.org/html/2611.29693v1/teaser.png",
+    "datasetImagePage": "https://arxiv.org/html/2611.29693v1",
+    "datasetImageAlt": "Published dataset figure from HandiVid",
+    "datasetImageType": "Published author figure"
+  },
+  {
+    "id": "vera-hand",
+    "name": "VERA-Hand",
+    "summary": "Verified multidimensional benchmark evaluating detection, localization, and identification errors of 2D hand pose estimators in third-person dynamic gesture videos.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/vera-hand-cover-20261220.webp",
+    "credit": "VERA-Hand authors; third-party rights retained",
+    "imageSource": "https://gibranbenitez.github.io/VERA_Hand/static/images/protocol.jpg",
+    "imagePage": "https://gibranbenitez.github.io/VERA_Hand/",
+    "imageAlt": "Published figure from VERA-Hand (The University of Electro-Communications)",
+    "imageType": "Published author figure",
+    "datasetImage": "images/catalog/vera-hand-cover-20261220.webp",
+    "datasetImageSource": "https://gibranbenitez.github.io/VERA_Hand/static/images/protocol.jpg",
+    "datasetImagePage": "https://gibranbenitez.github.io/VERA_Hand/",
+    "datasetImageAlt": "Published dataset figure from VERA-Hand",
+    "datasetImageType": "Published author figure"
+  },
+  {
+    "id": "dex-hands-fm-survey",
+    "name": "Dexterous Robotic Hands Survey",
+    "summary": "Full-stack 45-page survey reviewing hardware constraints, data pipelines, cross-embodiment transfer, foundation-model learning, and evaluation for dexterous robotic hands.",
+    "signals": [
+      "Text"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/dex-hands-fm-survey-cover-20261220.webp",
+    "credit": "Dexterous Robotic Hands Survey authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/pdf/2611.06724",
+    "imagePage": "https://arxiv.org/abs/2611.06724",
+    "imageAlt": "Published figure from Dexterous Robotic Hands Survey (Xi'an Jiaotong University)",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "hoi-foundation-survey",
+    "name": "HOI in the Age of Large Foundation Models",
+    "summary": "Comprehensive survey organizing foundation-model priors across 3D/4D HOI reconstruction, generation, visual/semantic priors, and embodied human-to-robot skill transfer.",
+    "signals": [
+      "Text"
+    ],
+    "reviewed": "2026-12-20",
+    "image": "images/catalog/hoi-foundation-survey-cover-20261220.webp",
+    "credit": "HOI in the Age of Large Foundation Models authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2607.28394v1/teaser.png",
+    "imagePage": "https://arxiv.org/html/2607.28394v1",
+    "imageAlt": "Published figure from HOI in the Age of Large Foundation Models (Xidian University)",
+    "imageType": "Published author figure"
   }
 ]
