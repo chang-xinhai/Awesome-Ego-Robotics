@@ -123913,6 +123913,561 @@
         }
       ],
       "verified": "2026-12-20"
+    },
+    "touchwam": {
+      "summary": "Unifies tactile signals, dexterous hand slots and arm reference frames, pretraining a tactile dexterous world-action model on 8,048 hours including visual tactile estimates from egocentric human videos.",
+      "input": "Multi-view RGB images, unified tactile latents (sensor readings or visual tactile estimates from egocentric video) and unified hand-slot/arm state.",
+      "output": "Future video latents, tactile latents and robot arm-hand action chunks with online tactile reflex correction.",
+      "outputRepresentation": "Future video, unified tactile latents and robot arm-hand action chunks",
+      "inputSignals": [
+        "Vision",
+        "Tactile",
+        "State"
+      ],
+      "bodyCoverage": "Hands",
+      "stage": "L4",
+      "target": "Dexterous hand-arm and grippers",
+      "coordinateFrame": "Unified arm frame and canonical hand slots",
+      "scale": "8,048 hours across 12 hands and 17 sensors (including egocentric human video with estimated touch)",
+      "temporal": "Closed-loop video-action flow prediction with tactile reflex replanning",
+      "evaluation": "HandsOn Core-50, Bench2Dex, UniVTAC, DexJoCo and ten real-world manipulation tasks.",
+      "robotEvidence": "Real-robot evaluation across ten tasks plus four simulated dexterous/tactile benchmarks.",
+      "limitations": "Pretrained datasets and models are under CC BY-NC 4.0 noncommercial terms.",
+      "outputSpace": "robot",
+      "evidenceLevel": "real-robot",
+      "trainingType": "mixed",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.09653"
+        },
+        {
+          "label": "ArXiv HTML",
+          "url": "https://arxiv.org/html/2612.09653v1"
+        },
+        {
+          "label": "GitHub (CC BY-NC 4.0)",
+          "url": "https://github.com/PhanesAI/TouchWAM"
+        },
+        {
+          "label": "Models (HF)",
+          "url": "https://huggingface.co/collections/PHANES-AI/touchwam-models"
+        },
+        {
+          "label": "Datasets (HF)",
+          "url": "https://huggingface.co/collections/PHANES-AI/touchwam-datasets"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2612.09653v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2612.09653v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2612.09653v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2612.09653v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2612.09653v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2612.09653v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2612.09653v1"
+        ],
+        "target": [
+          "https://arxiv.org/html/2612.09653v1"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/html/2612.09653v1"
+        ],
+        "scale": [
+          "https://arxiv.org/html/2612.09653v1"
+        ],
+        "temporal": [
+          "https://arxiv.org/html/2612.09653v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2612.09653v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2612.09653v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2612.09653v1"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/html/2612.09653v1"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2612.09653v1"
+        ],
+        "trainingType": [
+          "https://arxiv.org/html/2612.09653v1"
+        ]
+      },
+      "verified": "2026-12-25"
+    },
+    "zimablue": {
+      "summary": "Adopts an asynchronous Slow-Fast dual-system world-action architecture pretrained on over 120,000 hours of human and robot egocentric videos before robot action grounding.",
+      "input": "Egocentric and multi-view RGB video streams, robot proprioception and language instructions.",
+      "output": "Predicted future visual latents (Slow DiT) and 30 Hz robot action chunks (Fast branch).",
+      "outputRepresentation": "Future visual latents and high-frequency robot action chunks",
+      "inputSignals": [
+        "Vision",
+        "State"
+      ],
+      "bodyCoverage": "Upper body / hands",
+      "stage": "L4",
+      "target": "Generalist manipulators and humanoids",
+      "coordinateFrame": "Unified robot action representation",
+      "scale": "120,000+ hours of human and robot egocentric video",
+      "temporal": "Asynchronous Slow world model + 30 Hz Fast action branch",
+      "evaluation": "Zero-shot real-robot evaluations and multi-benchmark manipulation suites.",
+      "robotEvidence": "Real-robot zero-shot control (36.1% to 77.8% reported with video scaling).",
+      "limitations": "Official repository contains documentation and assets only; weights and training code are not public yet.",
+      "outputSpace": "robot",
+      "evidenceLevel": "real-robot",
+      "trainingType": "mixed",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2609.00188"
+        },
+        {
+          "label": "ArXiv HTML",
+          "url": "https://arxiv.org/html/2609.00188v1"
+        },
+        {
+          "label": "Official project",
+          "url": "https://zimablue-wam.github.io/"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2609.00188v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2609.00188v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2609.00188v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2609.00188v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2609.00188v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2609.00188v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2609.00188v1"
+        ],
+        "target": [
+          "https://arxiv.org/html/2609.00188v1"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/html/2609.00188v1"
+        ],
+        "scale": [
+          "https://arxiv.org/html/2609.00188v1"
+        ],
+        "temporal": [
+          "https://arxiv.org/html/2609.00188v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2609.00188v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2609.00188v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2609.00188v1"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/html/2609.00188v1"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2609.00188v1"
+        ],
+        "trainingType": [
+          "https://arxiv.org/html/2609.00188v1"
+        ]
+      },
+      "verified": "2026-12-25"
+    },
+    "dial": {
+      "summary": "Decouples VLM-based System-2 latent intent foresight from System-1 inverse dynamics action decoding and incorporates heterogeneous EgoDex human demonstrations for manipulation priors.",
+      "input": "Current visual observations, language instruction and robot proprioceptive state (with EgoDex human video during training).",
+      "output": "Latent visual foresight tokens (System 2) and continuous humanoid/robot action chunks (System 1).",
+      "outputRepresentation": "System-2 latent visual foresight and System-1 motor action chunks",
+      "inputSignals": [
+        "Vision",
+        "State"
+      ],
+      "bodyCoverage": "Upper body / humanoid",
+      "stage": "L4",
+      "target": "Bimanual humanoid (GR-1) and tabletop manipulators",
+      "coordinateFrame": "Robot proprioceptive and visual-latent space",
+      "scale": "Two-stage warmup and joint fine-tuning with EgoDex human demonstrations and RoboCasa GR1 data",
+      "temporal": "Dual-system latent world modeling with inverse-dynamics decoding",
+      "evaluation": "RoboCasa GR1 Tabletop benchmark and zero-shot real humanoid deployment.",
+      "robotEvidence": "Real-world humanoid deployment generalizing to unseen objects and novel configurations.",
+      "limitations": "Training recipes rely on pre-aligned visual features across human and robot viewpoints.",
+      "outputSpace": "robot",
+      "evidenceLevel": "real-robot",
+      "trainingType": "co-training",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2603.29844"
+        },
+        {
+          "label": "ArXiv HTML",
+          "url": "https://arxiv.org/html/2603.29844v1"
+        },
+        {
+          "label": "Official project",
+          "url": "https://xpeng-robotics.github.io/dial"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/xpeng-robotics/DIAL"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2603.29844v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2603.29844v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2603.29844v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2603.29844v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2603.29844v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2603.29844v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2603.29844v1"
+        ],
+        "target": [
+          "https://arxiv.org/html/2603.29844v1"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/html/2603.29844v1"
+        ],
+        "scale": [
+          "https://arxiv.org/html/2603.29844v1"
+        ],
+        "temporal": [
+          "https://arxiv.org/html/2603.29844v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2603.29844v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2603.29844v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2603.29844v1"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/html/2603.29844v1"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2603.29844v1"
+        ],
+        "trainingType": [
+          "https://arxiv.org/html/2603.29844v1"
+        ]
+      },
+      "verified": "2026-12-25"
+    },
+    "vlwm": {
+      "summary": "Trains a JEPA-style Vision Language World Model on natural and egocentric videos (Ego4D, EgoExo4D, EPIC-KITCHENS) for reactive System-1 decoding and cost-minimized System-2 planning.",
+      "input": "Natural and egocentric video contexts paired with goal interpretations.",
+      "output": "Interleaved action descriptions and compressed world-state change trajectories.",
+      "outputRepresentation": "Semantic action-state plans searched via learned self-supervised critic",
+      "inputSignals": [
+        "Vision"
+      ],
+      "bodyCoverage": "Hands / full body",
+      "stage": "L4",
+      "target": "Embodied visual assistance and procedural planning",
+      "coordinateFrame": "Egocentric / instructional video space",
+      "scale": "Pretrained across COIN, CrossTask, HowTo100M, Ego4D, EgoExo4D and EPIC-KITCHENS",
+      "temporal": "Interleaved semantic trajectory prediction with System-1 decoding and System-2 search",
+      "evaluation": "Visual Planning for Assistance (VPA), PlannerArena (+27% Elo from System-2 over System-1), RoboVQA and WorldPrediction.",
+      "robotEvidence": "Visual planning benchmark evaluations including RoboVQA; not deployed directly as a low-level motor controller.",
+      "limitations": "Operates in semantic language/JEPA state space rather than continuous torque or joint commands.",
+      "outputSpace": "latent",
+      "evidenceLevel": "evaluation",
+      "trainingType": "self-supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2509.02722"
+        },
+        {
+          "label": "ArXiv HTML",
+          "url": "https://arxiv.org/html/2509.02722v1"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2509.02722v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2509.02722v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2509.02722v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2509.02722v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2509.02722v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2509.02722v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2509.02722v1"
+        ],
+        "target": [
+          "https://arxiv.org/html/2509.02722v1"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/html/2509.02722v1"
+        ],
+        "scale": [
+          "https://arxiv.org/html/2509.02722v1"
+        ],
+        "temporal": [
+          "https://arxiv.org/html/2509.02722v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2509.02722v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2509.02722v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2509.02722v1"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/html/2509.02722v1"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2509.02722v1"
+        ],
+        "trainingType": [
+          "https://arxiv.org/html/2509.02722v1"
+        ]
+      },
+      "verified": "2026-12-25"
+    },
+    "gr00t-n1": {
+      "summary": "Open dual-system humanoid foundation model pairing a VLM System 2 with a flow-matching Diffusion Transformer System 1, co-trained on Ego4D/EPIC-KITCHENS human videos, synthetic neural trajectories and robot data.",
+      "input": "Camera observations, natural language instructions and robot proprioceptive state.",
+      "output": "Real-time continuous bimanual and dexterous humanoid motor action chunks.",
+      "outputRepresentation": "Continuous humanoid upper-body and dexterous hand action chunks",
+      "inputSignals": [
+        "Vision",
+        "State"
+      ],
+      "bodyCoverage": "Upper body / dexterous hands",
+      "stage": "L4",
+      "target": "Generalist humanoid robots (e.g., Fourier GR-1) and multi-embodiment arms",
+      "coordinateFrame": "Robot proprioceptive and camera space",
+      "scale": "Heterogeneous pyramid of egocentric human video (Ego4D, EPIC-KITCHENS), synthetic trajectories and real-robot data",
+      "temporal": "Dual-system VLM representation + flow-matching DiT action chunks",
+      "evaluation": "Multi-embodiment simulation suites and real Fourier GR-1 bimanual manipulation.",
+      "robotEvidence": "Real-world Fourier GR-1 humanoid dexterous bimanual manipulation deployment.",
+      "limitations": "Pretraining mixture combines proprietary and public sources; released simulation dataset is a curated subset.",
+      "outputSpace": "robot",
+      "evidenceLevel": "real-robot",
+      "trainingType": "co-training",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2503.14734"
+        },
+        {
+          "label": "ArXiv HTML",
+          "url": "https://arxiv.org/html/2503.14734v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://developer.nvidia.com/isaac/gr00t"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/NVIDIA/Isaac-GR00T"
+        },
+        {
+          "label": "Sim Dataset (HF)",
+          "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2503.14734v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2503.14734v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2503.14734v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2503.14734v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2503.14734v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2503.14734v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2503.14734v1"
+        ],
+        "target": [
+          "https://arxiv.org/html/2503.14734v1"
+        ],
+        "coordinateFrame": [
+          "https://arxiv.org/html/2503.14734v1"
+        ],
+        "scale": [
+          "https://arxiv.org/html/2503.14734v1"
+        ],
+        "temporal": [
+          "https://arxiv.org/html/2503.14734v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2503.14734v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2503.14734v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2503.14734v1"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/html/2503.14734v1"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2503.14734v1"
+        ],
+        "trainingType": [
+          "https://arxiv.org/html/2503.14734v1"
+        ]
+      },
+      "verified": "2026-12-25"
+    },
+    "ruabench": {
+      "summary": "Real-time dynamic manipulation benchmark binding physics simulation wall-clock progression to robot-use agent and VLA inference latency across four embodiments including dual Sharpa dexterous hands.",
+      "input": "Streaming camera observations, dynamic scene physics and timing-mode execution constraints.",
+      "output": "Latency-coupled task success rates across offline, slow, medium and real-time pacing modes.",
+      "outputRepresentation": "Closed-loop real-time benchmark metrics under wall-clock pacing",
+      "inputSignals": [
+        "Vision",
+        "State"
+      ],
+      "bodyCoverage": "Scene / camera",
+      "stage": "tool",
+      "toolTopics": [
+        "others"
+      ],
+      "evaluation": "Evaluates frontier RUAs and end-to-end VLAs across 73 dynamic task configurations spanning single/dual arms with grippers or Sharpa dexterous hands.",
+      "robotEvidence": "Simulated dynamic wall-clock manipulation benchmark with dual dexterous hand and gripper embodiments.",
+      "limitations": "Measures real-time wall-clock timing coupling in simulation rather than physical robot deployment.",
+      "implementation": "Apache-2.0 benchmark code, timing runtime and HuggingFace benchmark assets published.",
+      "outputSpace": "robot",
+      "evidenceLevel": "simulated-closed-loop",
+      "trainingType": "supervised",
+      "sources": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2612.25287"
+        },
+        {
+          "label": "ArXiv HTML",
+          "url": "https://arxiv.org/html/2612.25287v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://ruabench.github.io/"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/RLinf/RUABench"
+        },
+        {
+          "label": "Dataset (HF)",
+          "url": "https://huggingface.co/datasets/RLinf/RUABench"
+        }
+      ],
+      "fieldSources": {
+        "summary": [
+          "https://arxiv.org/html/2612.25287v1"
+        ],
+        "input": [
+          "https://arxiv.org/html/2612.25287v1"
+        ],
+        "output": [
+          "https://arxiv.org/html/2612.25287v1"
+        ],
+        "outputRepresentation": [
+          "https://arxiv.org/html/2612.25287v1"
+        ],
+        "inputSignals": [
+          "https://arxiv.org/html/2612.25287v1"
+        ],
+        "bodyCoverage": [
+          "https://arxiv.org/html/2612.25287v1"
+        ],
+        "stage": [
+          "https://arxiv.org/html/2612.25287v1"
+        ],
+        "evaluation": [
+          "https://arxiv.org/html/2612.25287v1"
+        ],
+        "robotEvidence": [
+          "https://arxiv.org/html/2612.25287v1"
+        ],
+        "limitations": [
+          "https://arxiv.org/html/2612.25287v1"
+        ],
+        "implementation": [
+          "https://arxiv.org/html/2612.25287v1"
+        ],
+        "outputSpace": [
+          "https://arxiv.org/html/2612.25287v1"
+        ],
+        "evidenceLevel": [
+          "https://arxiv.org/html/2612.25287v1"
+        ],
+        "trainingType": [
+          "https://arxiv.org/html/2612.25287v1"
+        ]
+      },
+      "verified": "2026-12-25"
     }
   }
 }

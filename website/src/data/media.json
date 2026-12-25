@@ -25212,5 +25212,101 @@
     "datasetImagePage": "https://arxiv.org/html/1905.01489v1",
     "datasetImageAlt": "Published dataset figure from WoodScape",
     "datasetImageType": "Published author figure"
+  },
+  {
+    "id": "touchwam",
+    "name": "TouchWAM",
+    "summary": "Unifies tactile sensing, dexterous hand slots and arm frames across 8,048 hours including visual tactile estimates from egocentric human video.",
+    "signals": [
+      "Vision",
+      "Tactile",
+      "State"
+    ],
+    "reviewed": "2026-12-25",
+    "image": "images/catalog/touchwam-cover-20261225.webp",
+    "credit": "TouchWAM authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.09653v1/fig_teaser_reflex.png",
+    "imagePage": "https://arxiv.org/html/2612.09653v1#S0.F1",
+    "imageAlt": "TouchWAM architecture unifying tactile latents, hand slots and arm frames for predictive-reactive control",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "ruabench",
+    "name": "RUABench",
+    "summary": "Real-time dynamic manipulation benchmark coupling wall-clock inference latency to physics simulation across grippers and dual Sharpa dexterous hands.",
+    "signals": [
+      "Vision",
+      "State"
+    ],
+    "reviewed": "2026-12-25",
+    "image": "images/catalog/ruabench-cover-20261225.webp",
+    "credit": "RUABench team; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2612.25287v1/overview.png",
+    "imagePage": "https://arxiv.org/html/2612.25287v1",
+    "imageAlt": "RUABench overview showing scenarios, real-time timing modes, dual-arm dexterous embodiments and leaderboard",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "zimablue",
+    "name": "ZimaBlue",
+    "summary": "Slow-Fast dual-system World Action Model pretrained on 120,000+ hours of human and robot egocentric video for 30 Hz zero-shot control.",
+    "signals": [
+      "Vision",
+      "State"
+    ],
+    "reviewed": "2026-12-25",
+    "image": "images/catalog/zimablue-cover-20261225.webp",
+    "credit": "ZimaBlue authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2609.00188v1/main_architecture_2.png",
+    "imagePage": "https://arxiv.org/html/2609.00188v1#S1.F1",
+    "imageAlt": "ZimaBlue Slow DiT video world model and Fast DiT action branch architecture",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "dial",
+    "name": "DIAL",
+    "summary": "Dual-system VLA decoupling System-2 VLM latent intent foresight from System-1 inverse dynamics with EgoDex human pretraining.",
+    "signals": [
+      "Vision",
+      "State"
+    ],
+    "reviewed": "2026-12-25",
+    "image": "images/catalog/dial-cover-20261225.webp",
+    "credit": "DIAL authors; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2603.29844v1/model_overview.png",
+    "imagePage": "https://arxiv.org/html/2603.29844v1#S0.F1",
+    "imageAlt": "DIAL dual-system diagram linking System-2 latent foresight to System-1 DiT action decoding",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "vlwm",
+    "name": "VLWM",
+    "summary": "Vision Language World Model trained on Ego4D, EgoExo4D and EPIC-KITCHENS for reactive System-1 decoding and cost-minimized System-2 planning.",
+    "signals": [
+      "Vision"
+    ],
+    "reviewed": "2026-12-25",
+    "image": "images/catalog/vlwm-cover-20261225.webp",
+    "credit": "VLWM authors (Meta FAIR); third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2509.02722v1/figures/vlwm_framework.png",
+    "imagePage": "https://arxiv.org/html/2509.02722v1#S1.F1",
+    "imageAlt": "VLWM training and System-1 versus System-2 planning overview",
+    "imageType": "Published author figure"
+  },
+  {
+    "id": "gr00t-n1",
+    "name": "GR00T N1",
+    "summary": "Open dual-system humanoid VLA pairing a System-2 VLM and System-1 Diffusion Transformer trained on Ego4D, EPIC-KITCHENS and robot trajectories.",
+    "signals": [
+      "Vision",
+      "State"
+    ],
+    "reviewed": "2026-12-25",
+    "image": "images/catalog/gr00t-n1-cover-20261225.webp",
+    "credit": "NVIDIA; third-party rights retained",
+    "imageSource": "https://arxiv.org/html/2503.14734v1/groot_inference_yuke_v2.png",
+    "imagePage": "https://arxiv.org/html/2503.14734v1#S1.F1",
+    "imageAlt": "GR00T N1 System-2 VLM and System-1 Diffusion Transformer humanoid control architecture",
+    "imageType": "Published author figure"
   }
 ]

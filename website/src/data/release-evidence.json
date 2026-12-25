@@ -26889,6 +26889,123 @@
         }
       ],
       "verified": "2026-12-20"
+    },
+    "touchwam": {
+      "status": "partial",
+      "availability": "Noncommercial code, datasets and weights (CC BY-NC 4.0)",
+      "softwareStatus": "PhanesAI/TouchWAM repository includes code under CC BY-NC 4.0 (non-OSI).",
+      "modelStatus": "Models and unified datasets linked on Hugging Face (PHANES-AI collections).",
+      "verified": "2026-12-25",
+      "evidence": [
+        {
+          "label": "Repository",
+          "url": "https://github.com/PhanesAI/TouchWAM"
+        },
+        {
+          "label": "License file (CC BY-NC 4.0)",
+          "url": "https://github.com/PhanesAI/TouchWAM/blob/main/LICENSE"
+        },
+        {
+          "label": "Models (HF)",
+          "url": "https://huggingface.co/collections/PHANES-AI/touchwam-models"
+        },
+        {
+          "label": "Datasets (HF)",
+          "url": "https://huggingface.co/collections/PHANES-AI/touchwam-datasets"
+        }
+      ]
+    },
+    "zimablue": {
+      "status": "unknown",
+      "availability": "Project page and placeholder repository",
+      "softwareStatus": "ZimaBlue-WAM/ZimaBlue currently hosts documentation and teaser assets only.",
+      "verified": "2026-12-25",
+      "evidence": [
+        {
+          "label": "Official project",
+          "url": "https://zimablue-wam.github.io/"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/ZimaBlue-WAM/ZimaBlue"
+        }
+      ]
+    },
+    "dial": {
+      "status": "open",
+      "availability": "Open-source code (Apache-2.0) and project page",
+      "softwareStatus": "xpeng-robotics/DIAL repository provides source code under Apache-2.0.",
+      "verified": "2026-12-25",
+      "evidence": [
+        {
+          "label": "Official project",
+          "url": "https://xpeng-robotics.github.io/dial"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/xpeng-robotics/DIAL"
+        },
+        {
+          "label": "License file",
+          "url": "https://github.com/xpeng-robotics/DIAL/blob/main/LICENSE"
+        }
+      ]
+    },
+    "vlwm": {
+      "status": "unknown",
+      "availability": "Research paper",
+      "softwareStatus": "No official public repository or weights verified from the paper.",
+      "verified": "2026-12-25",
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/abs/2509.02722"
+        }
+      ]
+    },
+    "gr00t-n1": {
+      "status": "open",
+      "availability": "Open-source stack (Apache-2.0) and simulation dataset",
+      "softwareStatus": "NVIDIA/Isaac-GR00T repository verified under Apache-2.0 alongside Hugging Face simulation data.",
+      "verified": "2026-12-25",
+      "evidence": [
+        {
+          "label": "Project",
+          "url": "https://developer.nvidia.com/isaac/gr00t"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/NVIDIA/Isaac-GR00T"
+        },
+        {
+          "label": "License file",
+          "url": "https://github.com/NVIDIA/Isaac-GR00T/blob/main/LICENSE"
+        },
+        {
+          "label": "Sim Dataset (HF)",
+          "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim"
+        }
+      ]
+    },
+    "ruabench": {
+      "status": "open",
+      "availability": "Open-source benchmark code (Apache-2.0) and dataset",
+      "softwareStatus": "RLinf/RUABench repository verified under Apache-2.0 with Hugging Face dataset.",
+      "verified": "2026-12-25",
+      "evidence": [
+        {
+          "label": "Project",
+          "url": "https://ruabench.github.io/"
+        },
+        {
+          "label": "Code (Apache-2.0)",
+          "url": "https://github.com/RLinf/RUABench"
+        },
+        {
+          "label": "Dataset (HF)",
+          "url": "https://huggingface.co/datasets/RLinf/RUABench"
+        }
+      ]
     }
   }
 }
